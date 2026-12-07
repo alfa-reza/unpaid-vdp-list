@@ -104,3 +104,9 @@ Programs and patterns to avoid. Entries removed from the main list as ineligible
 - **VUB Bug Hunt (Belgium)**: students only. **KU Leuven Online Enrollment**: login-only, paid.
 - **Kemendikdasmen Bug Bounty (Indonesia)**: only active students, teachers, or lecturers in DAPODIK/PDDIKTI.
 - **NVDP Bangladesh (BCSI)**: invite-only, likely paid, international eligibility doubtful.
+
+Big-company additions (7 Dec 2026):
+
+- **Tokopedia Bug Bounty (CLOSED)**: CLOSED to new reports; only pending valid reports are handled by email; contact security@bytedance.com.
+- **Sea / Shopee (private program)**: Sea business units: Garena, Shopee, Monee; researchers without an invite can report via security@sea.com.
+- **Orange France (YesWeHack)**: the Orange France bug bounty is a private, invite-based program; there is no public self-signup. The public route is the Orange Cyberdefense VDP (listed in global.md).
