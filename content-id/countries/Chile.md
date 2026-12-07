@@ -44,3 +44,23 @@
 - Bahasa: ES
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Terbuka untuk peneliti internasional. formulir laporan terbuka siapa pun; izin dulu
+
+### Ilustre Municipalidad de Rancagua — Ciberseguridad
+- Resmi: https://munirancagua.gob.cl/ciberseguridad
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ES
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kanal pelaporan pasif, bukan kebijakan pengungkapan terkoordinasi. Halaman meminta warga melaporkan dugaan insiden keamanan, upaya penipuan, atau penyalahgunaan nama kota ke ciberseguridad@rancagua.cl. Tidak ada cakupan, otorisasi pengujian, tenggat pengungkapan, atau pengakuan. Jangan menganggap ada otorisasi untuk menguji.
+
+### Universidad Adolfo Ibáñez (IDE CIT) — security.txt
+- Resmi: https://ide.cit.uai.cl/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ES/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.

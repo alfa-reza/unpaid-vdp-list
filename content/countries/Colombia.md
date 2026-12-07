@@ -43,3 +43,13 @@
 - Language: ES
 - Last checked: 2026-12-07 · Status: verified
 - Notes: ⚠️ No testing authorization; written permission first / channel not yet active. recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays
+
+### UNAD CSIRT Académico (Universidad Nacional Abierta y a Distancia)
+- Official: https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: ES
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Guide "Gestión de Vulnerabilidades de Ciberseguridad" v1.0 (17/06/2024). It describes user detection/reporting, ticket creation, communication to the asset owner and validation of the fix. Web: https://csirt.unad.edu.co. No public safe harbor, reward or recognition.

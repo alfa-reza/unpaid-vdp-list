@@ -85,6 +85,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: HoF; 48 laporan; accept rate 50%
 
+### civic.bd Vulnerability Disclosure Policy
+- Resmi: https://civic.bd/legal/vdp
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/BN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### gems.gov.bd
@@ -116,3 +126,13 @@
 - Bahasa: BN/EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: security.txt kedaluwarsa; tanya dulu
+
+### BGD e-GOV CIRT incident reporting
+- Resmi: https://cirt.gov.bd/report-incident
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/BN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah.

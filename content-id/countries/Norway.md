@@ -44,6 +44,26 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Terbuka untuk peneliti internasional. laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat
 
+### Kahoot!
+- Resmi: https://kahoot.com/disclosure-policy.txt
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta.
+
+### itslearning
+- Resmi: https://itslearning.com/privacy-commitment/responsible-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Stavanger kommune
@@ -75,3 +95,13 @@
 - Bahasa: NO/EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: Terbuka untuk peneliti internasional. diturunkan ke pasif: security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui
+
+### NTNU
+- Resmi: https://www.ntnu.no/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak.

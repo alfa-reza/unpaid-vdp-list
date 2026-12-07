@@ -44,6 +44,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Open to international researchers. code/config-changing reports may earn a private paid-program invite
 
+### Kahoot!
+- Official: https://kahoot.com/disclosure-policy.txt
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit.
+
+### itslearning
+- Official: https://itslearning.com/privacy-commitment/responsible-disclosure
+- Channel: email
+- Safe harbor: partial
+- Recognition: Hall of Fame
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### Stavanger kommune
@@ -75,3 +95,13 @@
 - Language: NO/EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: Open to international researchers. demoted to passive: the official security.txt welcomes "friendly bug reports" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed
+
+### NTNU (Norwegian University of Science and Technology)
+- Official: https://www.ntnu.no/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.

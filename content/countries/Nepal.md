@@ -85,3 +85,13 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com
+
+### National Cyber Security Center (NCSC) contact channel
+- Official: https://ncsc.gov.np/contact-us/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: NE/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.

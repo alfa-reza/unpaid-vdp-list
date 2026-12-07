@@ -164,6 +164,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan
 
+### Layers Education
+- Resmi: https://layers.education/responsible-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Ulhasnagar Municipal Corporation
@@ -205,3 +215,23 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: admin@mjp.gov.in; security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target
+
+### CERT-Kerala (CERT-K)
+- Resmi: https://www.eitd.kerala.gov.in/en/cert-k/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden.
+
+### CSIRT Tamil Nadu (CSIRT TN)
+- Resmi: https://csirt.tn.gov.in/index.html
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori.

@@ -41,3 +41,45 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted
+
+## Passive reporting channels (no testing permission)
+
+### Lolland Kommune
+- Official: https://www.lolland.dk/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: token
+- Language: EN/DA
+- Last checked: 2026-12-07 · Status: verified
+- Notes: security.txt says it is for "security findings only" and warns vendors that sales mail will be marked spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." No testing permission or safe-harbor language; expires 2026-12-31.
+
+### Aalborg Kommune
+- Official: https://www.aalborg.dk/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DA
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.
+
+### Københavns Kommune
+- Official: https://www.kk.dk/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.
+
+### Aarhus University
+- Official: https://au.dk/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DA
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact security@au.dk and the @aarhusunicyber X account; expires 2027-11-24. Contact channel only; the university's "Report security breach" page is incident guidance, not a testing program.

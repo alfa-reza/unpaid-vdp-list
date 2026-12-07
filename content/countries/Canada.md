@@ -96,6 +96,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope
 
+### D2L Brightspace
+- Official: https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### CCCS; Canadian Centre for Cyber Security
@@ -127,3 +137,33 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: reporting channel (no public credit)
+
+### UFV (University of the Fraser Valley) — Report a Cybersecurity Concern
+- Official: https://www.ufv.ca/cybersecurity/report-incident/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.
+
+### Vancouver Island University — security.txt
+- Official: https://www.viu.ca/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.
+
+### MacEwan University — security.txt
+- Official: https://www.macewan.ca/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.

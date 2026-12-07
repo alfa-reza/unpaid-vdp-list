@@ -384,6 +384,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: VDP kini tanpa reward
 
+### Cuyahoga County Vulnerability Disclosure Policy
+- Resmi: https://cuyahogacounty.gov/information-technology/security/disclosure
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: surat apresiasi
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Otorisasi CFAA eksplisit, pengecualian DMCA, dan tidak ada tindakan hukum untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90–120 hari. Email resmi salah ketik "secruity@" di halaman resmi.
+
 ## Perusahaan & platform
 
 ### Seenra
@@ -515,6 +525,138 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Hall of Fame diskresi penuh, eksplisit tidak dijamin (saat ini kosong); ack 3 hari kerja; negosiasikan pengakuan tertulis sejak awal; ⚠️ data donor/ledger pembayaran; bukti minimal saja
+
+### PJM Interconnection Vulnerability Disclosure Policy
+- Resmi: https://www.pjm.com/VDP/securityVDP-policy.pdf
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Riset iktikad baik diotorisasi di bawah CFAA; PJM tidak akan merekomendasikan/menempuh tindakan hukum. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran.
+
+### PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy
+- Resmi: https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.
+
+### Mayo Clinic
+- Resmi: https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Sistem rumah sakit besar AS; ruang lingkup semua aplikasi, situs, subdomain, perangkat lunak atau perangkat milik Mayo. Hasil scanner otomatis, laporan best-practice dan DoS di luar lingkup. Pengungkapan terkoordinasi sebelum publikasi. Tanpa batas peserta.
+
+### CommonSpirit Health
+- Resmi: https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Sistem kesehatan Katolik nirlaba; konfirmasi 5 hari kerja; penanganan PHI ketat (hentikan riset dan hapus data bila menemukan data pasien). Tanpa batas peserta.
+
+### Cigna Healthcare
+- Resmi: https://www.cigna.com/legal/members/responsible-vulnerability-disclosure
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Asuransi kesehatan; hanya aplikasi buatan Cigna dan afiliasinya; kunci PGP tersedia; konfirmasi 7 hari kerja. Tanpa batas peserta.
+
+### Blackboard
+- Resmi: https://www.blackboard.com/trust-center/submit-a-vulnerability
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Vendor EdTech/LMS. Kiriman anonim diterima tetapi tanpa pembaruan/pengakuan bila tanpa kontak. Hanya kerentanan reproducible dengan PoC; hasil scanner ditolak. Tanpa batas peserta.
+
+### Instructure / Canvas
+- Resmi: https://www.instructure.com/trust-center/vulnerability-disclosure
+- Kanal: Bugcrowd
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: berbayar (bug bounty Bugcrowd; nominal tidak diverifikasi di sini)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Vendor LMS Canvas. Peneliti harus mengirim email ke security@instructure.com dengan username Bugcrowd untuk ditambahkan ke tim riset. Target berbayar sekunder; pembayaran butuh akun Bugcrowd dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.
+
+### Achieva Credit Union
+- Resmi: https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Credit union Florida; ruang lingkup www.achievacu.com. Aturan data ketat (hentikan pengujian saat menemukan PII/PHI). Tanpa batas peserta.
+
+### Crestline Federal Credit Union
+- Resmi: https://www.crestlinefcun.com/report-a-vulnerability
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Credit union kecil AS. Laporan harus lengkap dan rahasia; tanpa DoS atau gangguan data. Tanpa batas peserta.
+
+## Universitas & institusi
+
+### Fairfax County Public Schools Vulnerability Disclosure Program
+- Resmi: https://www.fcps.edu/vulnerability-disclosure-program
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Cakupan seluruh sistem/layanan FCPS yang dapat diakses publik via internet, termasuk FCPS.edu dan fcpsschools.net. Laporan harus sampai ke FCPS IT Security Office dalam 72 jam. Kepatuhan membuat aktivitas "authorized" dan FCPS tidak akan memprakarsai/merekomendasikan tindakan hukum. Dilarang menguji dari jaringan FCPS. Pengungkapan publik hanya dengan izin tertulis. Konfirmasi tiga hari kerja; identitas pelapor tidak dibagikan tanpa izin. Tidak ada hadiah atau hall of fame.
+
+### University of Nebraska Vulnerability Disclosure Program
+- Resmi: https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+badge
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.
+
+### Smithsonian Institution
+- Resmi: https://www.si.edu/vulnerability-disclosure-policy
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Ruang lingkup *.si.edu; lapor dalam 72 jam; tunggu 100 hari sebelum publikasi; laporan anonim diterima; konfirmasi 5 hari kerja. Tanpa batas peserta.
+
+### Library of Congress
+- Resmi: https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Ruang lingkup *.loc.gov dan banyak properti .gov terkait (Congress.gov, Copyright.gov, dll.); bioguide.congress.gov dikecualikan; koordinasi 90 hari; konfirmasi penerimaan satu hari kerja. Tanpa batas peserta.
 
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 

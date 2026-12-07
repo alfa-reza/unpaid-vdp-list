@@ -1,5 +1,17 @@
 # Malaysia
 
+## National government
+
+### MyCERT Coordinated Vulnerability Disclosure (CVD)
+- Official: https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named.
+
 ## Companies & platforms
 
 ### Peripamo
@@ -83,3 +95,23 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)
+
+### JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting
+- Official: https://www.jmg.gov.my/en/csirt.html
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/MS
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact.
+
+### sgCSIRT (Sabah Government Cyber Security Incident Response Team)
+- Official: https://sgcsirt.org/?view=about
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/MS
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.

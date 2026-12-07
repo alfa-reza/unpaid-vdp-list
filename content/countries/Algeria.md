@@ -1,5 +1,17 @@
 # Algeria
 
+## Companies & platforms
+
+### Alcess
+- Official: https://www.alcess.com/fr/divulgation-responsable
+- Channel: email
+- Safe harbor: partial
+- Recognition: thanks
+- Reward: none
+- Language: FR/AR/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Restaurant SaaS. Scope: alcess.com and operated subdomains, Android app, POS API. Providers and restaurant-published content excluded. Acknowledgement 3 business days, first assessment 10 business days, 90-day embargo. No participant cap. Algeria has no statutory safe harbour.
+
 ## Passive reporting channels (no testing permission)
 
 ### DZ-CERT / CERIST
@@ -31,3 +43,13 @@
 - Language: FR
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: no recognition promised; passive-findings channel; pre-launch aeronautics project; privacy page states a responsible-disclosure policy via security.txt, file contents unverified; small institutional surface
+
+### Université d'El Oued Research Portal Vulnerability Reporting
+- Official: https://research.univ-eloued.dz/ar/about/report-vulnerability/
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: AR/FR/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive. Additional official link: (security.txt: https://research.univ-eloued.dz/.well-known/security.txt)

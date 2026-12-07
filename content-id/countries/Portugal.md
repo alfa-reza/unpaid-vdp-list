@@ -65,3 +65,13 @@
 - Bahasa: PT
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: izin dulu
+
+### Universidade de Évora
+- Resmi: https://uevora.pt/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/PT
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak csirt@uevora.pt; berlaku hingga 2030-06-30. Hanya saluran kontak, tanpa kebijakan atau izin pengujian.

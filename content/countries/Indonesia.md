@@ -220,6 +220,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: official RFC 2350 (v1.0, 17 Jan 2020): vulnerability handling applies only to electronic-system owners; constituency = Central Java provincial agencies; no safe harbor or testing permission for outside researchers; passive findings only, ask permission first. (The LaporGub reference is a general public-complaint service, not a vulnerability channel.)
 
+### GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)
+- Official: https://govhunter.madiunkab.go.id/
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: ID
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is granted only to registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate (SHA-256). The platform cites BSSN Regulation No. 8/2020 and ISO 29147. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.
+
+### Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)
+- Official: https://bounty.tangerangselatankota.go.id/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: paid (points-based bounty; top-3 appreciation)
+- Language: ID
+- Last checked: 2026-12-07 · Status: verified
+- Notes: 2026 edition runs 5–30 October 2026; scope *.tangerangselatankota.go.id web apps and APIs. Points-based ranking; top 3 are recognized by points, severity and submission time. Extensive out-of-scope list (DoS, self-XSS, missing headers, DMARC/SPF, TLS best practice, non-web services, etc.). Publication is prohibited without approval and the page warns of legal action for unauthorized publication. No explicit legal-immunity clause was found.
+
 ## Companies & platforms
 
 ### Xyverse
@@ -411,6 +431,16 @@
 - Language: ID
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: CSIRT inaugurated early Jan 2026, BSSN registration (STR) handed over 12 Feb 2026 (official article: https://www.umy.ac.id/umy-kantongi-str-csirt-untuk-ketahanan-siber-kampus/); incident handling + security warnings; appreciation is given to vulnerability reporters; the portal returned HTTP 403 to automated fetching; open it live to take the official email/WhatsApp contacts and check for a public reporting policy; no testing permission stated; passive findings only
+
+### PT Akulaku Finance Indonesia
+- Official: https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: ID/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Indonesian fintech (multifinance). Scope *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com plus Android/iOS apps. Acknowledgement within 5 business days; report in PDF/DOC or structured email. No participant limit.
 
 ## Passive reporting channels (no testing permission)
 

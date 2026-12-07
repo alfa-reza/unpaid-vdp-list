@@ -45,6 +45,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: Security Hall of Fame; request written non-prosecution confirmation before active testing (PECA); AI coding platform (WASM sandbox surface); security@pak-llm.com
 
+### Malkiyat Responsible Disclosure Policy
+- Official: https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/
+- Channel: email
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (address redacted by the fetch tool); PGP key available. 90-day confidentiality commitment.
+
 ## Passive reporting channels (no testing permission)
 
 ### NCCIA

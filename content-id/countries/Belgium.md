@@ -134,6 +134,26 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Security Hall of Fame Intigriti untuk kerentanan yang belum diketahui; program sepi; tanpa kredensial uji di VDP (lihat saudara berbayar); ⚠️ data kesehatan; bukti minimal
 
+### PSA Antwerp / PSA Zeebrugge
+- Resmi: https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Operator terminal kontainer; ruang lingkup terbatas pada psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be dan aplikasi PSA Optritruck/Optibarge; produk pihak ketiga dikecualikan. Model CVDP Belgia; laporan melalui formulir terstruktur (Lampiran I).
+
+### Port of Antwerp-Bruges
+- Resmi: https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd
+- Kanal: Intigriti
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: Pelabuhan utama Eropa; riset hanya via Intigriti; halaman program https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Laporan duplikat pada basis kode bersama dianggap duplikat. Tidak ada batas peserta.
+
 ## Universitas & institusi
 
 ### VUB Bug Hunt
@@ -146,3 +166,15 @@
 - Batasan: VUB students only
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Halaman Bug Hunt resmi (NL: https://ivp.vub.be/bug-hunt/): program hanya untuk mahasiswa VUB; pelaporan umum via ServiceNow/helpdesk@vub.be; pengakuan berupa daftar "contributors to VUB Security" (terakhir diperbarui Jan 2017, halaman tetap hidup); tanpa safe harbor (ada peringatan pidana); pengujian di luar Bug Hunt tidak diizinkan
+
+## Kanal pelaporan pasif (tanpa izin pengujian)
+
+### Brussels Airlines
+- Resmi: https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Pernyataan maskapai: "We investigate all reports of security vulnerabilities affecting our web presence." Tidak ada detail kebijakan, SLA, atau safe harbor. Kanal pasif.

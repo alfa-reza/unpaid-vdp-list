@@ -12,6 +12,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: halaman resmi "Rapportera säkerhetsbrister" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF
 
+### Täby kommun
+- Resmi: https://www.taby.se/sakerhetsbrist
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/SV
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Halaman pelaporan bertanggung jawab milik kotamadya: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan.
+
 ## Perusahaan & platform
 
 ### Swedavia
@@ -65,3 +75,13 @@
 - Bahasa: EN/SV
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
+
+### Göteborgs Stad
+- Resmi: https://goteborg.se/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/SV
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak — tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut.

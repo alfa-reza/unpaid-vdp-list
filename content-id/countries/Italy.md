@@ -56,6 +56,26 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Hall of Fame untuk pelapor pertama yang terverifikasi; templat non-penuntutan yang sama seperti PagoPA; respons ≤7 hari kerja, embargo 90 hari; security@opencontent.it; platform dipakai banyak comuni; kompetisi diperkirakan terendah di gelombang ini; pastikan bug berasal dari platform, bukan konten satu comune
 
+### CSI Piemonte
+- Resmi: https://www.csipiemonte.it/it/responsible-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Lapor ke csirt@csi.it (PGP tersedia). "If you have followed the instructions above, we will not take any legal action against you concerning the report." Respons dalam 10 hari kerja; kerahasiaan 90 hari; pelaporan dengan nama samaran atau anonim dimungkinkan. Cakupan: proyek yang dikembangkan/dikelola langsung oleh CSI Piemonte di AS2594. "We do not offer bounties for valid submissions."
+
+### Doctorsa
+- Resmi: https://doctorsa.com/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: eksplisit
+- Pengakuan: ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: EN/IT
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform pemesanan kesehatan kecil asal Italia dengan agen pemesanan LLM/API MCP (findapi.doctorsa.com). Ruang lingkup dan aturan PHI tertulis di security.txt; jangan menyentuh data pasien nyata. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### CSIRT Puglia
@@ -157,3 +177,13 @@
 - Bahasa: EN/IT
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu
+
+### Università Ca' Foscari Venezia
+- Resmi: https://www.unive.it/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/IT
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut.

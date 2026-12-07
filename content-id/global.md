@@ -661,6 +661,156 @@ Platform, proyek open-source, dan program yang tidak terikat satu negara.
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: kredit Hall of Fame untuk laporan diterima + swag Critical–Medium (terverifikasi cuplikan); ⚠️ jangan uji aktif sebelum kebijakan/safe harbor penuh dibaca live; ack 48 jam menurut cuplikan
 
+### North Sea Port
+- Resmi: https://www.northseaport.com/en/responsible-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Operator pelabuhan di Terneuzen (NL) dan Ghent (BE); janji respons 7 hari kerja; tidak ada batas peserta atau negara; tidak disebut aturan AI. Target infrastruktur dengan kompetisi rendah.
+
+### DP World
+- Resmi: https://www.dpworld.com/en/vulnerability-disclosure-policy
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Operator pelabuhan/terminal global. Ruang lingkup: www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. Tidak ada batas peserta. Riset hanya pada aset terdaftar.
+
+### Twin Health
+- Resmi: https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: ucapan terima kasih
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform kesehatan diabetes digital; ruang lingkup web, mobile dan API *.twinhealth.com; platform pihak ketiga, social engineering dan DoS dikecualikan. Tanpa batas peserta.
+
+### WeKan
+- Resmi: https://github.com/wekan/wekan/blob/main/SECURITY.md
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: Hall of Fame+kredit CVE
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kanban FLOSS. Jangan email security@wekan.fi; gunakan advisory GitHub agar maintainer bisa meminta CVE. GHSA dengan perbaikan = 5 bintang, laporan email dengan perbaikan = 3 bintang. Domain publik di luar lingkup (server donasi). Tanpa batas peserta.
+
+### Gitea
+- Resmi: https://github.com/go-gitea/gitea/blob/main/SECURITY.md
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: kredit CVE
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Layanan Git self-hosted. Hanya rilis mayor terbaru dan branch main yang didukung; satu advisory per isu. Tanpa batas peserta.
+
+### OBS Studio / OBS Project
+- Resmi: https://github.com/obsproject/obs-studio/security
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: kontribusi diakui bila laporan unik pertama memicu perubahan
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Perangkat lunak streaming/rekaman. Komitmen konfirmasi awal 72 jam; pengungkapan publik setelah 120 hari. Tanpa batas peserta.
+
+### Home Assistant
+- Resmi: https://www.home-assistant.io/security
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform smart-home. Jangan membuka isu publik. Target respons 7 hari; dijalankan relawan. Tanpa batas peserta.
+
+### VLC / VideoLAN
+- Resmi: https://www.videolan.org/security/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Pemutar media. Buletin keamanan per rilis; isu pustaka pihak ketiga ke upstream. Tanpa batas peserta.
+
+### Mastodon
+- Resmi: https://github.com/mastodon/mastodon/security/policy
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Jaringan sosial terdesentralisasi; ruang lingkup kode di repositori utama, bukan instalasi tertentu. Versi didukung tercantum (5.0/4.7/4.6/4.5). Tanpa batas peserta.
+
+### OCCRP
+- Resmi: https://www.occrp.org/en/responsible-disclosure
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Jaringan jurnalisme investigasi. Gunakan awalan username "bugbounty_" untuk akun evaluasi. Aturan ketat data sensitif (jangan disimpan), tanpa social engineering/phishing/serangan fisik; pelanggar dapat dilarang. Tanpa batas peserta.
+
+### Ushahidi
+- Resmi: https://www.ushahidi.com/security/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform civic-tech/pengumpulan data untuk pemetaan krisis. Riset itikad baik, tanpa pelanggaran privasi atau gangguan layanan. Tanpa batas peserta.
+
+### DHIS2
+- Resmi: https://dhis2.org/trust/vulnerability-policy/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Sistem informasi kesehatan open-source (HISP/Universitas Oslo). Target respons 10 hari kerja. Ruang lingkup: instance privat sendiri, perangkat lunak open-source, dhis2.org dan apps.dhis2.org. Nyatakan YES/NO untuk akreditasi. Tanpa batas peserta.
+
+### One Acre Fund
+- Resmi: https://oneacrefund.org/security/vulnerability-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: belum diverifikasi
+- Reward: belum diverifikasi
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: NGO pertanian untuk petani kecil. Ruang lingkup *.oneacrefund.org; SaaS/cloud pihak ketiga dikecualikan. Tanpa batas peserta.
+
+### United Nations OICT
+- Resmi: https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: Berlaku untuk sumber daya TIK PBB yang dapat diakses publik. Kerahasiaan 90 hari; tingkat keparahan dinilai PBB; nama pelapor dapat dibagikan ke vendor terdampak kecuali diminta lain. Tanpa batas peserta.
+
+### EU4UA
+- Resmi: https://www.eu4ua.org/en/responsible-disclosure-policy
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Asosiasi yang membantu pengungsi Ukraina dan tuan rumah. Ruang lingkup semua aset eu4ua.org kecuali pihak ketiga. Wajib header `X-Bug-Hunter:` dan IP sumber di laporan; hapus PII setelah pengungkapan. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Prancis; ANSSI/CERT-FR

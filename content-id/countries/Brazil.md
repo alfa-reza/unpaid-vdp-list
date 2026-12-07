@@ -22,6 +22,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: pengakuan dijanjikan; ack ≤5 hari kerja; verifikasi security.txt live
 
+### Santana de Parnaíba — Anna-IA Pengungkapan Bertanggung Jawab
+- Resmi: https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: PT
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Asisten AI milik kota. Halaman keamanan (v1.1, Juni/Juli 2026) menyatakan laporan pengungkapan bertanggung jawab diterima melalui kanal institusional Sekretariat Layanan Digital / Departemen AI, dan pelapor kerentanan beriktikad baik tidak akan menghadapi pembalasan. Tidak ada email keamanan khusus, cakupan, SLA, atau otorisasi hukum formal yang dipublikasikan. Target kota dengan pernyataan tertulis anti-pembalasan yang langka.
+
 ## Perusahaan & platform
 
 ### Inter & Co / Banco Inter
@@ -375,3 +385,23 @@
 - Bahasa: PT
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan dijanjikan; kanal temuan pasif; cais@cais.rnp.br, koordinator jaringan akademik nasional; jalur rujukan untuk universitas Brasil tanpa kanal sendiri
+
+### ETIR-UFGD (Universidade Federal da Grande Dourados)
+- Resmi: https://portal.ufgd.edu.br/coordenadoria/coin/etir
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: PT
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Tim insiden universitas yang dibentuk lewat Resolusi 12/2023. Tugasnya mencakup "tratamento de vulnerabilidades". Agen internal dan eksternal dapat melapor melalui email, halaman, telepon (67) 3410-2505, atau meja layanan COIN. Tidak ada ketentuan VDP, safe harbor, atau pengakuan yang dipublikasikan.
+
+### UFSCar security.txt (Universidade Federal de São Carlos)
+- Resmi: https://www.ufscar.br/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: PT/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Berkas RFC 9116 di domain resmi universitas, ditandatangani PGP dan berlaku hingga 2027-06-26. Policy menunjuk https://www.sin.ufscar.br/governanca/politicas-e-normas; kunci PGP di https://www.sin.ufscar.br/chave-pgp.asc. Tidak ada safe harbor, hadiah, atau pengakuan dalam berkas.

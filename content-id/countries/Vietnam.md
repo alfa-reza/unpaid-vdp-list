@@ -33,3 +33,23 @@
 - Bahasa: VI/EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan yang dijanjikan; satu-satunya security.txt provinsi di Vietnam; kontak berupa Gmail pribadi (doanhuumanh@gmail.com); sinyal profesionalisme lemah; kanal temuan pasif
+
+### NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)
+- Resmi: https://canhbao.ncsc.gov.vn/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: VI/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah.
+
+### Vietnam Authority of Information Security (AIS) incident reporting
+- Resmi: https://ais.gov.vn/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: VI
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Halaman Cục An toàn thông tin (Kementerian Informasi dan Komunikasi) menyediakan pelaporan insiden keamanan informasi, berbagi IoC, penipuan identitas, malware, dan penipuan daring. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.

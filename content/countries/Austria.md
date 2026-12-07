@@ -34,6 +34,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no HoF/public recognition promised; automated scanner/pentest tools banned; manual testing only; public unauthenticated surface (banking needs Austrian account)
 
+### ÖBB Group
+- Official: https://konzern.oebb.at/en/contact/informationssicherheit
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DE
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Austrian Federal Railways group. The page is the Security Operations Center reporting channel and asks that it be used only for security vulnerabilities/incidents, not customer service. No participant limit stated.
+
 ## Passive reporting channels (no testing permission)
 
 ### Vienna / WienCERT
