@@ -661,6 +661,556 @@ Platform, proyek open-source, dan program yang tidak terikat satu negara.
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: kredit Hall of Fame untuk laporan diterima + swag Critical–Medium (terverifikasi cuplikan); ⚠️ jangan uji aktif sebelum kebijakan/safe harbor penuh dibaca live; ack 48 jam menurut cuplikan
 
+### Google (Bug Hunters / VRP)
+- Resmi: https://bughunters.google.com/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+kredit CVE
+- Reward: berbayar (Google VRP; amounts by severity/product with bonus multipliers; Android and Chrome have dedicated reward schedules)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: VRP Google & Alphabet mencakup sebagian besar produk Google; ada VRP terpisah untuk Android, Chrome, dan open source; hadiah patch untuk OSS. Kompetisi sangat tinggi (leaderboard global). Kantor pusat: Amerika Serikat. Pembayaran via portal Bug Hunters.
+
+### Microsoft (MSRC Bounty)
+- Resmi: https://www.microsoft.com/en-us/msrc/bounty
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+kredit CVE
+- Reward: berbayar (per-program awards; each Microsoft bounty page lists its own amount ranges)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Program bounty Microsoft mencakup Windows, Azure, M365, Edge, dan produk lain dengan tabel hadiah per kategori; laporan via portal MSRC. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat.
+
+### Apple (Apple Security Bounty)
+- Resmi: https://security.apple.com/bounty/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+kredit CVE
+- Reward: berbayar (up to $2,000,000 for exploit chains; over $5M with bonuses)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Bounty keamanan Apple untuk iOS, macOS, dan layanan Apple dengan kategori hadiah tinggi untuk rantai eksploitasi; laporan via portal keamanan Apple. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat.
+
+### Meta (Meta Bug Bounty)
+- Resmi: https://bugbounty.meta.com/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+kredit CVE
+- Reward: berbayar (maximums per category up to $300,000; Hacker Plus bonuses up to 30%)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Program bug bounty Meta untuk Facebook, Instagram, WhatsApp, dan produk Meta lain; hadiah berdasarkan dampak. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat.
+
+### Amazon Web Services (AWS VDP)
+- Resmi: https://aws.amazon.com/security/vulnerability-reporting/
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+kredit CVE+ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: VDP AWS menerima laporan kerentanan layanan AWS via formulir keamanan; tidak ada tabel bounty publik. Kantor pusat: Amerika Serikat.
+
+### Netflix
+- Resmi: https://hackerone.com/netflix
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: berbayar ($300–$600 low, $600–$2,000 medium, $2,000–$5,000 high, $5,000–$25,000 critical on primary targets)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Program bug bounty Netflix via Bugcrowd untuk layanan streaming dan infrastruktur pendukung. Kompetisi tinggi. Kantor pusat: Amerika Serikat.
+
+### Uber
+- Resmi: https://hackerone.com/uber
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: berbayar ($300 low; $500–$2,500 medium; $4,000–$11,000 high; $11,000–$15,000 critical)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Program bug bounty Uber via HackerOne mencakup aplikasi dan platform Uber. Kompetisi tinggi. Kantor pusat: Amerika Serikat.
+
+### Airbnb
+- Resmi: https://hackerone.com/airbnb
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: berbayar ($249–$250 low; $1,000–$5,000 medium; $10,000–$17,999 high; $18,000–$25,000 critical)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Program bug bounty Airbnb via HackerOne mencakup platform dan aplikasi Airbnb. Kompetisi tinggi. Kantor pusat: Amerika Serikat.
+
+### Salesforce
+- Resmi: https://hackerone.com/salesforce
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: uji di edisi trial/demo; kompetisi tinggi; HQ AS.
+
+### Spotify
+- Resmi: https://hackerone.com/spotify
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~13 jam; sinyal 2.0; kompetisi tinggi; HQ Swedia.
+
+### TikTok
+- Resmi: https://hackerone.com/tiktok
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: sebagian aset dikecualikan sementara/dijeda; induk ByteDance (Tiongkok); HQ TikTok Singapura/LA; respons ~3 jam.
+
+### LinkedIn
+- Resmi: https://hackerone.com/linkedin
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~3 jam; sinyal 1.0; bagian dari Microsoft; kompetisi tinggi; HQ AS.
+
+### PayPal
+- Resmi: https://hackerone.com/paypal
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame+ucapan terima kasih
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: merek PayPal, Venmo, Xoom, Braintree, Hyperwallet; target respons 2 hari kerja, hadiah 15–30 hari; produk AI/ML masuk lingkup; HQ AS.
+
+### Adobe
+- Resmi: https://www.adobe.com/trust/security/bug-bounty.html
+- Kanal: Intigriti
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Commerce, Express, Stock, Acrobat Web, Firefly, ColdFusion; kiriman email PGP diterima; kompetisi sangat tinggi; HQ AS.
+
+### IBM
+- Resmi: https://hackerone.com/ibm
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: kredit CVE
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: target respons 7 hari kerja; ~5.500 laporan diselesaikan sejak 2018; formulir anonim tersedia; HQ AS.
+
+### Intel
+- Resmi: https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail
+- Kanal: Intigriti
+- Safe harbor: parsial
+- Pengakuan: kredit CVE
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CPU, server, wireless, Ethernet, penyimpanan, chipset, GPU, cloud; semua laporan via Intigriti; HQ AS.
+
+### Oracle
+- Resmi: https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/
+- Kanal: email
+- Safe harbor: parsial
+- Pengakuan: kredit CVE
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: pelanggan via My Oracle Support; lainnya email secalert_us@oracle.com; PGP dianjurkan; HQ AS.
+
+### NVIDIA
+- Resmi: https://www.nvidia.com/en-us/product-security/report-vulnerability/
+- Kanal: Intigriti
+- Safe harbor: parsial
+- Pengakuan: kredit CVE+ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: menerima laporan AI (prompt injection, data poisoning); Mellanox via formulir terpisah; HQ AS.
+
+### Alibaba Security Response Center (ASRC)
+- Resmi: https://asrc.alibaba.com/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: diskresioner
+- Bahasa: ZH
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: mencakup produk Alibaba Group; kontak security@service.alibaba.com; kompetisi sangat tinggi; HQ Tiongkok (Hangzhou).
+
+### Tencent Security Response Center (TSRC)
+- Resmi: https://security.tencent.com/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: diskresioner
+- Bahasa: ZH
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: spesifikasi pengujian TSRC v2.0; mencakup produk Tencent; HQ Tiongkok (Shenzhen).
+
+### Baidu Security Response Center (BSRC)
+- Resmi: https://bsrc.baidu.com/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: diskresioner
+- Bahasa: ZH
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: mengumpulkan kerentanan lini produk Baidu; peringkat kontribusi; HQ Tiongkok (Beijing).
+
+### X / xAI
+- Resmi: https://hackerone.com/x
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: mencakup produk X dan xAI; respons ~1 hari; kompetisi sangat tinggi; HQ AS.
+
+### GitHub
+- Resmi: https://hackerone.com/github
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: syarat sinyal 3.0; respons ~1 minggu; kompetisi tinggi; HQ AS.
+
+### GitLab
+- Resmi: https://hackerone.com/gitlab
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~1 jam; dikelola H1; perusahaan remote, HQ AS.
+
+### Atlassian
+- Resmi: https://bugcrowd.com/atlassian
+- Kanal: Bugcrowd
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aktif sejak Nov 2023; rating lingkup 4/4; 75% divalidasi/ditolak ~2 bulan; kompetisi sangat tinggi; HQ Australia (Sydney).
+
+### Cloudflare
+- Resmi: https://hackerone.com/cloudflare
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: lingkup terbuka (semua aset milik perusahaan berdasarkan dampak); respons ~11 jam; kompetisi tinggi; HQ AS.
+
+### Mozilla
+- Resmi: https://www.mozilla.org/en-US/security/bug-bounty/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: kredit CVE
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Firefox, Thunderbird, layanan web; duplikat dalam 48 jam dibagi; HQ AS.
+
+### Shopify
+- Resmi: https://hackerone.com/shopify
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~3 hari; rata-rata hadiah kritis tertinggi di ronde ini; kompetisi tinggi; HQ Kanada (Ottawa).
+
+### Stripe
+- Resmi: https://hackerone.com/stripe
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: dikelola H1; respons ~1 jam; kompetisi tinggi; HQ AS.
+
+### Booking.com
+- Resmi: https://hackerone.com/bookingcom
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: dikelola H1; respons hampir nol; triase ~3,5 hari; kompetisi tinggi; HQ Belanda (Amsterdam).
+
+### MercadoLibre
+- Resmi: https://hackerone.com/mercadolibre
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: dikelola H1; respons ~1 jam; kompetisi tinggi; HQ Argentina (Buenos Aires).
+
+### Samsung Mobile Security Rewards Program
+- Resmi: https://security.samsungmobile.com/rewardsProgram.smsb
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: ponsel, tablet, wearable, PC, layanan/aplikasi; kompetisi sangat tinggi; HQ Korea Selatan (Suwon).
+
+### ByteDance Security Response Center (ByteSRC)
+- Resmi: https://src.bytedance.com/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: ZH
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aturan penanganan laporan V6.0; spesifikasi laporan AI; sebagian lingkup bisnis dikecualikan; kompetisi sangat tinggi; HQ Tiongkok (Beijing).
+
+### Cisco
+- Resmi: https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: kredit CVE
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: VDP + bounty opsional; sebagian bounty privat/invite-only; kompetisi tinggi; HQ AS (San Jose).
+
+### Dell Technologies (Application Bug Bounty)
+- Resmi: https://bugcrowd.com/engagements/dell-com
+- Kanal: Bugcrowd
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aktif sejak Jul 2019; hanya halaman dell.com/delltechnologies.com yang masuk lingkup; rating lingkup 2/4; HQ AS (Round Rock).
+
+### HP (Coordinated Vulnerability Disclosure)
+- Resmi: https://enable.hp.com/potentialsecurityvulnerability-report
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: konfirmasi penerimaan ≤2 hari kerja; pengungkapan terkoordinasi; HQ AS (Palo Alto).
+
+### Lenovo (PSIRT Vulnerability Disclosure Policy)
+- Resmi: https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CVD; pengujian non-komersial beriktikad baik diizinkan; HQ Tiongkok (Beijing)/AS (Morrisville).
+
+### SAP (Security Issue Management)
+- Resmi: https://www.sap.com/about/trust-center/security/incident-management.html
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: pelanggan via support; non-pelanggan dapat melapor produk/domain SAP; patch bulanan; HQ Jerman (Walldorf).
+
+### Visa Vulnerability Disclosure Program
+- Resmi: https://www.visa.com/en-us/company/vulnerability-disclosure
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aturan mendefinisikan pengujian resmi; respons awal cepat; HQ AS (San Francisco).
+
+### Mastercard Public Bug Bounty
+- Resmi: https://bugcrowd.com/engagements/mastercard
+- Kanal: Bugcrowd
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aktif sejak Agu 2016; 75% divalidasi/ditolak ≤17 hari; rating lingkup 3/4; HQ AS (Purchase).
+
+### Coinbase
+- Resmi: https://hackerone.com/coinbase
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: bursa kripto besar; dikelola H1; efisiensi respons tinggi; kompetisi tinggi; HQ AS.
+
+### Klarna
+- Resmi: https://hackerone.com/klarna
+- Kanal: HackerOne
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~2 jam; sinyal 2.0; kompetisi tinggi; HQ Swedia (Stockholm).
+
+### United Airlines VDP
+- Resmi: https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: ucapan terima kasih
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: situs web, aplikasi, platform digital; aturan di united.com berlaku; HQ AS (Chicago).
+
+### Delta Air Lines Vulnerability Disclosure Guidelines
+- Resmi: https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: aset Delta termasuk situs dan aplikasi mobile; HQ AS (Atlanta).
+
+### Lufthansa
+- Resmi: https://hackerone.com/lufthansa
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: halaman H1 mencantumkan worldshop.eu dan pre-flight-shopping.com serta menyatakan belum ada pedoman; Lufthansa Group pelopor bug bounty maskapai Eropa; HQ Jerman.
+
+### Qantas Group VDP
+- Resmi: https://www.qantas.com/.well-known/security.txt
+- Kanal: Bugcrowd
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: kirim via qantas-vdp-ess@submit.bugcrowd.com; akun Bugcrowd dianjurkan; daftar aktivitas terlarang ketat; HQ Australia (Sydney).
+
+### AT&T Bug Bounty
+- Resmi: https://hackerone.com/att
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: situs, API, aplikasi mobile, perangkat; pengecualian SupplierGateway, Xandr, DIRECTV LA, WarnerMedia/HBO; HQ AS (Dallas).
+
+### Deutsche Telekom Bug Bounty
+- Resmi: https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: lingkup telekom.de/.net/.com, t-systems.com, open-telekom-cloud.com; T-Mobile US terpisah; CVE PHP RCE dikecualikan; HQ Jerman (Bonn).
+
+### Vodafone
+- Resmi: https://hackerone.com/vodafone
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: banyak IP milik pelanggan - validasi kepemilikan sebelum melapor; tanpa izin menguji layanan pihak ketiga; HQ Inggris (Newbury/London).
+
+### Telefónica
+- Resmi: https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/ES
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: program penemuan kerentanan global + RedTeam internal + CSIRT; HQ Spanyol (Madrid).
+
+### T-Mobile US Bug Bounty
+- Resmi: https://www.t-mobile.com/privacy-center/education/bug-bounty
+- Kanal: Bugcrowd
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: anak perusahaan Deutsche Telekom; lingkup & hadiah di halaman Bugcrowd; HQ AS (Bellevue).
+
+### Grab
+- Resmi: https://hackerone.com/grab
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: respons ~4 jam; sinyal 1.0; ride-hailing, pengiriman, pembayaran; kompetisi tinggi; HQ Singapura.
+
+### Gojek (GoTo Group)
+- Resmi: https://hackerone.com/gojek
+- Kanal: HackerOne
+- Safe harbor: parsial
+- Pengakuan: Hall of Fame
+- Reward: dibayar
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: kebijakan terakhir 2022; rata-rata 2 tahun 11 bulan sampai hadiah (lambat) - siap menunggu; bagian GoTo Group; HQ Indonesia (Jakarta).
+
+### Traveloka VDP
+- Resmi: https://www.traveloka.com/en-en/vulnerability-disclosure-program
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: kebijakan Des 2023; berlaku untuk semua aset digital Traveloka; pelaporan rahasia; HQ Indonesia (Jakarta).
+
+### Orange Cyberdefense Vulnerability Disclosure Policy
+- Resmi: https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: VDP publik untuk domain Orange Cyberdefense Group (vulnerability@orangecyberdefense.com; PGP tersedia); *.orange.com dan *.orange-business.com di luar cakupan. Kebijakan berkomitmen tidak menempuh tindakan hukum terhadap peneliti beritikad baik yang mengikuti prinsipnya, mengonfirmasi laporan dalam 5 hari kerja, dan mengakui kontribusi secara publik atas permintaan setelah perbaikan. Tanpa program hadiah. Berbeda dari kanal insiden Orange CERT-CC dan bounty privat Orange France di YesWeHack.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Prancis; ANSSI/CERT-FR
@@ -829,7 +1379,7 @@ Platform, proyek open-source, dan program yang tidak terikat satu negara.
 - Safe harbor: tidak ada
 - Pengakuan: tidak ada
 - Reward: tidak ada
-- Bahasa: kesehatan/perencanaan Nil & konsulat Aswan (Sudan); —
+- Bahasa: kesehatan/perencanaan Nil & konsulat Aswan (Sudan)
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: tanpa pengakuan yang dijanjikan; kanal temuan pasif; security.txt per target (terkonfirmasi agregator; baca live): https://nilehealth.gov.sd/.well-known/security.txt dan https://nileplaning.gov.sd/.well-known/security.txt (keduanya mencantumkan Gmail pribadi alnfeedabi@gmail.com), https://sudanconsulate-aswan.gov.sd/.well-known/security.txt (Gmail pribadi Abubark5974@gmail.com); identitas institusi belum terkonfirmasi; ⚠️ konflik bersenjata; hanya temuan insidental pasif, jangan pernah uji aktif
 
@@ -952,3 +1502,33 @@ Platform, proyek open-source, dan program yang tidak terikat satu negara.
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: tanpa pengakuan yang dijanjikan; CSIRT jaringan riset/pendidikan; kontak peneliti publik belum ditemukan; kanal temuan pasif
+
+### Emirates Group
+- Resmi: https://www.emirates.com/english/information/cybersecurity/
+- Kanal: email
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai).
+
+### Singapore Airlines
+- Resmi: https://www.singaporeair.com/feedback-form/
+- Kanal: portal
+- Safe harbor: parsial
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
+
+### Verizon
+- Resmi: https://www.verizon.com/solutions-and-services/report-security-vulnerability/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge).

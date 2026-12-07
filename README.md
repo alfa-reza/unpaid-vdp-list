@@ -2,7 +2,7 @@
 
 A curated worldwide directory of **Vulnerability Disclosure Programs (VDPs)** and official security reporting channels across **144 countries** plus multi-country platforms.
 
-> **Verification & legal notice:** This list contains **532 VDPs** (programs with a written disclosure policy) and **400 passive reporting channels** (official `security.txt` or CSIRT contacts without testing permission), totaling **932 entries** as of 7 December 2026. Of these, **349 entries are marked `Status: verify-live`** and still require re-reading the live official page before testing. Nothing in this repository is **legal advice** or authorization to test; always check current program terms and local law first.
+> **Verification & legal notice:** This list contains **587 VDPs** (programs with a written disclosure policy) and **403 passive reporting channels** (official `security.txt` or CSIRT contacts without testing permission), totaling **990 entries** as of 7 December 2026. Of these, **352 entries are marked `Status: verify-live`** and still require re-reading the live official page before testing. Nothing in this repository is **legal advice** or authorization to test; always check current program terms and local law first.
 
 [Versi Bahasa Indonesia](README-id.md) · [Guide, field legend & safety rules](GUIDE.md) · [Traps & warnings](content/traps.md) · [Verification gaps](content/verification-gaps.md) · [Contributing](CONTRIBUTING.md)
 
@@ -78,9 +78,9 @@ The 20 targets below are selected for **beginners seeking a first public credit*
 | [Cyprus](content/countries/Cyprus.md) | 0 | 1 |
 | [Czech Republic](content/countries/Czech-Republic.md) | 0 | 2 |
 | [Côte d'Ivoire](content/countries/Cote-d-Ivoire.md) | 0 | 2 |
-| [DR Congo](content/countries/DR-Congo.md) | 0 | 2 |
 | [Denmark](content/countries/Denmark.md) | 4 | 0 |
 | [Dominican Republic](content/countries/Dominican-Republic.md) | 2 | 0 |
+| [DR Congo](content/countries/DR-Congo.md) | 0 | 2 |
 | [Ecuador](content/countries/Ecuador.md) | 2 | 3 |
 | [Egypt](content/countries/Egypt.md) | 6 | 2 |
 | [Estonia](content/countries/Estonia.md) | 2 | 0 |
@@ -186,7 +186,7 @@ The 20 targets below are selected for **beginners seeking a first public credit*
 | [Vietnam](content/countries/Vietnam.md) | 2 | 1 |
 | [Zambia](content/countries/Zambia.md) | 2 | 0 |
 | [Zimbabwe](content/countries/Zimbabwe.md) | 0 | 1 |
-| [Global & multi-country programs](content/global.md) | 65 | 29 |
+| [Global & multi-country programs](content/global.md) | 120 | 32 |
 
 ## License
 

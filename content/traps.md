@@ -42,7 +42,7 @@ Programs and patterns to avoid. Entries removed from the main list as ineligible
 - **Afghanistan**: no registered national CERT; the only indexed government security.txt uses the placeholder `security@example.com` (unusable); the Al-Khandaq `.af` disclosure channel is record-only. Do not test Afghan assets without legal advice and clear written authorization.
 - **CSI3 Forensic Police (Thailand)**: security.txt (`saraban_csi03.pfs@police.go.th`, aggregator-sourced) on a sensitive law-enforcement target. Passive at most; consider avoiding entirely.
 - **Vendor security.txt is not a local program**: most government security.txt files found in Kyrgyzstan, Cambodia, Laos, Myanmar, Thailand, the Philippines, and Nepal municipalities are Moodle/Nextcloud/Gitea vendor files (e.g., CEIR Myanmar's vendor contact). Credit goes to the software vendor, not the local agency.
-- **Qarabug `*.gov.az` outside an active round**: the 2025 round has ended; testing Azerbaijani government domains outside a live program period is unprotected.
+- **Qarabug `*.gov.az` outside an active period**: the 2025 testing period has ended; testing Azerbaijani government domains outside a live program period is unprotected.
 - **Company safe harbor binds only the company**: outside a program's written scope, illegal-access law still applies (Uzbekistan Criminal Code Art. 278, Pakistan PECA, Bangladesh DSA/CSA, Malaysia Computer Crimes Act 1997, Vietnam Cybersecurity Law, Thailand Computer Crime Act).
 - **U Mobile & UOB Thailand rights assignment**: both are formal VDPs but offer no safe harbor or recognition and take assignment of report rights (U Mobile bans disclosing that you reported). Public credit value is near zero; passive findings only.
 - **Birinchi Shop real orders**: never place real orders while testing; the call center phones real people for every order.
@@ -104,3 +104,9 @@ Programs and patterns to avoid. Entries removed from the main list as ineligible
 - **VUB Bug Hunt (Belgium)**: students only. **KU Leuven Online Enrollment**: login-only, paid.
 - **Kemendikdasmen Bug Bounty (Indonesia)**: only active students, teachers, or lecturers in DAPODIK/PDDIKTI.
 - **NVDP Bangladesh (BCSI)**: invite-only, likely paid, international eligibility doubtful.
+
+Big-company additions (7 Dec 2026):
+
+- **Tokopedia Bug Bounty (CLOSED)**: CLOSED to new reports; only pending valid reports are handled by email; contact security@bytedance.com.
+- **Sea / Shopee (private program)**: Sea business units: Garena, Shopee, Monee; researchers without an invite can report via security@sea.com.
+- **Orange France (YesWeHack)**: the Orange France bug bounty is a private, invite-based program; there is no public self-signup. The public route is the Orange Cyberdefense VDP (listed in global.md).
