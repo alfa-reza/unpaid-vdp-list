@@ -22,6 +22,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: poin reputasi + kemungkinan Hall of Fame organisasi tuan rumah pada jalur VDP; ToS platform §6 mewajibkan organisasi peserta memberi safe harbor; pantau program publik baru (terutama VDP pemerintah); jalur BBP berbayar (USD 50–50.000+) berjalan berdampingan; hanya jalur VDP yang masuk daftar ini
 
+### Earthlink Iraq
+- Resmi: https://earthlink.iq/en/bug-bounty-program/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: berbayar ($250–$2.000 berdasarkan CVSS; diskresioner)
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, "kerentanan apa pun yang memengaruhi pengguna/server"; DDoS dikecualikan. Tanpa SLA dan tanpa perlindungan hukum tertulis; ada bounty tetapi pengujian aktif berisiko hukum.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Kementerian Komunikasi; MOC

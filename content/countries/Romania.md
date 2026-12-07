@@ -24,6 +24,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: discovery credit on request; cross-tenant/RBAC targets; very low competition
 
+### Banca Transilvania
+- Official: https://www.bancatransilvania.ro/responsible-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN/RO
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit.
+
+### VITAL S.A.
+- Official: https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati
+- Channel: email
+- Safe harbor: explicit
+- Recognition: thanks
+- Reward: none
+- Language: RO/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### DSP Bihor; Direcția de Sănătate Publică Bihor

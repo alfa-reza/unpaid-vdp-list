@@ -104,3 +104,26 @@ Programs and patterns to avoid. Entries removed from the main list as ineligible
 - **VUB Bug Hunt (Belgium)**: students only. **KU Leuven Online Enrollment**: login-only, paid.
 - **Kemendikdasmen Bug Bounty (Indonesia)**: only active students, teachers, or lecturers in DAPODIK/PDDIKTI.
 - **NVDP Bangladesh (BCSI)**: invite-only, likely paid, international eligibility doubtful.
+
+Additional entries (7 Dec 2026):
+
+- **Stockholms universitet**: The file's Contact is "soc@sitevision.se"; the SOC of Sitevision, the university's web-platform vendor; not Stockholm University.
+- **Universitat Politècnica de València (UPV)**: The policy is explicit: "la UPV no autoriza en forma alguna la realización de búsquedas de vulnerabilidad en sus sistemas sin una autorización previa expresa." Only casual, untested findings on the isolated *.webs.upv.es domain are welcomed.
+- **GTBank security.txt**: The security.txt Contact is web@sgroup.com.au, a third-party vendor address, not GTBank.
+- **CERT.ao (ineligible for now)**: National CERT created under Angola's National Cybersecurity Centre (Presidential Decree 263/25).
+- **inwi (Morocco)**: HackerOne external program with "no known guidelines".
+- **Attijariwafa Bank (Morocco)**: HackerOne security page with no public policy text, scope or reward.
+- **Société Générale Algérie (Algeria)**: Its security.txt is the Société Générale group VDP (cert.sg@socgen.com, vdp.societegenerale.com) inherited from the parent, not an Algerian program.
+- **Tunisie Telecom**: HackerOne external program with no known guidelines or public policy.
+- **Dubai Municipality (UAE)**: No municipal VDP.
+- **Department of Municipalities and Transport (DMT) Abu Dhabi (UAE)**: No own VDP; the contact page lists municipal service contacts only.
+- **QNB (Qatar)**: HackerOne external program with no known guidelines or public policy.
+- **stc (Saudi Arabia)**: HackerOne profile only (joined 2019, no reports or program policy).
+- **KACST (Saudi Arabia)**: HackerOne external program with no known guidelines.
+- **Bank Muscat (Oman)**: HackerOne external program with no known guidelines; no security.txt on bankmuscat.com per third-party scan.
+- **Vodafone Egypt**: HackerOne external program with no known guidelines; a Vodafone Group policy elsewhere is not an Egyptian program.
+- **MediaMarkt Türkiye**: Turkish retail page points to MediaMarktSaturn's group VDP; this is a parent-company program, not a Turkish one.
+- **Garanti BBVA International**: This is GarantiBank International N.V., a Dutch entity (Amsterdam), not a Turkish program.
+- **KLM (Qatar / Türkiye local pages)**: KLM is a Dutch airline; the .qa/.com.tr pages are local renderings of the group CVD.
+- **Saudi government security.txt cluster (vendor-enabled)**: Contacts inherited from platform vendors rather than the entity: link.ncm.gov.sa and link.pif.gov.sa → security@bitly.com; mycloud.modon.gov.sa, sharek.moitp.gov.sa, externalshare.scisp.gov.sa, filesharing.dga.gov.sa → HackerOne/Nextcloud; survey.snih.gov.sa → Qualtrics; majles.fac.gov.sa and majles.sda.gov.sa → aabdelazim@sure.com.sa.
+- **HackerOne response-policy shells (Ecobank, Vodacom, inwi)**: empty response-policy pages with no working public program behind them; do not treat as VDPs.

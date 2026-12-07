@@ -24,6 +24,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: janji pengakuan samar ("recognize your generosity"); minta pengakuan tertulis; CVD resmi operator terbesar Thailand; pemindai kerentanan eksplisit dilarang; pengujian manual minimal saja; PGP diminta; laporan wajib bernama (tidak anonim); vulnerability@ais.co.th
 
+### SCB Vulnerability Exposure Program
+- Resmi: https://www.scb.co.th/en/about-us/scb-vulnerability-exposure
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: dibayar
+- Bahasa: EN/TH
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Mencakup seluruh produk dan layanan SCB serta komponen pihak ketiga; tidak termasuk phishing, social engineering, keamanan fisik, dan DoS. Laporan melalui formulir pada platform Vulnerability Disclosure Policy. Hanya laporan baru yang valid yang diberi hadiah, dan satu hadiah per kerentanan di seluruh SCBX Group. Tidak ada klausul safe harbor hukum eksplisit atau Hall of Fame publik di halaman tersebut.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### NABC; National Agricultural Big Data Center
@@ -37,7 +47,7 @@
 - Catatan: tanpa pengakuan yang dijanjikan; kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th; kanal temuan pasif
 
 ### DOT Knowledge
-- Resmi: —
+- Resmi: -
 - Kanal: email security@dot.go.th (tercantum di agregator, belum terverifikasi)
 - Safe harbor: tidak ada
 - Pengakuan: tidak ada
@@ -75,3 +85,13 @@
 - Bahasa: EN/TH
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan; ⚠️ kelas lemah: pelapor melepaskan ekspektasi insentif apa pun dan mengalihkan seluruh hak atas kerentanan; dalam praktik hanya temuan pasif
+
+### ThaiCERT (NCERT) incident coordination
+- Resmi: https://www.thaicert.or.th/en/support-coordination-activities/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: TH/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.

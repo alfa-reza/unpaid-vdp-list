@@ -34,6 +34,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa HoF/pengakuan publik terjanji; tools scanner/pentest otomatis dilarang; pengujian manual saja; permukaan publik unauthenticated (perbankan butuh akun Austria)
 
+### ÖBB Group
+- Resmi: https://konzern.oebb.at/en/contact/informationssicherheit
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DE
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Grup kereta api federal Austria. Halaman adalah kanal Security Operations Center; hanya untuk kerentanan/insiden keamanan, bukan layanan pelanggan. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Wina / WienCERT

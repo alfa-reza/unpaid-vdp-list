@@ -176,6 +176,28 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: CVEs published (reporter-name credit unconfirmed; ask in first email); volunteer-run; concise PoC appreciated
 
+### Stadtwerke Bielefeld-Gruppe
+- Official: https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: PDF policy covering the entire Stadtwerke Bielefeld group incl. subsidiaries. Reports via the web form at stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." No obligation to grant remuneration or a bonus; recognition at the affected company's discretion.
+
+## Universities & institutions
+
+### Universität Stuttgart (RUS-CERT)
+- Official: https://cert.uni-stuttgart.de/responsible-disclosure
+- Channel: email
+- Safe harbor: none
+- Recognition: letter of appreciation
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: mail@cert.uni-stuttgart.de. Rules prohibit downloading/uploading/changing/deleting data, code execution, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." A "Dankesschreiben" (letter of thanks) can be issued for qualified vulnerabilities on request. No explicit no-legal-action promise.
+
 ## Passive reporting channels (no testing permission)
 
 ### AKDB
@@ -237,3 +259,43 @@
 - Language: EN/DE
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: permission first
+
+### Goethe-Universität Frankfurt
+- Official: https://assets.uni-frankfurt.de/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DE
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.
+
+### Universität zu Köln
+- Official: https://uni-koeln.de/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DE
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact it-sicherheit@uni-koeln.de plus the ITCC security operations page; S/MIME certificates provided for encrypted mail. Reporting channel only.
+
+### Universität Augsburg
+- Official: https://www.uni-augsburg.de/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact abuse@uni-augsburg.de; points to the university security page (https://www.uni-augsburg.de/sicherheit) and privacy policy. No testing authorization in the file.
+
+### Stadtwerke München (SWM)
+- Official: https://www.swm.de/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/DE
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact security@swm.de; expires 2027-01-26. Utility of the City of Munich; the file is a contact channel only. Distinct from the already-catalogued City of Munich entry.

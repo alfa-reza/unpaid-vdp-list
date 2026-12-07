@@ -53,3 +53,13 @@
 - Language: FR
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems
+
+### Senegal Customs (Douanes) security.txt
+- Official: https://douanes.sn/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: FR/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.

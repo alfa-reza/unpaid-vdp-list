@@ -45,6 +45,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: Security Hall of Fame; minta konfirmasi anti-penuntutan tertulis sebelum pengujian aktif (PECA); platform AI coding (permukaan sandbox WASM); security@pak-llm.com
 
+### Malkiyat Responsible Disclosure Policy
+- Resmi: https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (alamat disamarkan alat pengambil data); tersedia kunci PGP. Komitmen kerahasiaan 90 hari.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### NCCIA

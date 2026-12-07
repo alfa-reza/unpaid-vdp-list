@@ -96,6 +96,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: kredit profil/leaderboard Intigriti; validasi Critical 2 hari kerja; token diskresioner €25/€50; mengungkapkan fakta laporan pun dilarang tanpa persetujuan tertulis; ⚠️ jangan sentuh sistem/perangkat klinis
 
+### Aargau Verkehr AG
+- Resmi: https://www.aargauverkehr.ch/vdp
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: kontribusi diakui bila laporan unik pertama memicu perubahan
+- Reward: tidak ada
+- Bahasa: EN/DE
+- Terakhir dicek: 2026-12-07 · Status: verify-live
+- Catatan: Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Kanton St. Gallen

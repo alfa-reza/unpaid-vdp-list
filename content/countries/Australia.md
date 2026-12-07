@@ -196,6 +196,38 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: Open to international researchers. finder credit + LinkedIn link (8 contributors incl. Indonesian researcher); response ≤10 workdays; reports go to customer-service mailbox; use a clear subject
 
+### Heidi Health
+- Official: https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit.
+
+### Ausgrid
+- Official: https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.
+
+## Universities & institutions
+
+### Museum of Australian Democracy
+- Official: https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program
+- Channel: email
+- Safe harbor: none
+- Recognition: contributing researchers register
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### Cricket Australia

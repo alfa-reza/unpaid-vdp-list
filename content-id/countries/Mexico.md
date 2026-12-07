@@ -22,6 +22,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Terbuka untuk peneliti internasional. kredit HackerOne
 
+### ENSEP (Escuela Normal Superior del Estado de Puebla): Pengungkapan Kerentanan Bertanggung Jawab
+- Resmi: https://ensep.edu.mx/seguridad
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ES
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Undangan pengungkapan bertanggung jawab yang eksplisit untuk portal institusi. Laporan harus memuat alamat terdampak, deskripsi, langkah reproduksi minimal, perkiraan dampak, bukti tanpa kata sandi/data pribadi, dan kontak. Tidak ada hadiah, pengakuan, atau safe harbor hukum. VDP eksplisit yang langka di pendidikan publik Meksiko.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### CERT-MX

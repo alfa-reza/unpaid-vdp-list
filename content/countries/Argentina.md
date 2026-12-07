@@ -64,7 +64,7 @@
 - Reward: none
 - Language: ES
 - Last checked: 2026-12-07 · Status: verify-live
-- Notes: ⚠️ No testing authorization; written permission first / channel not yet active. Ley 9.726 regulates the VDP; ⚠️ program channel not active yet; do not test until the regulation takes effect (~13 Dec 2026); Ley 9.726 art. 30 confirms a good-faith non-litigation design
+- Notes: ⚠️ No testing authorization; written permission first / channel not yet active. Ley 9.726 regulates the VDP; ⚠️ program channel not active yet; do not test until the regulation takes effect (~13 Dec 2026); Ley 9.726 art. 30 confirms a good-faith non-litigation design Rechecked 2026-12-07 (round 5): no public reporting channel found yet (security.txt timed out; no form or email published); implementing regulation due mid-December 2026; status remains verify-live.
 
 ### BA-CSIRT CABA
 - Official: https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos
@@ -125,3 +125,23 @@
 - Language: ES
 - Last checked: 2026-12-07 · Status: verified
 - Notes: ⚠️ Testing prohibited; passive/incidental findings only. no recognition promised; passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively
+
+### ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form
+- Official: https://servicioscf.arca.gob.ar/vdp/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: ES
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program.
+
+### CERTUNLP (Universidad Nacional de La Plata): CSIRT
+- Official: https://www.cert.unlp.edu.ar/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: ES
+- Last checked: 2026-12-07 · Status: verified
+- Notes: University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel.

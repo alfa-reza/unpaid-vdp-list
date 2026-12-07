@@ -93,3 +93,23 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Open to international researchers. no recognition promised; passive-findings channel; privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP
+
+### National Computer Emergency Response Team (NCERT / CERT-PH) incident submission
+- Official: https://www.ncert.gov.ph/submit-an-incident/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/TL
+- Last checked: 2026-12-07 · Status: verified
+- Notes: The national CERT under the DICT Cybersecurity Bureau accepts incident reports (email and phone contacts are published on the page; the email address was redacted by the fetch tool). NCERT also publishes advisories. No public VDP terms, safe harbor, HoF or bounty are stated.
+
+### Valenzuela City security.txt
+- Official: https://nocontact.valenzuela.gov.ph/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/TL
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization, citing RA 10175. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation.

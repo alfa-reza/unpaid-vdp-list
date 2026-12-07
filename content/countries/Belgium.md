@@ -134,6 +134,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Intigriti Security Hall of Fame for previously unknown vulns; quiet program; no test credentials in VDP (see paid sibling); ⚠️ health data; minimal proof
 
+### PSA Antwerp / PSA Zeebrugge
+- Official: https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf
+- Channel: email
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Container-terminal operator; scope limited to psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be and the PSA Optritruck/Optibarge apps; excludes third-party products. Belgian CVDP model; report via structured form (Annex I). Additional official link: (Zeebrugge mirror: https://www.psa-zeebrugge.be/sites/psa-zeebrugge/files/2026-09/psaz---responsible-disclosure.pdf)
+
+### Port of Antwerp-Bruges
+- Official: https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd
+- Channel: Intigriti
+- Safe harbor: explicit
+- Recognition: none
+- Reward: not stated on the official page
+- Language: EN
+- Last checked: 2026-12-07 · Status: verify-live
+- Notes: Major European port; research via Intigriti only; Intigriti programme page https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Duplicate reports across shared codebase are treated as duplicates. No participant limit stated.
+
 ## Universities & institutions
 
 ### VUB Bug Hunt
@@ -146,3 +166,15 @@
 - Restriction: VUB students only
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Official Bug Hunt page (NL: https://ivp.vub.be/bug-hunt/): the program is for VUB students; general reporting via ServiceNow/helpdesk@vub.be; recognition = "contributors to VUB Security" list (last updated Jan 2017, page still live); no safe harbor (criminal-law warning); testing outside Bug Hunt is not authorized
+
+## Passive reporting channels (no testing permission)
+
+### Brussels Airlines
+- Official: https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Airline statement: "We investigate all reports of security vulnerabilities affecting our web presence." No policy details, SLA or safe harbor published. Passive channel.

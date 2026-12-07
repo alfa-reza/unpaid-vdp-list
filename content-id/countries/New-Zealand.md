@@ -24,3 +24,13 @@
 - Batasan: pembatasan kelayakan lokal (lihat catatan)
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: tanpa pembayaran moneter; disclosure publik dilarang; program unauthenticated; ⚠️ perbankan; pengujian pemegang akun saja
+
+### Air New Zealand
+- Resmi: https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI.

@@ -85,3 +85,13 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan; info@ipsewa.com
+
+### National Cyber Security Center (NCSC) contact channel
+- Resmi: https://ncsc.gov.np/contact-us/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: NE/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory.

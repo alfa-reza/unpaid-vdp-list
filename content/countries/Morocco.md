@@ -62,6 +62,27 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; ack 48 working hours; small SaaS (invoicing/stock/CRM) with broad IDOR/business-logic surface; disclosure clause is section 9 of the legal notice
 
+### Pathé Cinémas Maroc
+- Official: https://www.pathe.ma/fr/info/cvd
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: thanks
+- Reward: discretionary
+- Language: FR
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Group CVD shared across pathe.ma, s./c.pathe.ma and the common mobile apps, alongside France, Netherlands, Belgium, Switzerland, Senegal, Tunisia and Côte d'Ivoire. Response within 5 business days. No participant cap. No AI rules stated.
+
+### Sisal Jeux Maroc
+- Official: https://www.coteetsport.ma/politique-divulgation-responsable
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: discretionary
+- Language: EN/FR
+- Restriction: minimum age 18
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Manual testing preferred; automated tooling limited to 5 req/s. Broad web vulnerability classes in scope; DoS, social engineering and third-party services excluded. Initial response in "a few business days"; no fix SLA published. No foreign-researcher limit. No AI rules stated.
+
 ## Passive reporting channels (no testing permission)
 
 ### maCERT / DGSSI
@@ -123,3 +144,33 @@
 - Language: FR/EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: no recognition promised; academic CSIRT for MARWAN institutions; email/PGP not yet obtained; passive-findings channel
+
+### CERT-BAM (Bank Al-Maghrib)
+- Official: https://www.bkam.ma/fr/Cert-bam
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: FR/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Central-bank CERT with PGP key (0xF4A63015). Incident reporting only; no public VDP, scope, recognition or SLA. maCERT (already catalogued) is the national channel.
+
+### datasouv.ma
+- Official: https://datasouv.ma/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: FR/EN/AR
+- Last checked: 2026-12-07 · Status: verified
+- Notes: security.txt points its Policy field to a privacy-policy anchor (`#securite-divulgation-responsable`). No standalone VDP text, scope or SLA observed. Passive only.
+
+### KFC (kfc.ma)
+- Official: https://www.kfc.ma/security
+- Channel: email
+- Safe harbor: none
+- Recognition: credit on request
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: The page describes an async decision/engineering product, not the restaurant chain. 72-hour acknowledgement target; no scope, SLA or legal protection. RFC 9116 contact details referenced. Passive only.

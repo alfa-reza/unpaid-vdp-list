@@ -220,6 +220,26 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: RFC 2350 resmi (v1.0, 17 Jan 2020): penanganan kerawanan hanya untuk pemilik sistem elektronik; konstituen = OPD Provinsi Jawa Tengah; tanpa safe harbor atau izin pengujian untuk peneliti luar; temuan pasif saja, minta izin dulu. (Rujukan LaporGub adalah layanan pengaduan publik umum, bukan kanal kerentanan.)
 
+### GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)
+- Resmi: https://govhunter.madiunkab.go.id/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: ID
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor hanya diberikan kepada akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital (SHA-256). Platform merujuk Peraturan BSSN No. 8/2020 dan ISO 29147. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris.
+
+### Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)
+- Resmi: https://bounty.tangerangselatankota.go.id/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: berbayar (points-based bounty; top-3 appreciation)
+- Bahasa: ID
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Edisi 2026 berlangsung 5–30 Oktober 2026; cakupan aplikasi web dan API *.tangerangselatankota.go.id. Peringkat berbasis poin; 3 teratas diakui berdasarkan poin, severity, dan waktu pengiriman. Daftar out-of-scope panjang (DoS, self-XSS, header hilang, DMARC/SPF, TLS best practice, layanan non-web, dll.). Publikasi dilarang tanpa persetujuan dan halaman memperingatkan tindakan hukum untuk publikasi tanpa izin. Tidak ditemukan klausul kekebalan hukum eksplisit.
+
 ## Perusahaan & platform
 
 ### Xyverse
@@ -412,6 +432,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: CSIRT disahkan awal Jan 2026, STR BSSN diserahkan 12 Feb 2026 (artikel resmi: https://www.umy.ac.id/umy-kantongi-str-csirt-untuk-ketahanan-siber-kampus/); layanan penanganan insiden + peringatan keamanan; apresiasi diberikan kepada pelapor kerentanan; portal mengembalikan HTTP 403 untuk fetch otomatis; buka live untuk mengambil kontak email/WhatsApp resmi dan cek kebijakan pelaporan publik; tanpa izin pengujian tertulis; temuan pasif saja
 
+### PT Akulaku Finance Indonesia
+- Resmi: https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ID/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Fintech multifinance Indonesia. Ruang lingkup *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com serta aplikasi Android/iOS. Konfirmasi 5 hari kerja; laporan PDF/DOC atau email terstruktur. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Indonesia; KOMDIGI-CSIRT
@@ -557,7 +587,7 @@
 - Catatan: eksplisit tanpa bounty/swag
 
 ### Sampang, Samarinda, Kebumen, Pasuruan Kota, Padang JDIH, Aceh Tamiang, Ogan Ilir
-- Resmi: —
+- Resmi: -
 - Kanal: security.txt (URL per target di Catatan)
 - Safe harbor: tidak ada
 - Pengakuan: tidak ada
@@ -573,7 +603,7 @@
 - Pengakuan: tidak ada
 - Reward: tidak ada
 - Bahasa: ID
-- Batasan: local eligibility restrictions — see notes
+- Batasan: local eligibility restrictions; see notes
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: bounty disuspend; responsible disclosure ke security@bukalapak.com tetap diterima; prioritas terendah; ⚠️ pengujian pemegang akun saja
 
@@ -604,7 +634,7 @@
 - Pengakuan: sertifikat
 - Reward: tidak ada
 - Bahasa: ID
-- Batasan: local eligibility restrictions — see notes
+- Batasan: local eligibility restrictions; see notes
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: sertifikat CISO terbukti (25 Mei 2026); tanpa halaman VDP publik; ⚠️ perbankan; pengujian pemegang akun saja, prioritas sekunder
 

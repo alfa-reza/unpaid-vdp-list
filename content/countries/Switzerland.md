@@ -96,6 +96,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Intigriti profile/leaderboard credit; Critical validation 2 workdays; €25/€50 discretionary tokens; disclosing even that a report was made is banned without written consent; ⚠️ never touch clinical systems/devices
 
+### Aargau Verkehr AG
+- Official: https://www.aargauverkehr.ch/vdp
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: acknowledged contribution if first unique report triggers a change
+- Reward: none
+- Language: EN/DE
+- Last checked: 2026-12-07 · Status: verify-live
+- Notes: Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.
+
 ## Passive reporting channels (no testing permission)
 
 ### Kanton St. Gallen

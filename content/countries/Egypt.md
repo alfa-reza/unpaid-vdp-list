@@ -83,3 +83,13 @@
 - Language: EN/AR
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; only valid bank security.txt among 37 CBE banks (Nov 2026 scan), no Policy field; ⚠️ banking; passive findings only; passive-findings channel
+
+### Tanta University security.txt
+- Official: https://tanta.edu.eg/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/AR
+- Last checked: 2026-12-07 · Status: verified
+- Notes: University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.

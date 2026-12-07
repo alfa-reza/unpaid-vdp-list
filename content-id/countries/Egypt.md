@@ -83,3 +83,13 @@
 - Bahasa: EN/AR
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan yang dijanjikan; satu-satunya security.txt bank valid dari 37 bank CBE (scan Nov 2026), tanpa field Policy; ⚠️ perbankan; temuan pasif saja; kanal temuan pasif
+
+### Tanta University security.txt
+- Resmi: https://tanta.edu.eg/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/AR
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.

@@ -22,6 +22,7 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: pengakuan publik untuk laporan yang menghasilkan security commit; ack ≤1 minggu, kritis ≤1 bulan
 
+
 ## Universitas & institusi
 
 ### NUS Bug Bounty Challenge
@@ -47,6 +48,16 @@
 - Catatan: Tantangan InterUni NUS–SMU untuk mahasiswa/staf sendiri; dicantumkan untuk pembaca lokal.
 
 ## Kanal pelaporan pasif (tanpa izin pengujian)
+
+### Changi Airport Group
+- Resmi: https://www.changiairport.com/en/vulnerability-disclosure-policy.html
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Hadiah: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif.
 
 ### NTUC Enterprise
 - Resmi: https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/

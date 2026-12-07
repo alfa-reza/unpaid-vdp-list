@@ -264,6 +264,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan "tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; security@ace-learning.org.uk; trust kecil (3 situs), kompetisi nyaris nol; data pupil = safeguarding; berhenti dan lapor segera
 
+### North Lincolnshire Council
+- Resmi: https://www.northlincs.gov.uk/site/vulnerability-reporting/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Bagian "Legalities" menyatakan kebijakan sesuai praktik baik tetapi "does not give you permission to act in any manner that is inconsistent with the law"; tidak ada janji tegas tanpa tindakan hukum. Pemindaian destruktif, gangguan, social engineering dan tuntutan kompensasi dilarang.
+
 ## Universitas & institusi
 
 ### Bournemouth University BU-CERT
@@ -275,6 +285,16 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun
+
+### The Alan Turing Institute
+- Resmi: https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan.
 
 ## Perusahaan & platform
 
@@ -357,6 +377,26 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: disclosure terkoordinasi setelah resolusi (HoF tidak terlihat); respons ≤5 hari kerja, triase ≤10 menurut cuplikan resmi; baca kebijakan penuh live sebelum menguji
+
+### AGS Airports
+- Resmi: https://www.agsairports.co.uk/report-a-vulnerability/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta.
+
+### Recognise Bank
+- Resmi: https://recognisebank.co.uk/responsible-disclosure-policy/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta.
 
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 

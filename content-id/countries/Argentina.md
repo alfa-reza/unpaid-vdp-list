@@ -64,7 +64,7 @@
 - Reward: tidak ada
 - Bahasa: ES
 - Terakhir dicek: 2026-12-07 · Status: verify-live
-- Catatan: ⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. Ley 9.726 mengatur VDP; ⚠️ kanal program belum aktif; jangan uji sampai reglamentasi berlaku (~13 Des 2026); Ley 9.726 art. 30 mengonfirmasi desain non-litigasi iktikad baik
+- Catatan: ⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. Ley 9.726 mengatur VDP; ⚠️ kanal program belum aktif; jangan uji sampai reglamentasi berlaku (~13 Des 2026); Ley 9.726 art. 30 mengonfirmasi desain non-litigasi iktikad baik Dicek ulang 2026-12-07 (putaran 5): kanal pelaporan publik belum ditemukan (security.txt timeout; formulir/email belum terbit); regulasi pelaksana dijadwalkan pertengahan Desember 2026; status tetap verify-live.
 
 ### BA-CSIRT CABA
 - Resmi: https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos
@@ -125,3 +125,23 @@
 - Bahasa: ES
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif
+
+### ARCA (Agencia de Recaudación y Control Aduanero): Formulir Pengungkapan Kerentanan
+- Resmi: https://servicioscf.arca.gob.ar/vdp/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ES
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi.
+
+### CERTUNLP (Universidad Nacional de La Plata): CSIRT
+- Resmi: https://www.cert.unlp.edu.ar/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: ES
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif.

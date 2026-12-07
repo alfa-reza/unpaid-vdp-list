@@ -412,6 +412,66 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: official "Kwetsbaarheid melden" page; explicit safe harbor (no criminal complaint or civil case for compliant reports); explicitly never a financial reward; valid reporters are listed in the Hall of Fame for at least a year (one name recorded); anonymous reporting possible; reaction ≤4 weeks; 60-day disclosure guideline
 
+### Gemeente Den Haag
+- Official: https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Reward per report, based on severity and quality. Anonymous reports accepted (but then no contact possible). Confidential handling; pseudonyms allowed.
+
+### Gemeente Wageningen
+- Official: https://www.wageningen.nl/kwetsbaarheid-melden/
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen." Possible reward depending on severity. Social engineering only where strictly necessary to demonstrate.
+
+### Gemeente Waalwijk
+- Official: https://www.waalwijk.nl/responsible-disclosure
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: token
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reward is "een typisch Waalwijks presentje"; no financial compensation. First reporter only. No distinct no-legal-action sentence in the retrieved text; standard responsible-disclosure conditions apply.
+
+### Gemeente Sluis
+- Official: https://www.gemeentesluis.nl/responsible-disclosure/
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: token
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reward varies from a relationship gift to gift vouchers depending on severity and report quality; must be a previously unknown, serious issue. Conditions require coordinated publication and no data misuse. No explicit no-action sentence in the retrieved text.
+
+### Gemeente Raalte
+- Official: https://www.raalte.nl/kwetsbaarheid-melden
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact form / CISO. "Als dank voor je hulp kun je van ons een passende beloning krijgen" depending on severity and quality; taxes/costs are the recipient's. Anonymity possible. Standard responsible-disclosure conditions; no distinct no-action sentence retrieved.
+
+### Het Waterschapshuis
+- Official: https://www.hetwaterschapshuis.nl/responsible-disclosure-policy
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: token
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Coordinating ICT organisation for the 21 Dutch water boards. Reward: "Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid." 60-day disclosure period. No hall of fame; anonymity offered. No distinct no-action promise retrieved.
+
 ## Universities & institutions
 
 ### Utrecht University
@@ -634,6 +694,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: official security page: commitment to take no legal steps (Public Prosecution Service caveat); discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays
 
+### Van Gogh Museum
+- Official: https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure
+- Channel: email
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: EN/NL
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.
+
 ## Companies & platforms
 
 ### WebOké
@@ -799,7 +869,7 @@
 - Notes: no public recognition promised; ⚠️ misuse may lead to police report; passive findings only; form-only reporting; contact ≤5 workdays
 
 ### Omroep Gelderland
-- Official: —
+- Official: -
 - Channel: email privacy@gld.nl
 - Safe harbor: explicit; (directory-quoted; official page unverified)
 - Recognition: thanks
@@ -807,3 +877,43 @@
 - Language: NL
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: demoted to passive pending the official policy URL: no responsible-disclosure page was found on gld.nl/omroepgelderland.nl (searched 2026-12-07), but a directory (bugbounty.fyi, read 15 Nov 2026) quotes the company's self-hosted policy verbatim; email privacy@gld.nl, ack effort 1 workday, response 5 workdays, full safe harbor, finder naming on request, scope omroepgelderland.nl + app; automated scanning banned. ⚠️ Find the official gld.nl policy URL in a live browser first; if confirmed, this returns to the VDP section (distinct from Gelderland Province). Until then: passive findings only
+
+### Waterschap Rijn en IJssel
+- Official: https://www.wrij.nl/responsible-disclosure
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: token
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reporting channel of the water board: "Bij iedere melding verrassen we je graag met een leuke beloning!" The page does not invite active scanning and states no testing authorization or no-action guarantee.
+
+### Waterschap Hollandse Delta
+- Official: https://www.wshd.nl/responsible-disclosure
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Vulnerabilities are reported through CERT-WM (Computer Emergency Response Team - Watermanagement), the sectoral CERT; the page is a referral, not a standalone testing program.
+
+### Hoogheemraadschap van Rijnland
+- Official: https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reporting point for vulnerabilities: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." No testing rules or no-action promise retrieved; treat as a reporting channel.
+
+### Groningen Seaports
+- Official: https://www.groningen-seaports.com/responsible-disclosure/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/NL
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Short responsible-disclosure paragraph only; no policy detail, no SLA, no safe-harbor text. Passive channel.

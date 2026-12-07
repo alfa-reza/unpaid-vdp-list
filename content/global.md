@@ -661,6 +661,156 @@ Platforms, open-source projects, and programs not tied to a single country.
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: Hall of Fame credit for accepted reports + swag Critical–Medium (snippet-verified); ⚠️ do not active-test until full policy/safe harbor read live; ack 48h per snippet
 
+### North Sea Port
+- Official: https://www.northseaport.com/en/responsible-disclosure
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.
+
+### DP World
+- Official: https://www.dpworld.com/en/vulnerability-disclosure-policy
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Global port/terminal operator. Scope includes www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. No participant limit. Research only on listed assets. Additional official link: (intake: https://vdp.dpworld.com/)
+
+### Twin Health
+- Official: https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: thanks
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Digital diabetes/health platform; scope *.twinhealth.com web, mobile and APIs; third-party platforms, social engineering and DoS excluded. No participant limit stated.
+
+### WeKan
+- Official: https://github.com/wekan/wekan/blob/main/SECURITY.md
+- Channel: portal
+- Safe harbor: none
+- Recognition: Hall of Fame+CVE credit
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: FLOSS kanban. Do not email security@wekan.fi; use GitHub advisory so the maintainer can request a CVE. A GHSA with fix earns 5 stars, an email report with fix 3 stars. Public domains are out of scope (donated servers). No participant limit.
+
+### Gitea
+- Official: https://github.com/go-gitea/gitea/blob/main/SECURITY.md
+- Channel: portal
+- Safe harbor: none
+- Recognition: CVE credit
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Self-hosted Git service. Only the latest major release and main branch are supported; one advisory per issue. No participant limit. Additional official link: (advisories: https://about.gitea.com/security)
+
+### OBS Studio / OBS Project
+- Official: https://github.com/obsproject/obs-studio/security
+- Channel: email
+- Safe harbor: explicit
+- Recognition: acknowledged contribution if first unique report triggers a change
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Streaming/recording software. 72-hour initial confirmation commitment; 120 days before public disclosure. No participant limit.
+
+### Home Assistant
+- Official: https://www.home-assistant.io/security
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Smart-home platform. Do not open public issues. 7-day response aim; volunteer-run. No participant limit.
+
+### VLC / VideoLAN
+- Official: https://www.videolan.org/security/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Media player. Security bulletins per release; third-party library issues should go upstream. No participant limit.
+
+### Mastodon
+- Official: https://github.com/mastodon/mastodon/security/policy
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Decentralized social network; scope is the code distributed via the main repository, not individual installations. Supported versions listed (5.0/4.7/4.6/4.5). No participant limit.
+
+### OCCRP: Organized Crime and Corruption Reporting Project
+- Official: https://www.occrp.org/en/responsible-disclosure
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Investigative-journalism network. Use the "bugbounty_" username prefix for evaluation accounts. Strict rules on sensitive data (do not retain), no social engineering/phishing/physical attacks; violators may be banned. No participant limit.
+
+### Ushahidi
+- Official: https://www.ushahidi.com/security/
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Civic-tech/data-collection platform used in crisis mapping. Good-faith research, no privacy violations or service degradation. No participant limit.
+
+### DHIS2
+- Official: https://dhis2.org/trust/vulnerability-policy/
+- Channel: email
+- Safe harbor: partial
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Open-source health information system (HISP/University of Oslo). 10-working-day response aim. Scope: own private instances, open-source software, dhis2.org and apps.dhis2.org. Say YES/NO to accreditation. No participant limit.
+
+### One Acre Fund
+- Official: https://oneacrefund.org/security/vulnerability-disclosure
+- Channel: email
+- Safe harbor: explicit
+- Recognition: not verified
+- Reward: not verified
+- Language: EN
+- Last checked: 2026-12-07 · Status: verify-live
+- Notes: Agricultural NGO serving smallholder farmers. Scope = *.oneacrefund.org; third-party SaaS/cloud excluded. No participant limit.
+
+### United Nations OICT
+- Official: https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy
+- Channel: portal
+- Safe harbor: partial
+- Recognition: reporter acknowledgment policy
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verify-live
+- Notes: Applies to publicly accessible UN ICT resources. 90-day confidentiality; UN assesses severity at its discretion; reporter name may be shared with affected vendors unless requested otherwise. No participant limit.
+
+### EU4UA
+- Official: https://www.eu4ua.org/en/responsible-disclosure-policy
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Association helping Ukrainian refugees and hosts. Scope = all eu4ua.org assets except third-party ones. Requires `X-Bug-Hunter:` header and source IP in reports; delete PII after disclosure. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### France; ANSSI/CERT-FR
@@ -734,7 +884,7 @@ Platforms, open-source projects, and programs not tied to a single country.
 - Notes: no recognition promised; local contact, no policy; passive-findings channel
 
 ### Kuwait Visa
-- Official: —
+- Official: -
 - Channel: security.txt
 - Safe harbor: none
 - Recognition: none
@@ -824,12 +974,12 @@ Platforms, open-source projects, and programs not tied to a single country.
 - Notes: trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM's functions now sit under the Siber Güvenlik Başkanlığı (Law 7545, 12 Mar 2025) and its CVE/incident/link-list publications move to www.siberguvenlik.gov.tr (.txt sharing ends 1 Jun 2026); ⚠️ 2025 cyber law: 8–12 years imprisonment for unauthorized access; passive findings only; TESKİ/SASKİ are vendor Nextcloud instances, not programs
 
 ### Sudan gov security.txt cluster
-- Official: —
+- Official: -
 - Channel: security.txt (per-target URLs in Notes)
 - Safe harbor: none
 - Recognition: none
 - Reward: none
-- Language: Nile health/planning & Aswan consulate (Sudan); —
+- Language: Nile health/planning & Aswan consulate (Sudan); -
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: no recognition promised; passive-findings channel; per-target security.txt (aggregator-confirmed; read live): https://nilehealth.gov.sd/.well-known/security.txt and https://nileplaning.gov.sd/.well-known/security.txt (both list the personal Gmail alnfeedabi@gmail.com), https://sudanconsulate-aswan.gov.sd/.well-known/security.txt (personal Gmail Abubark5974@gmail.com); institution identities unconfirmed; ⚠️ armed conflict; incidental passive findings only, never active testing
 

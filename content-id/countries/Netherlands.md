@@ -412,6 +412,66 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: halaman resmi "Kwetsbaarheid melden"; safe harbor eksplisit (tidak ada laporan pidana atau perkara perdata untuk laporan yang patuh); eksplisit tidak pernah reward finansial; pelapor valid dimuat di Hall of Fame minimal setahun (satu nama tercatat); pelaporan anonim bisa; reaksi ≤4 minggu; pedoman disclosure 60 hari
 
+### Gemeente Den Haag
+- Resmi: https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Hadiah per laporan, berdasarkan keparahan dan kualitas. Laporan anonim diterima (tetapi tidak mungkin dihubungi). Penanganan rahasia; nama samaran diperbolehkan.
+
+### Gemeente Wageningen
+- Resmi: https://www.wageningen.nl/kwetsbaarheid-melden/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen." Kemungkinan hadiah tergantung keparahan. Social engineering hanya bila benar-benar diperlukan untuk membuktikan.
+
+### Gemeente Waalwijk
+- Resmi: https://www.waalwijk.nl/responsible-disclosure
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: token
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Hadiah berupa "een typisch Waalwijks presentje"; tanpa kompensasi finansial. Hanya pelapor pertama. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil; berlaku ketentuan responsible disclosure standar.
+
+### Gemeente Sluis
+- Resmi: https://www.gemeentesluis.nl/responsible-disclosure/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: token
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Hadiah bervariasi dari cendera mata hingga voucher tergantung keparahan dan kualitas laporan; harus masalah serius yang belum diketahui. Ketentuan mewajibkan publikasi terkoordinasi dan tanpa penyalahgunaan data. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil.
+
+### Gemeente Raalte
+- Resmi: https://www.raalte.nl/kwetsbaarheid-melden
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Formulir kontak / CISO. "Als dank voor je hulp kun je van ons een passende beloning krijgen" tergantung keparahan dan kualitas; pajak/biaya menjadi tanggungan penerima. Anonimitas dimungkinkan. Ketentuan responsible disclosure standar; tidak ada kalimat tegas tanpa tindakan hukum yang diambil.
+
+### Het Waterschapshuis
+- Resmi: https://www.hetwaterschapshuis.nl/responsible-disclosure-policy
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: token
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Organisasi ICT koordinasi untuk 21 dewan air Belanda. Hadiah: "Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid." Periode pengungkapan 60 hari. Tanpa hall of fame; anonimitas ditawarkan. Tidak ada janji tegas tanpa tindakan hukum yang diambil.
+
 ## Universitas & institusi
 
 ### Utrecht University
@@ -634,6 +694,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: halaman security resmi: komitmen tidak mengambil langkah hukum (caveat Openbaar Ministerie); reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja
 
+### Van Gogh Museum
+- Resmi: https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/NL
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Museum Amsterdam. Diminta templat laporan rinci (URL, tipe, langkah, risiko). Tanpa malware, tanpa menyalin/mengubah/menghapus data. Tanpa batas peserta.
+
 ## Perusahaan & platform
 
 ### WebOké
@@ -799,7 +869,7 @@
 - Catatan: tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja
 
 ### Omroep Gelderland
-- Resmi: —
+- Resmi: -
 - Kanal: email privacy@gld.nl
 - Safe harbor: eksplisit; (kutipan direktori; halaman resmi belum terverifikasi)
 - Pengakuan: ucapan terima kasih
@@ -807,3 +877,43 @@
 - Bahasa: NL
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: diturunkan ke pasif menunggu URL kebijakan resmi: tidak ada halaman responsible disclosure ditemukan di gld.nl/omroepgelderland.nl (dicari 2026-12-07), tetapi direktori (bugbounty.fyi, dibaca 15 Nov 2026) mengutip kata-per-kata kebijakan self-hosted perusahaan; email privacy@gld.nl, upaya ack 1 hari kerja, respons 5 hari kerja, safe harbor penuh, penyebutan penemu atas permintaan, scope omroepgelderland.nl + app; scanning otomatis dilarang. ⚠️ Temukan URL kebijakan resmi gld.nl di live browser dulu; bila terkonfirmasi, entri ini kembali ke bagian VDP (berbeda dari Gelderland Province). Sampai saat itu: temuan pasif saja
+
+### Waterschap Rijn en IJssel
+- Resmi: https://www.wrij.nl/responsible-disclosure
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: token
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Saluran pelaporan dewan air: "Bij iedere melding verrassen we je graag met een leuke beloning!" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum.
+
+### Waterschap Hollandse Delta
+- Resmi: https://www.wshd.nl/responsible-disclosure
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri.
+
+### Hoogheemraadschap van Rijnland
+- Resmi: https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
+
+### Groningen Seaports
+- Resmi: https://www.groningen-seaports.com/responsible-disclosure/
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/NL
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif.

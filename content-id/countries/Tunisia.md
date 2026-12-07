@@ -22,6 +22,36 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: kredit publik atas permintaan; ack 5 hari kerja; eksplisit tanpa bounty berbayar; kunci PGP diterbitkan; situs perbandingan kurs independen kecil; Decree-Law 2022-54 Tunisia yang sangat luas membuat kepatuhan pada kebijakan ini mutlak
 
+### Idaraty Vulnerability Disclosure Program
+- Resmi: https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: FR/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated.
+
+### Ooredoo Tunisia Security Report
+- Resmi: https://espaceclient.ooredoo.tn/public/security-report
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: FR/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Telecom VDP ("Règles PDV"). Requires confidentiality, no exploitation beyond reporting, no data retention, no social engineering/DoS/physical testing. Ooredoo does not guarantee a response and may contact only if needed. Governed by Tunisian law. No geographic restriction stated.
+
+### TuniCyberLabs Responsible Disclosure
+- Resmi: https://tunicyberlabs.com/ar/legal/responsible-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: ucapan terima kasih
+- Reward: tidak ada
+- Bahasa: AR/FR/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### tunCERT / ANCS
