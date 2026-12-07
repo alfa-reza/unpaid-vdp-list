@@ -62,6 +62,27 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: tanpa pengakuan yang dijanjikan; ack 48 jam kerja; SaaS kecil (faktur/stok/CRM) dengan permukaan IDOR/logika bisnis luas; klausul disclosure ada di bagian 9 mentions légales
 
+### Pathé Cinémas Maroc
+- Resmi: https://www.pathe.ma/fr/info/cvd
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: kredit nama/pseudonim pada advisory publik
+- Reward: diskresioner
+- Bahasa: FR
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CVD grup Pathé yang dipakai bersama untuk pathe.ma, s./c.pathe.ma dan aplikasi mobile umum, bersama Prancis, Belanda, Belgia, Swiss, Senegal, Tunisia dan Pantai Gading. Respons dalam 5 hari kerja. Tanpa batas peserta. Belum ada aturan AI.
+
+### Sisal Jeux Maroc
+- Resmi: https://www.coteetsport.ma/politique-divulgation-responsable
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN/FR
+- Batasan: usia minimum 18 tahun
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Pengujian manual diutamakan; alat otomatis dibatasi 5 req/detik. Kelas kerentanan web yang luas masuk cakupan; DoS, rekayasa sosial dan layanan pihak ketiga dikecualikan. Respons awal "beberapa hari kerja"; SLA perbaikan tidak dipublikasikan. Tanpa batas peneliti asing. Belum ada aturan AI.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### maCERT / DGSSI
@@ -123,3 +144,33 @@
 - Bahasa: FR/EN
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: tanpa pengakuan yang dijanjikan; CSIRT akademik untuk institusi MARWAN; email/PGP belum didapat; kanal temuan pasif
+
+### CERT-BAM (Bank Al-Maghrib)
+- Resmi: https://www.bkam.ma/fr/Cert-bam
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: FR/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CERT bank sentral dengan kunci PGP (0xF4A63015). Hanya pelaporan insiden; tanpa VDP publik, cakupan, pengakuan, atau SLA. maCERT (sudah terkatalog) adalah saluran nasional.
+
+### datasouv.ma
+- Resmi: https://datasouv.ma/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: FR/EN/AR
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: security.txt mengarahkan kolom Policy ke bagian kebijakan privasi (`#securite-divulgation-responsable`). Tidak ada teks VDP mandiri, cakupan, atau SLA. Pasif saja.
+
+### KFC (kfc.ma)
+- Resmi: https://www.kfc.ma/security
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: kredit atas permintaan
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Halaman ini menjelaskan produk pengambilan keputusan/engineering asinkron, bukan jaringan restoran. Target konfirmasi 72 jam; tanpa cakupan, SLA, atau perlindungan hukum. Detail kontak RFC 9116 dirujuk. Pasif saja.

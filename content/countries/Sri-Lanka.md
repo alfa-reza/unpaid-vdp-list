@@ -22,6 +22,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: credit on request after fix; ack ≤3 workdays; scope: asyntax.com + public APIs; info@asyntax.com; small software/AI firm, low competition
 
+### Arimac Vulnerability Disclosure Policy
+- Official: https://arimac.digital/vulnerability-disclosure-policy/
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reports to soc@arimaclanka.com. Guidelines exclude social engineering, physical testing, DoS/DDoS, spam and attacks on third-party services. Safe harbor: no legal action for good-faith research that complies with the policy. Acknowledgment "as soon as reasonably possible"; no HoF, bounty or fixed SLA.
+
+### Digital Trust Alliance (DigiT Portal) Responsible Disclosure
+- Official: https://portal.digitaltrust.lk/policies/vulnerability-disclosure
+- Channel: email
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Reports to privacy@digitaltrust.lk. Scope: the portal website and APIs on its domains, plus published mobile apps; third-party services, DoS/load testing, social engineering and physical attacks are out of scope. Response targets: receipt within 5 business days, reproduction/severity within 10, updates every 30 days, disclosure normally within 90 days. No cash rewards; valid reports are credited publicly with permission.
+
 ## Passive reporting channels (no testing permission)
 
 ### President's Fund / President's Office

@@ -196,6 +196,38 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: Terbuka untuk peneliti internasional. kredit penemu + tautan LinkedIn (8 kontributor termasuk peneliti Indonesia); respons ≤10 hari kerja; laporan masuk kotak layanan pelanggan; pakai subjek jelas
 
+### Heidi Health
+- Resmi: https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: bounty diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta.
+
+### Ausgrid
+- Resmi: https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik.
+
+## Universitas & institusi
+
+### Museum of Australian Democracy
+- Resmi: https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: daftar peneliti kontributor
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### Cricket Australia

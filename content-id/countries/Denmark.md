@@ -41,3 +41,45 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima
+
+## Kanal pelaporan pasif (tanpa izin pengujian)
+
+### Lolland Kommune
+- Resmi: https://www.lolland.dk/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: token
+- Bahasa: EN/DA
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: security.txt menyatakan hanya untuk "security findings" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31.
+
+### Aalborg Kommune
+- Resmi: https://www.aalborg.dk/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DA
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Alamat kontak sikkerhed@aalborg.dk dan security@aalborg.dk. Tidak ada kebijakan atau aturan pengujian yang dipublikasikan di file tersebut.
+
+### Københavns Kommune
+- Resmi: https://www.kk.dk/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak.
+
+### Aarhus University
+- Resmi: https://au.dk/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DA
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak security@au.dk dan akun X @aarhusunicyber; berlaku hingga 2027-11-24. Hanya saluran kontak; halaman "Report security breach" universitas adalah panduan insiden, bukan program pengujian.

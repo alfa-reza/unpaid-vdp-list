@@ -22,6 +22,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: public recognition for reports producing a security commit; ack ≤1 week, critical ≤1 month
 
+### Changi Airport Group
+- Official: https://www.changiairport.com/en/vulnerability-disclosure-policy.html
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope = changiairport.com and ishopchangi.com. No response guarantee; no participant limit. Suitable only for careful, low-impact testing.
+
 ## Universities & institutions
 
 ### NUS Bug Bounty Challenge

@@ -264,6 +264,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: public thanks on request after fix; good-faith reports under the policy "will not seek legal action or refer you to the police", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites), near-zero competition; pupil data = safeguarding; stop and report immediately
 
+### North Lincolnshire Council
+- Official: https://www.northlincs.gov.uk/site/vulnerability-reporting/
+- Channel: email
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. The "Legalities" section says the policy is compatible with good practice but "does not give you permission to act in any manner that is inconsistent with the law" — no express no-legal-action promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.
+
 ## Universities & institutions
 
 ### Bournemouth University BU-CERT
@@ -275,6 +285,16 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing
+
+### The Alan Turing Institute
+- Official: https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope: Institute-owned websites, systems and services (third-party platforms excluded). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.
 
 ## Companies & platforms
 
@@ -357,6 +377,26 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: coordinated disclosure after resolution (no HoF seen); response ≤5 workdays, triage ≤10 per official snippet; read full policy live before testing
+
+### AGS Airports
+- Official: https://www.agsairports.co.uk/report-a-vulnerability/
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.
+
+### Recognise Bank
+- Official: https://recognisebank.co.uk/responsible-disclosure-policy/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.
 
 ## Passive reporting channels (no testing permission)
 

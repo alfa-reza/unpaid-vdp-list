@@ -22,6 +22,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)
 
+### Département de la Gironde
+- Official: https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites
+- Channel: email
+- Safe harbor: partial
+- Recognition: letter of appreciation
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff; vulnerabilites@gironde.fr, OpenPGP supported. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique" — an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.
+
 ## Companies & platforms
 
 ### Aegirex
@@ -33,6 +43,29 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: public HoF (no names yet); AGPL; audit locally
+
+## Universities & institutions
+
+### Aix-Marseille Université (DIRCOM portals)
+- Official: https://dircom-prod.univ-amu.fr/securite.html
+- Channel: email
+- Safe harbor: explicit
+- Recognition: letter of appreciation
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope ("adressez-vous au RSSI"). Report to dircom-digital@univ-amu.fr. "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent", and the page cites art. 47 of loi 2016-1321. No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.
+
+### CaenHackYou — Université de Caen Normandie
+- Official: https://caenhackyou.fr/security/
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Restriction: Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address
+- Last checked: 2026-12-07 · Status: verified
+- Notes: "nous autorisons expressément les tests" — a legal practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.
 
 ## Passive reporting channels (no testing permission)
 
@@ -255,3 +288,13 @@
 - Language: FR
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: no recognition promised; data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings; passive-findings channel. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending
+
+### Musée du Louvre
+- Official: https://www.louvre.fr/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: FR/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.

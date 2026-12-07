@@ -22,6 +22,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: reputation points + possible host-org Hall of Fame on VDP track; platform ToS §6 obliges host organizations to grant safe harbor; watch for new public programs (esp. government VDPs); paid BBP track (USD 50–50,000+) exists alongside; only the VDP track belongs on this list
 
+### Earthlink Iraq
+- Official: https://earthlink.iq/en/bug-bounty-program/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: paid ($250–$2,000 by CVSS; discretionary)
+- Language: EN/IS
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, "any vulnerability affecting users/servers"; DDoS excluded. No SLA and no written legal protection; the bounty exists but active testing carries legal risk.
+
 ## Passive reporting channels (no testing permission)
 
 ### Ministry of Communications; MOC

@@ -96,6 +96,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope
 
+### D2L Brightspace
+- Resmi: https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: diskresioner
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### CCCS; Canadian Centre for Cyber Security
@@ -127,3 +137,33 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: kanal pelaporan (tanpa kredit publik)
+
+### UFV (University of the Fraser Valley) — Laporkan Masalah Keamanan Siber
+- Resmi: https://www.ufv.ca/cybersecurity/report-incident/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650.
+
+### Vancouver Island University — security.txt
+- Resmi: https://www.viu.ca/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan.
+
+### MacEwan University — security.txt
+- Resmi: https://www.macewan.ca/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt.

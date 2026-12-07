@@ -176,6 +176,28 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: CVE diterbitkan (kredit nama reporter belum terkonfirmasi; tanyakan di email pertama); dikelola relawan; PoC ringkas dihargai
 
+### Stadtwerke Bielefeld-Gruppe
+- Resmi: https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak.
+
+## Universitas & institusi
+
+### Universität Stuttgart
+- Resmi: https://cert.uni-stuttgart.de/responsible-disclosure
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: surat apresiasi
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: mail@cert.uni-stuttgart.de. Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." "Dankesschreiben" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### AKDB
@@ -237,3 +259,43 @@
 - Bahasa: EN/DE
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: izin dulu
+
+### Goethe-Universität Frankfurt
+- Resmi: https://assets.uni-frankfurt.de/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DE
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
+
+### Universität zu Köln
+- Resmi: https://uni-koeln.de/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DE
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak it-sicherheit@uni-koeln.de plus halaman ITCC security operations; sertifikat S/MIME disediakan untuk email terenkripsi. Hanya saluran pelaporan.
+
+### Universität Augsburg
+- Resmi: https://www.uni-augsburg.de/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut.
+
+### Stadtwerke München (SWM)
+- Resmi: https://www.swm.de/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/DE
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog.

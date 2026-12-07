@@ -56,6 +56,26 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; security@opencontent.it; platform used by many comuni; expected lowest competition in this wave; confirm the bug is in the platform, not a single comune's content
 
+### CSI Piemonte
+- Official: https://www.csipiemonte.it/it/responsible-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Report to csirt@csi.it (PGP available). "If you have followed the instructions above, we will not take any legal action against you concerning the report." Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. "We do not offer bounties for valid submissions."
+
+### Doctorsa
+- Official: https://doctorsa.com/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: partial
+- Recognition: acknowledgment on security page at discretion
+- Reward: none
+- Language: EN/IT
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### CSIRT Puglia
@@ -157,3 +177,13 @@
 - Language: EN/IT
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first
+
+### Università Ca' Foscari Venezia
+- Official: https://www.unive.it/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/IT
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.

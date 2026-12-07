@@ -384,6 +384,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: VDP now without reward
 
+### Cuyahoga County Vulnerability Disclosure Policy
+- Official: https://cuyahogacounty.gov/information-technology/security/disclosure
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: letter of appreciation
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit CFAA authorization, DMCA exemption and no legal action for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90–120 days. The published email is misspelled "secruity@" on the official page.
+
 ## Companies & platforms
 
 ### Seenra
@@ -515,6 +525,138 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Hall of Fame fully discretionary, explicitly not guaranteed (currently empty); ack 3 workdays; negotiate written recognition upfront; ⚠️ donor/payment-ledger data; proof-minimal only
+
+### PJM Interconnection Vulnerability Disclosure Policy
+- Official: https://www.pjm.com/VDP/securityVDP-policy.pdf
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Good-faith research is authorized under the CFAA; PJM will not recommend or pursue legal action. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.
+
+### PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy
+- Official: https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.
+
+### Mayo Clinic
+- Official: https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure
+- Channel: email
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Large US hospital system; scope = any Mayo-owned application, website, subdomain, software or device. Automated scanner output, best-practice reports and DoS are out of scope. 90-day-style coordinated disclosure before publication. No participant limit.
+
+### CommonSpirit Health
+- Official: https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Non-profit Catholic health system; acknowledgement within 5 business days; strict PHI handling (stop research and delete data if patient data is encountered). No participant limit.
+
+### Cigna Healthcare
+- Official: https://www.cigna.com/legal/members/responsible-vulnerability-disclosure
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Health insurer; only applications built by Cigna and affiliates are in scope; PGP key published; acknowledgement within 7 business days. No participant limit.
+
+### Blackboard
+- Official: https://www.blackboard.com/trust-center/submit-a-vulnerability
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: Hall of Fame
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: EdTech/LMS vendor. Anonymous submissions accepted but no updates/recognition without contact details. Reproducible vulnerabilities with PoC only; scanner output rejected. No participant limit.
+
+### Instructure / Canvas
+- Official: https://www.instructure.com/trust-center/vulnerability-disclosure
+- Channel: Bugcrowd
+- Safe harbor: none
+- Recognition: none
+- Reward: paid (Bugcrowd bug bounty; amounts not verified here)
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: LMS vendor behind Canvas. Researchers must email security@instructure.com with their Bugcrowd username to be added to the research team. Secondary paid target; payout requires Bugcrowd account and tax/payment details (payout abroad may apply). No participant limit stated.
+
+### Achieva Credit Union
+- Official: https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Florida credit union; scope = www.achievacu.com. Strict data-handling rules (stop testing when PII/PHI is encountered). No participant limit. Additional official link: (intake: https://www.achievacu.com/Home/VulnerabilityDisclosure)
+
+### Crestline Federal Credit Union
+- Official: https://www.crestlinefcun.com/report-a-vulnerability
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: discretionary
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Small US credit union. Report must be complete and confidential; no DoS or data disruption. No participant limit.
+
+## Universities & institutions
+
+### Fairfax County Public Schools Vulnerability Disclosure Program
+- Official: https://www.fcps.edu/vulnerability-disclosure-program
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope is all public-facing, internet-accessible FCPS systems and services, including FCPS.edu and fcpsschools.net. Reports must reach the FCPS IT Security Office within 72 hours of discovery. Compliance makes activity "authorized" and FCPS will not initiate or recommend law-enforcement or civil action. No testing on FCPS-provided networks. Public disclosure only with prior written approval. Acknowledgement within three business days; reporter identity is not shared without permission. No reward or hall of fame is documented.
+
+### University of Nebraska Vulnerability Disclosure Program
+- Official: https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/
+- Channel: email
+- Safe harbor: explicit
+- Recognition: Hall of Fame+badges
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.
+
+### Smithsonian Institution
+- Official: https://www.si.edu/vulnerability-disclosure-policy
+- Channel: portal
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope *.si.edu; report within 72 hours of discovery; 100-day disclosure wait; anonymous reports accepted; acknowledgement within 5 business days. No participant limit.
+
+### Library of Congress
+- Official: https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.
 
 ## Passive reporting channels (no testing permission)
 

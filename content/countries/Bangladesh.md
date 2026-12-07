@@ -85,6 +85,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: HoF; 48 reports; 50% accept rate
 
+### civic.bd Vulnerability Disclosure Policy
+- Official: https://civic.bd/legal/vdp
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN/BN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated.
+
 ## Passive reporting channels (no testing permission)
 
 ### gems.gov.bd
@@ -116,3 +126,13 @@
 - Language: BN/EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: security.txt expired; ask first
+
+### BGD e-GOV CIRT incident reporting
+- Official: https://cirt.gov.bd/report-incident
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/BN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.

@@ -65,3 +65,13 @@
 - Language: PT
 - Last checked: 2026-12-07 · Status: verified
 - Notes: permission first
+
+### Universidade de Évora
+- Official: https://uevora.pt/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN/PT
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Contact csirt@uevora.pt; expires 2030-06-30. Contact channel only, no policy or testing permission.

@@ -93,3 +93,23 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan
+
+### National Computer Emergency Response Team (NCERT / CERT-PH) incident submission
+- Resmi: https://www.ncert.gov.ph/submit-an-incident/
+- Kanal: portal
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/TL
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: CERT nasional di bawah Biro Keamanan Siber DICT menerima laporan insiden (kontak email dan telepon tercantum di halaman; alamat email disamarkan oleh alat pengambil data). NCERT juga menerbitkan advisory. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau bounty.
+
+### Valenzuela City security.txt
+- Resmi: https://nocontact.valenzuela.gov.ph/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN/TL
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis, dengan merujuk RA 10175. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif.

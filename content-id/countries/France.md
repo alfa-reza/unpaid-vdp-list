@@ -22,6 +22,16 @@
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)
 
+### Département de la Gironde
+- Resmi: https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites
+- Kanal: email
+- Safe harbor: tidak ada
+- Pengakuan: surat apresiasi
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Kebijakan diperbarui 2026-07-02. Semua pihak didorong melapor, termasuk peneliti, mitra, CSIRT/CERT, warga dan pegawai; vulnerabilites@gironde.fr, OpenPGP didukung. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique" — komitmen upaya, bukan pembebasan mutlak. Laporan dan implementasi hasilnya diterima tanpa kompensasi.
+
 ## Perusahaan & platform
 
 ### Aegirex
@@ -33,6 +43,29 @@
 - Bahasa: EN
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: HoF publik (belum ada nama); AGPL; audit lokal
+
+## Universitas & institusi
+
+### Aix-Marseille Université (DIRCOM portals)
+- Resmi: https://dircom-prod.univ-amu.fr/securite.html
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: surat apresiasi
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan ("adressez-vous au RSSI"). Lapor ke dircom-digital@univ-amu.fr. "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent", dan halaman merujuk Pasal 47 loi 2016-1321. Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04.
+
+### CaenHackYou — Université de Caen Normandie
+- Resmi: https://caenhackyou.fr/security/
+- Kanal: portal
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Batasan: Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: "nous autorisons expressément les tests" — arena latihan legal untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang.
 
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
@@ -255,3 +288,13 @@
 - Bahasa: FR
 - Terakhir dicek: 2026-12-07 · Status: verify-live
 - Catatan: tanpa pengakuan yang dijanjikan; insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi; kanal temuan pasif. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim
+
+### Musée du Louvre
+- Resmi: https://www.louvre.fr/.well-known/security.txt
+- Kanal: security.txt
+- Safe harbor: tidak ada
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: FR/EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah.

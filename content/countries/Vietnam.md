@@ -33,3 +33,23 @@
 - Language: VI/EN
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; the only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal; passive-findings channel
+
+### NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)
+- Official: https://canhbao.ncsc.gov.vn/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: VI/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.
+
+### Vietnam Authority of Information Security (AIS) incident reporting
+- Official: https://ais.gov.vn/
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: VI
+- Last checked: 2026-12-07 · Status: verified
+- Notes: The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published.

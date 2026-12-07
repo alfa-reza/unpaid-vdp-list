@@ -22,6 +22,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: recognition promised; ack ≤5 workdays; verify security.txt live
 
+### Santana de Parnaíba — Anna-IA Responsible Disclosure
+- Official: https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao
+- Channel: portal
+- Safe harbor: partial
+- Recognition: none
+- Reward: none
+- Language: PT
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement.
+
 ## Companies & platforms
 
 ### Inter & Co / Banco Inter
@@ -375,3 +385,23 @@
 - Language: PT
 - Last checked: 2026-12-07 · Status: verified
 - Notes: no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel
+
+### ETIR-UFGD (Universidade Federal da Grande Dourados)
+- Official: https://portal.ufgd.edu.br/coordenadoria/coin/etir
+- Channel: portal
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: PT
+- Last checked: 2026-12-07 · Status: verified
+- Notes: University incident team created by Resolution 12/2023. Its duties include "tratamento de vulnerabilidades". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.
+
+### UFSCar security.txt (Universidade Federal de São Carlos)
+- Official: https://www.ufscar.br/.well-known/security.txt
+- Channel: security.txt
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: PT/EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.

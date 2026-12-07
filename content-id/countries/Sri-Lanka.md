@@ -22,6 +22,26 @@
 - Terakhir dicek: 2026-12-07 · Status: verified
 - Catatan: kredit atas permintaan setelah perbaikan; akui ≤3 hari kerja; cakupan: asyntax.com + API publik; info@asyntax.com; perusahaan software/AI kecil, kompetisi rendah
 
+### Arimac Vulnerability Disclosure Policy
+- Resmi: https://arimac.digital/vulnerability-disclosure-policy/
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: tidak ada
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Laporan ke soc@arimaclanka.com. Panduan mengecualikan social engineering, pengujian fisik, DoS/DDoS, spam, dan serangan terhadap layanan pihak ketiga. Safe harbor: tidak ada tindakan hukum untuk riset beriktikad baik yang mematuhi kebijakan. Konfirmasi "secepatnya secara wajar"; tanpa Hall of Fame, bounty, atau SLA tetap.
+
+### Digital Trust Alliance (DigiT Portal) Responsible Disclosure
+- Resmi: https://portal.digitaltrust.lk/policies/vulnerability-disclosure
+- Kanal: email
+- Safe harbor: eksplisit
+- Pengakuan: Hall of Fame
+- Reward: tidak ada
+- Bahasa: EN
+- Terakhir dicek: 2026-12-07 · Status: verified
+- Catatan: Laporan ke privacy@digitaltrust.lk. Cakupan: situs portal dan API pada domainnya, serta aplikasi seluler yang diterbitkan; layanan pihak ketiga, pengujian DoS/load, social engineering, dan serangan fisik di luar cakupan. Target respons: konfirmasi dalam 5 hari kerja, reproduksi/severity dalam 10, pembaruan tiap 30 hari, pengungkapan biasanya dalam 90 hari. Tanpa hadiah uang; laporan valid dikreditkan publik dengan izin pelapor.
+
 ## Kanal pelaporan pasif (tanpa izin pengujian)
 
 ### President's Fund / President's Office

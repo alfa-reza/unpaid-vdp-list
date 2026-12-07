@@ -164,6 +164,16 @@
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: disciplinary safe-harbour only (weak); no recognition promised
 
+### Layers Education
+- Official: https://layers.education/responsible-disclosure-policy
+- Channel: email
+- Safe harbor: explicit
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.
+
 ## Passive reporting channels (no testing permission)
 
 ### Ulhasnagar Municipal Corporation
@@ -205,3 +215,23 @@
 - Language: EN
 - Last checked: 2026-12-07 · Status: verify-live
 - Notes: admin@mjp.gov.in; security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target
+
+### CERT-Kerala (CERT-K)
+- Official: https://www.eitd.kerala.gov.in/en/cert-k/
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.
+
+### CSIRT Tamil Nadu (CSIRT TN)
+- Official: https://csirt.tn.gov.in/index.html
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: EN
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.

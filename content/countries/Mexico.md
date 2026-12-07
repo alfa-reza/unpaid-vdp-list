@@ -22,6 +22,16 @@
 - Last checked: 2026-12-07 · Status: verified
 - Notes: Open to international researchers. HackerOne credit
 
+### ENSEP (Escuela Normal Superior del Estado de Puebla) — Responsible Vulnerability Disclosure
+- Official: https://ensep.edu.mx/seguridad
+- Channel: email
+- Safe harbor: none
+- Recognition: none
+- Reward: none
+- Language: ES
+- Last checked: 2026-12-07 · Status: verified
+- Notes: Explicit responsible disclosure invitation for the institutional portal. Reports should include the affected address, description, minimal reproduction steps, estimated impact, evidence without passwords/personal data, and a contact. No reward, recognition or legal safe harbor. A rare explicit VDP in Mexican public education.
+
 ## Passive reporting channels (no testing permission)
 
 ### CERT-MX
