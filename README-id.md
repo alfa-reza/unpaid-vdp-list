@@ -2,7 +2,7 @@
 
 Direktori kurasi **Vulnerability Disclosure Program (VDP)** dan kanal pelaporan keamanan resmi di **144 negara** serta platform lintas negara.
 
-> **Status verifikasi & disclaimer hukum:** Daftar ini memuat **532 VDP** (program dengan kebijakan pengungkapan tertulis) dan **400 kanal pelaporan pasif** (`security.txt` atau kontak CSIRT resmi tanpa izin pengujian), dengan total **932 entri** per 7 Desember 2026. Sebanyak **349 entri berstatus `Status: verify-live`** sehingga halaman resminya perlu dibaca ulang langsung sebelum pengujian. Seluruh isi repositori ini **bukan nasihat hukum** dan bukan izin menguji; selalu periksa ketentuan program dan hukum setempat terlebih dulu.
+> **Status verifikasi & disclaimer hukum:** Daftar ini memuat **587 VDP** (program dengan kebijakan pengungkapan tertulis) dan **403 kanal pelaporan pasif** (`security.txt` atau kontak CSIRT resmi tanpa izin pengujian), dengan total **990 entri** per 7 Desember 2026. Sebanyak **352 entri berstatus `Status: verify-live`** sehingga halaman resminya perlu dibaca ulang langsung sebelum pengujian. Seluruh isi repositori ini **bukan nasihat hukum** dan bukan izin menguji; selalu periksa ketentuan program dan hukum setempat terlebih dulu.
 
 [English Version](README.md) · [Panduan, legenda & aturan keselamatan](GUIDE-id.md) · [Jebakan & peringatan](content-id/traps.md) · [Celah verifikasi](content-id/verification-gaps.md) · [Cara berkontribusi](CONTRIBUTING.md)
 
@@ -78,9 +78,9 @@ Direktori kurasi **Vulnerability Disclosure Program (VDP)** dan kanal pelaporan 
 | [Cyprus](content-id/countries/Cyprus.md) | 0 | 1 |
 | [Czech Republic](content-id/countries/Czech-Republic.md) | 0 | 2 |
 | [Côte d'Ivoire](content-id/countries/Cote-d-Ivoire.md) | 0 | 2 |
-| [DR Congo](content-id/countries/DR-Congo.md) | 0 | 2 |
 | [Denmark](content-id/countries/Denmark.md) | 4 | 0 |
 | [Dominican Republic](content-id/countries/Dominican-Republic.md) | 2 | 0 |
+| [DR Congo](content-id/countries/DR-Congo.md) | 0 | 2 |
 | [Ecuador](content-id/countries/Ecuador.md) | 2 | 3 |
 | [Egypt](content-id/countries/Egypt.md) | 6 | 2 |
 | [Estonia](content-id/countries/Estonia.md) | 2 | 0 |
@@ -186,7 +186,7 @@ Direktori kurasi **Vulnerability Disclosure Program (VDP)** dan kanal pelaporan 
 | [Vietnam](content-id/countries/Vietnam.md) | 2 | 1 |
 | [Zambia](content-id/countries/Zambia.md) | 2 | 0 |
 | [Zimbabwe](content-id/countries/Zimbabwe.md) | 0 | 1 |
-| [Program global & lintas negara](content-id/global.md) | 65 | 29 |
+| [Program global & lintas negara](content-id/global.md) | 120 | 32 |
 
 ## Lisensi
 

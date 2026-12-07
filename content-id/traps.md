@@ -104,3 +104,9 @@ Program dan pola yang harus dihindari. Entri yang dihapus dari daftar utama kare
 - **VUB Bug Hunt (Belgia)**: mahasiswa saja. **KU Leuven Online Enrollment**: login-only, berbayar.
 - **Kemendikdasmen Bug Bounty (Indonesia)**: hanya siswa, guru, atau dosen aktif di DAPODIK/PDDIKTI.
 - **NVDP Bangladesh (BCSI)**: undangan saja, kemungkinan berbayar, kelayakan internasional diragukan.
+
+Tambahan perusahaan besar (7 Des 2026):
+
+- **Tokopedia Bug Bounty (CLOSED)**: DITUTUP untuk laporan baru; hanya laporan valid tertunda via email; kontak security@bytedance.com; HQ Indonesia (Jakarta).
+- **Sea / Shopee (private program)**: unit bisnis Garena, Shopee, Monee; tanpa undangan lapor via security@sea.com; HQ Singapura.
+- **Orange France (YesWeHack)**: bug bounty Orange France adalah program privat berbasis undangan; tidak ada pendaftaran publik mandiri. Jalur publiknya adalah VDP Orange Cyberdefense (terdaftar di global.md).
