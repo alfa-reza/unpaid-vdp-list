@@ -1,0 +1,32 @@
+# Denmark
+
+[Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
+
+**4 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+
+## Perusahaan & platform (4)
+
+- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+  Tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang.
+
+- [**Enkelt Overblik**](https://enkeltoverblik.dk/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/DA
+  Kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak.
+
+- [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · DA · *(Perlu cek langsung)*
+  Kredit nama atas permintaan pada publikasi yang disepakati; SLA tercepat saat pengecekan: balasan ≤1 hari kerja, hasil investigasi ≤5 hari kerja, perbaikan selalu ≤3 bulan; halaman hanya bahasa Denmark; penerimaan bahasa Inggris tidak dinyatakan tertulis.
+
+- [**Saxo Bank / Saxo Group**](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima.
+
+## Kontak pelaporan pasif (4)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Aalborg Kommune**](https://www.aalborg.dk/.well-known/security.txt) (`sikkerhed@aalborg.dk`, EN/DA) - Alamat kontak sikkerhed@aalborg.dk dan security@aalborg.dk. Tidak ada kebijakan atau aturan pengujian yang dipublikasikan di file tersebut.
+- [**Aarhus University**](https://au.dk/.well-known/security.txt) (`security@au.dk`, EN/DA) - Kontak security@au.dk dan akun X @aarhusunicyber; berlaku hingga 2027-11-24. Hanya saluran kontak; halaman "Report security breach" universitas adalah panduan insiden, bukan program pengujian.
+- [**Københavns Kommune**](https://www.kk.dk/.well-known/security.txt) (`security@kk.dk`, EN) - Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak.
+- [**Lolland Kommune**](https://www.lolland.dk/.well-known/security.txt) (EN/DA) - security.txt menyatakan hanya untuk "security findings" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31.
+
+---
+*Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
