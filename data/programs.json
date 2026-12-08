@@ -50635,14 +50635,14 @@
     "contact_url": null,
     "contact_email": "csirt@dinus.id",
     "securitytxt_url": null,
-    "pgp_key_url": null,
+    "pgp_key_url": "https://csirt.dinus.ac.id/files/UDN-CSIRT-PubKey.asc",
     "hall_of_fame_url": null,
     "domains": [
       "dinus.ac.id"
     ],
     "channels": [
       "email",
-      "portal"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -50656,14 +50656,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "University CSIRT with incident web form, 24/7 emergency hotline, and RFC 2350 in Indonesian and English. Passive channel.",
-      "id": "CSIRT universitas dengan formulir web insiden, hotline darurat 24/7, dan RFC 2350 berbahasa Indonesia dan Inggris. Kanal pasif."
+      "en": "University CSIRT (established by Rector decree 015/B.06.02/UDN-01/I/2024) accepting incident reports by email and web form for the Dian Nuswantoro University community, with a PGP key published in its RFC 2350 document. No vulnerability disclosure policy, safe harbor, or reporter recognition published.",
+      "id": "CSIRT universitas (dibentuk dengan SK Rektor 015/B.06.02/UDN-01/I/2024) yang menerima laporan insiden via email dan formulir web untuk sivitas akademika Universitas Dian Nuswantoro, dengan kunci PGP dipublikasikan di dokumen RFC 2350. Tanpa kebijakan pengungkapan kerentanan, safe harbor, atau pengakuan pelapor yang dipublikasikan."
     }
   },
   {
