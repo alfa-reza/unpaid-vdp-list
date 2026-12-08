@@ -171,8 +171,8 @@
 - [**CodeAtHome**](https://codeathome.id/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Certificate, Hall of Fame · ID/EN
   Verifiable digital certificate + HoF; first response ≤2 workdays.
 
-- [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `legal@computa.co.id` · **Safe harbor:** None · ID
-  IT services responsible disclosure page. No safe harbor wording; no bounty guaranteed unless stated through an official program.
+- [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `management@computa.co.id` · **Safe harbor:** None · ID
+  Responsible disclosure page of an IT retailer in Yogyakarta inviting reports of website vulnerabilities, misconfigurations, and brand abuse (fake email, phishing links) through its official channels. No reward is guaranteed. Reports go to the published official email.
 
 - [**CTBC Bank Indonesia VDP**](https://vdp.ctbcbank.co.id/) · **Safe harbor:** None · EN
   Bank VDP report form; anonymous submissions accepted. Reports are made without expectation of reward. No safe harbor wording found.
@@ -192,7 +192,7 @@
   Public YesWeHack bug bounty for DANA apps and m.dana.id. No disclosure allowed. An Indonesian mobile number that can receive SMS is required to create an app account for testing; foreign users can register with an international number.
 
 - [**DFI Nusantara Vulnerability Disclosure**](https://dfinusantara.co.id/terms-of-use/) · `vulnerabilitydisclosures@dfinusantara.co.id` · **Safe harbor:** None · EN/ID
-  Retail group vulnerability disclosure section in its Terms of Use. No cash reward; recognition may be accorded. Reporters must supply full name, email, mobile number, residence, and company if applicable. Note: the displayed email is vulnerabilitydisclosures@dfinusantara.co.id while the mailto link targets dfiretailgroup.com.
+  Vulnerability disclosure clause in the terms of use of a retail group (Guardian, IKEA, HERO in Indonesia). Reports by email with full name, contact details, and location; no cash reward, recognition possible. Testing or exploiting a suspected vulnerability is prohibited.
 
 - [**Eximtech Responsible Disclosure**](https://eximtech.co.id/responsible-disclosure) · **Safe harbor:** None · EN
   Trade-tech responsible disclosure page that explicitly states it is not a bug bounty program or a promise of legal safe harbor, and promises no payment, reward, or recognition.
@@ -465,7 +465,7 @@
 - [**UDN-CSIRT (Universitas Dian Nuswantoro)**](https://csirt.dinus.ac.id/) (`csirt@dinus.id`, ID) - University CSIRT with incident web form, 24/7 emergency hotline, and RFC 2350 in Indonesian and English. Passive channel.
 - [**UGM**](https://csirt.ugm.ac.id/layanan/) (ID) - Legitimate channel (vulnerability service, PGP, WhatsApp helpdesk); campus-oriented, no recognition proven; long-term prestige target.
 - [**UII**](https://bsi.uii.ac.id/cybersecurity/) (`abuse@uii.ac.id`, ID) - BSSN-registered CSIRT; public report page unconfirmed; permission first.
-- [**UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)**](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) (`csirt@uinsi.ac.id`, ID) - University CSIRT incident-reporting channel for all UINSI work units; reports include ID scan and evidence. Passive channel.
+- [**UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)**](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) (`csirt@uinsi.ac.id`, ID) - University CSIRT incident-reporting channel for all UINSI work units; reports include ID scan and evidence. Passive channel. **Restriction:** Incident reports must attach an ID card photo or scan..
 - [**UMY**](https://csirt.umy.ac.id) (`csirt@umy.ac.id`, ID) - Passive university CSIRT. Reporting via email csirt@umy.ac.id, phone +62 274 387656 ext. 164, or WhatsApp chat. No vulnerability disclosure policy, safe harbor text, or reporter recognition found on the site; services target incidents within the UMY constituency. **Restriction:** services for the UMY constituency.
 - [**UNIKU-CSIRT (Universitas Kuningan)**](https://csirt.uniku.ac.id/) (ID) - University CSIRT incident-reporting channel; incident reports require an ID card scan and evidence. Passive channel. **Restriction:** incident reports require an ID card scan.
 - [**Universitas Indonesia CSIRT**](https://dtd.ui.ac.id/ui-csirt/) (ID) - CSIRT reporting channel for University of Indonesia digital ecosystem.

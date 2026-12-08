@@ -171,8 +171,8 @@
 - [**CodeAtHome**](https://codeathome.id/vulnerability-disclosure-program) · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat, Hall of Fame · ID/EN
   Sertifikat digital terverifikasi + HoF; respons pertama ≤2 hari kerja.
 
-- [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `legal@computa.co.id` · **Safe harbor:** Tidak ada · ID
-  Halaman pengungkapan bertanggung jawab perusahaan layanan TI. Tanpa rumusan safe harbor; tanpa jaminan bounty kecuali dinyatakan melalui program resmi.
+- [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `management@computa.co.id` · **Safe harbor:** Tidak ada · ID
+  Halaman pengungkapan bertanggung jawab peritel TI di Yogyakarta yang mengundang laporan kerentanan website, kesalahan konfigurasi, dan penyalahgunaan identitas (email palsu, link phishing) melalui kanal resmi. Tanpa jaminan hadiah. Laporan dikirim ke email resmi yang dipublikasikan.
 
 - [**CTBC Bank Indonesia VDP**](https://vdp.ctbcbank.co.id/) · **Safe harbor:** Tidak ada · EN
   Formulir laporan VDP bank; pengiriman anonim diterima. Laporan dibuat tanpa harapan imbalan. Tidak ditemukan rumusan safe harbor.
@@ -192,7 +192,7 @@
   Bug bounty publik YesWeHack untuk aplikasi DANA dan m.dana.id. Pengungkapan tidak diperbolehkan. Nomor ponsel Indonesia yang dapat menerima SMS diperlukan untuk membuat akun aplikasi pengujian; pengguna asing dapat mendaftar dengan nomor internasional.
 
 - [**DFI Nusantara Vulnerability Disclosure**](https://dfinusantara.co.id/terms-of-use/) · `vulnerabilitydisclosures@dfinusantara.co.id` · **Safe harbor:** Tidak ada · EN/ID
-  Bagian pengungkapan kerentanan grup ritel dalam Ketentuan Penggunaan. Tanpa imbalan uang; pengakuan dapat diberikan. Pelapor wajib menyertakan nama lengkap, email, nomor ponsel, domisili, dan perusahaan bila ada. Catatan: email yang ditampilkan vulnerabilitydisclosures@dfinusantara.co.id sedangkan tautan mailto mengarah ke dfiretailgroup.com.
+  Klausul pengungkapan kerentanan dalam syarat penggunaan grup ritel (Guardian, IKEA, HERO di Indonesia). Laporan via email dengan nama lengkap, kontak, dan lokasi; tanpa imbalan uang, pengakuan dimungkinkan. Pengujian atau eksploitasi kerentanan yang dicurigai dilarang.
 
 - [**Eximtech Responsible Disclosure**](https://eximtech.co.id/responsible-disclosure) · **Safe harbor:** Tidak ada · EN
   Halaman pengungkapan bertanggung jawab trade-tech yang secara eksplisit menyatakan bukan program bug bounty atau janji safe harbor hukum, dan tidak menjanjikan pembayaran, imbalan, atau pengakuan.
@@ -465,7 +465,7 @@
 - [**UDN-CSIRT (Universitas Dian Nuswantoro)**](https://csirt.dinus.ac.id/) (`csirt@dinus.id`, ID) - CSIRT universitas dengan formulir web insiden, hotline darurat 24/7, dan RFC 2350 berbahasa Indonesia dan Inggris. Kanal pasif.
 - [**UGM**](https://csirt.ugm.ac.id/layanan/) (ID) - Kanal sah (layanan kerawanan, PGP, WhatsApp helpdesk); berorientasi sivitas, pengakuan belum terbukti.
 - [**UII**](https://bsi.uii.ac.id/cybersecurity/) (`abuse@uii.ac.id`, ID) - CSIRT terdaftar BSSN; halaman laporan publik belum terkonfirmasi; izin dulu.
-- [**UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)**](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) (`csirt@uinsi.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas untuk seluruh unit kerja UINSI; laporan menyertakan scan identitas dan bukti. Kanal pasif.
+- [**UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)**](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) (`csirt@uinsi.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas untuk seluruh unit kerja UINSI; laporan menyertakan scan identitas dan bukti. Kanal pasif. **Batasan:** Laporan insiden wajib melampirkan foto atau scan kartu identitas..
 - [**UMY**](https://csirt.umy.ac.id) (`csirt@umy.ac.id`, ID) - CSIRT universitas pasif. Pelaporan via email csirt@umy.ac.id, telepon +62 274 387656 ekstensi 164, atau chat WhatsApp. Tidak ditemukan kebijakan pengungkapan kerentanan, teks safe harbor, atau pengakuan pelapor di situs; layanan ditujukan untuk insiden pada konstituensi UMY. **Batasan:** layanan untuk konstituensi UMY.
 - [**UNIKU-CSIRT (Universitas Kuningan)**](https://csirt.uniku.ac.id/) (ID) - Kanal pelaporan insiden CSIRT universitas; laporan insiden wajib scan kartu identitas dan bukti. Kanal pasif. **Batasan:** laporan insiden wajib scan kartu identitas.
 - [**Universitas Indonesia CSIRT**](https://dtd.ui.ac.id/ui-csirt/) (ID) - Saluran pelaporan CSIRT untuk ekosistem digital Universitas Indonesia.

@@ -16,7 +16,7 @@
 > **Bukan nasihat hukum dan bukan izin menguji.** Selalu baca kebijakan resmi di situs target dan patuhi hukum setempat (termasuk UU ITE di Indonesia) sebelum menguji sistem apa pun.
 
 > [!NOTE]
-> Per **2026-12-08**, direktori ini menghimpun **1.262 entri** (**734 VDP & bug bounty aktif** dan **528 kontak pelaporan pasif**). Sebanyak **897** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **320** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.
+> Per **2026-12-08**, direktori ini menghimpun **1.262 entri** (**734 VDP & bug bounty aktif** dan **528 kontak pelaporan pasif**). Sebanyak **874** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **320** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.
 
 ## Navigasi Cepat

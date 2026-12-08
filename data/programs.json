@@ -48699,7 +48699,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -48862,7 +48862,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -48985,7 +48985,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49108,7 +49108,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49271,7 +49271,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49357,7 +49357,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49612,7 +49612,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49741,7 +49741,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49781,7 +49781,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49799,7 +49799,7 @@
     "official_url": "https://www.computa.co.id/legal/security-responsible-disclosure",
     "policy_url": "https://www.computa.co.id/legal/security-responsible-disclosure",
     "contact_url": null,
-    "contact_email": "legal@computa.co.id",
+    "contact_email": "management@computa.co.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -49821,14 +49821,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "IT services responsible disclosure page. No safe harbor wording; no bounty guaranteed unless stated through an official program.",
-      "id": "Halaman pengungkapan bertanggung jawab perusahaan layanan TI. Tanpa rumusan safe harbor; tanpa jaminan bounty kecuali dinyatakan melalui program resmi."
+      "en": "Responsible disclosure page of an IT retailer in Yogyakarta inviting reports of website vulnerabilities, misconfigurations, and brand abuse (fake email, phishing links) through its official channels. No reward is guaranteed. Reports go to the published official email.",
+      "id": "Halaman pengungkapan bertanggung jawab peritel TI di Yogyakarta yang mengundang laporan kerentanan website, kesalahan konfigurasi, dan penyalahgunaan identitas (email palsu, link phishing) melalui kanal resmi. Tanpa jaminan hadiah. Laporan dikirim ke email resmi yang dipublikasikan."
     }
   },
   {
@@ -49861,7 +49861,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -49945,14 +49945,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Retail group vulnerability disclosure section in its Terms of Use. No cash reward; recognition may be accorded. Reporters must supply full name, email, mobile number, residence, and company if applicable. Note: the displayed email is vulnerabilitydisclosures@dfinusantara.co.id while the mailto link targets dfiretailgroup.com.",
-      "id": "Bagian pengungkapan kerentanan grup ritel dalam Ketentuan Penggunaan. Tanpa imbalan uang; pengakuan dapat diberikan. Pelapor wajib menyertakan nama lengkap, email, nomor ponsel, domisili, dan perusahaan bila ada. Catatan: email yang ditampilkan vulnerabilitydisclosures@dfinusantara.co.id sedangkan tautan mailto mengarah ke dfiretailgroup.com."
+      "en": "Vulnerability disclosure clause in the terms of use of a retail group (Guardian, IKEA, HERO in Indonesia). Reports by email with full name, contact details, and location; no cash reward, recognition possible. Testing or exploiting a suspected vulnerability is prohibited.",
+      "id": "Klausul pengungkapan kerentanan dalam syarat penggunaan grup ritel (Guardian, IKEA, HERO di Indonesia). Laporan via email dengan nama lengkap, kontak, dan lokasi; tanpa imbalan uang, pengakuan dimungkinkan. Pengujian atau eksploitasi kerentanan yang dicurigai dilarang."
     }
   },
   {
@@ -49986,7 +49986,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50158,7 +50158,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50202,7 +50202,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50242,7 +50242,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50574,7 +50574,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50824,7 +50824,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50865,7 +50865,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50906,7 +50906,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -50989,9 +50989,13 @@
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "id_required",
+      "en": "Incident reports must attach an ID card photo or scan.",
+      "id": "Laporan insiden wajib melampirkan foto atau scan kartu identitas."
+    },
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -51035,7 +51039,7 @@
       "id": "laporan kerawanan hanya ditindaklanjuti untuk pemilik sistem"
     },
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
@@ -51203,7 +51207,7 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
