@@ -1,270 +1,415 @@
 [
-  {
-    "id": "sg-changi-airport-group",
-    "name": "Changi Airport Group",
-    "country_code": "SG",
-    "category": "passive_channel",
-    "official_url": "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
-    "policy_url": "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "changiairport.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation (Computer Misuse Act warning); no response guarantee; passive reporting channel only.",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif."
-    }
-  },
-  {
-    "id": "sg-ghost",
-    "name": "Ghost",
-    "country_code": "SG",
-    "category": "company",
-    "official_url": "https://docs.ghost.org/security",
-    "policy_url": "https://docs.ghost.org/security",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "docs.ghost.org"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": "Responsible disclosure guidelines with good faith principles but without an explicit legal safe harbor waiver statement.",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Open source security policy with credit for security commits.",
-      "id": "Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan."
-    }
-  },
-  {
-    "id": "sg-ntuc-enterprise",
-    "name": "NTUC Enterprise",
-    "country_code": "SG",
-    "category": "passive_channel",
-    "official_url": "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
-    "policy_url": "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ntucenterprise.sg"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited (Computer Misuse Act warning); passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice",
-      "id": "⚠️ Pengujian dilarang (peringatan Computer Misuse Act); hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice"
-    }
-  },
-  {
-    "id": "sg-nus-bug-bounty-challenge",
-    "name": "NUS Bug Bounty Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "official_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "policy_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nusit.nus.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": "Program terms and HackerOne platform rules govern participation for staff and students.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "up to S$3,000 (2026 edition via YesWeHack)",
-      "id": "hingga S$3.000 (edisi 2026 via YesWeHack)"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Periodic staff and student bug bounty challenge managed via HackerOne.",
-      "id": "Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne."
-    }
-  },
-  {
-    "id": "sg-singapore-govtech-vdp",
-    "name": "Singapore; GovTech VDP",
-    "country_code": "SG",
-    "category": "passive_channel",
-    "official_url": "https://www.tech.gov.sg/report-vulnerability/",
-    "policy_url": "https://www.tech.gov.sg/report-vulnerability/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "tech.gov.sg"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "discretionary"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no legal immunity is provided; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting",
-      "id": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak"
-    }
-  },
-  {
-    "id": "sg-smu-interuni-hacking-challenge",
-    "name": "SMU InterUni Hacking Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "official_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "policy_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "computing.smu.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": "Challenge terms govern student participation.",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "challenge prizes (per edition)",
-      "id": "hadiah kompetisi per edisi"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Inter-university hacking challenge jointly organized with NUS via HackerOne.",
-      "id": "Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne."
-    }
-  },
-  {
-    "id": "sg-zinc",
-    "name": "Zinc",
-    "country_code": "SG",
-    "category": "company",
-    "official_url": "https://www.zinc.sg/disclosure-policy",
-    "policy_url": "https://www.zinc.sg/disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "zinc.sg"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "automated scanners banned; own accounts only",
-      "id": "scanner otomatis dilarang; akun sendiri saja"
-    }
-  }
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@aztech.com",
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "kylaconnect.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-aztech",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Aztech",
+      "notes" : {
+         "en" : "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.",
+         "id" : "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
+      },
+      "official_url" : "https://kylaconnect.com/vulnerability-disclosure-policy/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://kylaconnect.com/vulnerability-disclosure-policy/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "changiairport.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-changi-airport-group",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Changi Airport Group",
+      "notes" : {
+         "en" : "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation (Computer Misuse Act warning); no response guarantee; passive reporting channel only.",
+         "id" : "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif."
+      },
+      "official_url" : "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "other"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "dbs.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-dbs-com",
+      "languages" : [
+         "EN",
+         "ID"
+      ],
+      "name" : "dbs.com",
+      "notes" : {
+         "en" : "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
+         "id" : "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
+      },
+      "official_url" : "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "support@float.sg",
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "float.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-float",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Float",
+      "notes" : {
+         "en" : "Singapore fintech Float's disclosure page. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "Halaman pengungkapan fintech Float Singapura. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+      },
+      "official_url" : "https://www.float.sg/disclosure",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.float.sg/disclosure",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "docs.ghost.org"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-ghost",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Ghost",
+      "notes" : {
+         "en" : "Open source security policy with credit for security commits.",
+         "id" : "Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan."
+      },
+      "official_url" : "https://docs.ghost.org/security",
+      "pgp_key_url" : null,
+      "policy_url" : "https://docs.ghost.org/security",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : "Responsible disclosure guidelines with good faith principles but without an explicit legal safe harbor waiver statement.",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "ntucenterprise.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-ntuc-enterprise",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "NTUC Enterprise",
+      "notes" : {
+         "en" : "⚠️ Testing prohibited (Computer Misuse Act warning); passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice",
+         "id" : "⚠️ Pengujian dilarang (peringatan Computer Misuse Act); hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice"
+      },
+      "official_url" : "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "university",
+      "channels" : [
+         "form",
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "nusit.nus.edu.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-nus-bug-bounty-challenge",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "NUS Bug Bounty Challenge",
+      "notes" : {
+         "en" : "Periodic staff and student bug bounty challenge managed via HackerOne.",
+         "id" : "Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne."
+      },
+      "official_url" : "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
+      "recognition" : [
+         "hall_of_fame"
+      ],
+      "restriction" : {
+         "en" : "students & staff only",
+         "id" : "khusus mahasiswa dan staf",
+         "type" : "students_staff"
+      },
+      "reward" : "paid",
+      "reward_details" : {
+         "en" : "up to S$3,000 (2026 edition via YesWeHack)",
+         "id" : "hingga S$3.000 (edisi 2026 via YesWeHack)"
+      },
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : "Program terms and HackerOne platform rules govern participation for staff and students.",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@payboy.biz",
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "payboy.biz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-payboy",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Payboy",
+      "notes" : {
+         "en" : "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+      },
+      "official_url" : "https://payboy.biz/security",
+      "pgp_key_url" : null,
+      "policy_url" : "https://payboy.biz/security",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "tech.gov.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-singapore-govtech-vdp",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Singapore; GovTech VDP",
+      "notes" : {
+         "en" : "⚠️ Observe-and-report only: testing/exploiting is prohibited and no legal immunity is provided; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting",
+         "id" : "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak"
+      },
+      "official_url" : "https://www.tech.gov.sg/report-vulnerability/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.tech.gov.sg/report-vulnerability/",
+      "recognition" : [
+         "discretionary"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "university",
+      "channels" : [
+         "form",
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "computing.smu.edu.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-smu-interuni-hacking-challenge",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "SMU InterUni Hacking Challenge",
+      "notes" : {
+         "en" : "Inter-university hacking challenge jointly organized with NUS via HackerOne.",
+         "id" : "Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne."
+      },
+      "official_url" : "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
+      "pgp_key_url" : null,
+      "policy_url" : "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : {
+         "en" : "students & staff only",
+         "id" : "khusus mahasiswa dan staf",
+         "type" : "students_staff"
+      },
+      "reward" : "paid",
+      "reward_details" : {
+         "en" : "challenge prizes (per edition)",
+         "id" : "hadiah kompetisi per edisi"
+      },
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : "Challenge terms govern student participation.",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "SG",
+      "domains" : [
+         "zinc.sg"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "sg-zinc",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Zinc",
+      "notes" : {
+         "en" : "automated scanners banned; own accounts only",
+         "id" : "scanner otomatis dilarang; akun sendiri saja"
+      },
+      "official_url" : "https://www.zinc.sg/disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.zinc.sg/disclosure-policy",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   }
 ]

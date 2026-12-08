@@ -1,152 +1,260 @@
 [
-  {
-    "id": "ae-alabrish-technologies",
-    "name": "ALAbrish Technologies",
-    "country_code": "AE",
-    "category": "company",
-    "official_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
-    "policy_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "alabrishtechnologies.ae"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you follow this policy in good faith, we will not pursue legal action against you, we will not ask your internet provider to identify you.",
-    "recognition": [
-      "letter",
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "AR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure program with public credit.",
-      "id": "Program pengungkapan bertanggung jawab dengan kredit publik."
-    }
-  },
-  {
-    "id": "ae-mowazaf",
-    "name": "Mowazaf",
-    "country_code": "AE",
-    "category": "company",
-    "official_url": "https://mowazaf.com/security/disclosure/",
-    "policy_url": "https://mowazaf.com/security/disclosure/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mowazaf.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public credit after fix (on request); own test companies only",
-      "id": "kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja"
-    }
-  },
-  {
-    "id": "ae-novalink",
-    "name": "NovaLink",
-    "country_code": "AE",
-    "category": "company",
-    "official_url": "https://novalink.technology",
-    "policy_url": "https://novalink.technology",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "novalink.technology"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "cve",
-      "hall_of_fame",
-      "letter"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)",
-      "id": "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
-    }
-  },
-  {
-    "id": "ae-uae-cyber-security-council-vdp",
-    "name": "UAE Cyber Security Council VDP",
-    "country_code": "AE",
-    "category": "subnational_government",
-    "official_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
-    "policy_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "u.ae"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "AR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "tester/entity registration platform; non-monetary rewards",
-      "id": "platform registrasi tester/entitas; reward non-moneter"
-    }
-  }
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "alabrishtechnologies.ae"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-alabrish-technologies",
+      "languages" : [
+         "EN",
+         "AR"
+      ],
+      "name" : "ALAbrish Technologies",
+      "notes" : {
+         "en" : "Responsible disclosure program with public credit.",
+         "id" : "Program pengungkapan bertanggung jawab dengan kredit publik."
+      },
+      "official_url" : "https://www.alabrishtechnologies.ae/responsible-disclosure",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.alabrishtechnologies.ae/responsible-disclosure",
+      "recognition" : [
+         "letter",
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : "If you follow this policy in good faith, we will not pursue legal action against you, we will not ask your internet provider to identify you.",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@namshi.com",
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "namshi.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-en-ae-namshi-com",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "en-ae.namshi.com",
+      "notes" : {
+         "en" : "UAE online fashion retailer operated under Noon with a security reporting contact.",
+         "id" : "Peritel fesyen daring asal UEA di bawah Noon dengan kontak pelaporan keamanan."
+      },
+      "official_url" : "https://namshi.com/security",
+      "pgp_key_url" : null,
+      "policy_url" : "https://namshi.com/security",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "ITSecurity@royalihc.com",
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "royalihc.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-ihc",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "IHC",
+      "notes" : {
+         "en" : "IHC is an Abu Dhabi investment holding company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+      },
+      "official_url" : "https://www.royalihc.com/en/responsible-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.royalihc.com/en/responsible-disclosure-policy",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+      "country_code" : "AE",
+      "domains" : [
+         "majidalfuttaim.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-majid-al-futtaim",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Majid Al Futtaim",
+      "notes" : {
+         "en" : "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty.",
+         "id" : "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
+      },
+      "official_url" : "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "paid",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "mowazaf.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-mowazaf",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Mowazaf",
+      "notes" : {
+         "en" : "public credit after fix (on request); own test companies only",
+         "id" : "kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja"
+      },
+      "official_url" : "https://mowazaf.com/security/disclosure/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://mowazaf.com/security/disclosure/",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "novalink.technology"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-novalink",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "NovaLink",
+      "notes" : {
+         "en" : "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)",
+         "id" : "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
+      },
+      "official_url" : "https://novalink.technology",
+      "pgp_key_url" : null,
+      "policy_url" : "https://novalink.technology",
+      "recognition" : [
+         "cve",
+         "hall_of_fame",
+         "letter"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "form",
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "AE",
+      "domains" : [
+         "u.ae"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ae-uae-cyber-security-council-vdp",
+      "languages" : [
+         "EN",
+         "AR"
+      ],
+      "name" : "UAE Cyber Security Council VDP",
+      "notes" : {
+         "en" : "tester/entity registration platform; non-monetary rewards",
+         "id" : "platform registrasi tester/entitas; reward non-moneter"
+      },
+      "official_url" : "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   }
 ]

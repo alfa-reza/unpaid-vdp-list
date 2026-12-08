@@ -1,150 +1,474 @@
 [
-  {
-    "id": "nz-air-new-zealand",
-    "name": "Air New Zealand",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
-    "policy_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "airnewzealand.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.",
-      "id": "Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI."
-    }
-  },
-  {
-    "id": "nz-anz-vdp",
-    "name": "ANZ VDP",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://bugcrowd.com/engagements/anz-vdp",
-    "policy_url": "https://bugcrowd.com/engagements/anz-vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "bugcrowd",
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "local_only",
-      "en": "local eligibility restrictions (see notes)",
-      "id": "pembatasan kelayakan lokal (lihat catatan)"
-    },
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "no monetary payment; public disclosure banned; unauthenticated program; ⚠️ banking; account-holder testing only",
-      "id": "tanpa pembayaran moneter; disclosure publik dilarang; program unauthenticated; ⚠️ perbankan; pengujian pemegang akun saja"
-    }
-  },
-  {
-    "id": "nz-new-zealand-ncsc-nz",
-    "name": "New Zealand; NCSC NZ",
-    "country_code": "NZ",
-    "category": "passive_channel",
-    "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
-    "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ncsc.govt.nz"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
-      "id": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
-    }
-  },
-  {
-    "id": "nz-university-of-canterbury",
-    "name": "University of Canterbury",
-    "country_code": "NZ",
-    "category": "subnational_government",
-    "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
-    "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "canterbury.ac.nz"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
-      "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
-    }
-  }
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "airnewzealand.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-air-new-zealand",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Air New Zealand",
+      "notes" : {
+         "en" : "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.",
+         "id" : "Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI."
+      },
+      "official_url" : "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "bugcrowd",
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-anz-vdp",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "ANZ VDP",
+      "notes" : {
+         "en" : "no monetary payment; public disclosure banned; unauthenticated program; ⚠️ banking; account-holder testing only",
+         "id" : "tanpa pembayaran moneter; disclosure publik dilarang; program unauthenticated; ⚠️ perbankan; pengujian pemegang akun saja"
+      },
+      "official_url" : "https://bugcrowd.com/engagements/anz-vdp",
+      "pgp_key_url" : null,
+      "policy_url" : "https://bugcrowd.com/engagements/anz-vdp",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : {
+         "en" : "local eligibility restrictions (see notes)",
+         "id" : "pembatasan kelayakan lokal (lihat catatan)",
+         "type" : "local_only"
+      },
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "national_government",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "disclosure@ops.cert.govt.nz",
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "cert.govt.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-cert-govt-nz",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "cert.govt.nz",
+      "notes" : {
+         "en" : "New Zealand CERT with an official coordinated vulnerability disclosure policy.",
+         "id" : "CERT Selandia Baru dengan kebijakan pengungkapan kerentanan terkoordinasi resmi."
+      },
+      "official_url" : "https://www.cert.govt.nz/it-specialists/guides/reporting-a-vulnerability/cert-nz-coordinated-vulnerability-disclosure-policy/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.cert.govt.nz/it-specialists/guides/reporting-a-vulnerability/cert-nz-coordinated-vulnerability-disclosure-policy/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://cloudcannon.com/bug-bounty/",
+      "country_code" : "NZ",
+      "domains" : [
+         "cloudcannon.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-cloudcannon",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "CloudCannon",
+      "notes" : {
+         "en" : "CloudCannon is a New Zealand-based static site CMS and developer platform. Listed in diodb as full safe harbor (unverified).",
+         "id" : "CloudCannon adalah platform CMS situs statis asal Selandia Baru."
+      },
+      "official_url" : "https://cloudcannon.com/bug-bounty/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://cloudcannon.com/bug-bounty/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "paid",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
+      "country_code" : "NZ",
+      "domains" : [
+         "security.gallagher.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-gallagher",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Gallagher",
+      "notes" : {
+         "en" : "Gallagher Security is a New Zealand access control company with a responsible disclosure policy.",
+         "id" : "Gallagher Security adalah perusahaan kontrol akses asal Selandia Baru dengan kebijakan pengungkapan yang bertanggung jawab."
+      },
+      "official_url" : "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://twitter.com/freitasm",
+      "country_code" : "NZ",
+      "domains" : [
+         "geekzone.co.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-geekzone-co-nz",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "geekzone.co.nz",
+      "notes" : {
+         "en" : "New Zealand technology community and news site Geekzone.",
+         "id" : "Situs komunitas dan berita teknologi Selandia Baru, Geekzone."
+      },
+      "official_url" : "https://www.geekzone.co.nz/content.asp?contentid=105",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.geekzone.co.nz/content.asp?contentid=105",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "appdev@cashconverters.co.nz",
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "loans.cashconverters.co.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-loans-cashconverters-co-nz",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "loans.cashconverters.co.nz",
+      "notes" : {
+         "en" : "New Zealand lending arm of Cash Converters with a security policy.",
+         "id" : "Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan."
+      },
+      "official_url" : "https://loans.cashconverters.co.nz/security-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://loans.cashconverters.co.nz/security-policy",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@movieXchange.com",
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "moviexchange.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-moviexchange",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "movieXchange",
+      "notes" : {
+         "en" : "New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+         "id" : "Perusahaan perangkat lunak bioskop asal Selandia Baru di bawah Vista Group dengan kebijakan pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+      },
+      "official_url" : "https://moviexchange.com/responsible-disclosure-policy/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://moviexchange.com/responsible-disclosure-policy/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "national_government",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "it_security@msd.govt.nz",
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "msd.govt.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-msd-govt-nz",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "msd.govt.nz",
+      "notes" : {
+         "en" : "New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+      },
+      "official_url" : "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
+      "pgp_key_url" : null,
+      "policy_url" : "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "ncsc.govt.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-new-zealand-ncsc-nz",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "New Zealand; NCSC NZ",
+      "notes" : {
+         "en" : "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
+         "id" : "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
+      },
+      "official_url" : "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@internetnz.net.nz",
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "registry.internetnz.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-nz-registry",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : ".nz Registry",
+      "notes" : {
+         "en" : "Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+      },
+      "official_url" : "https://registry.internetnz.nz/about/vulnerability-disclosure-policy/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://registry.internetnz.nz/about/vulnerability-disclosure-policy/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
+      "country_code" : "NZ",
+      "domains" : [
+         "skytv.custhelp.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-sky-tv",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Sky TV",
+      "notes" : {
+         "en" : "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site.",
+         "id" : "Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan."
+      },
+      "official_url" : "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
+      "pgp_key_url" : null,
+      "policy_url" : "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "form",
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "NZ",
+      "domains" : [
+         "canterbury.ac.nz"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "nz-university-of-canterbury",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "University of Canterbury",
+      "notes" : {
+         "en" : "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
+         "id" : "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
+      },
+      "official_url" : "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+      "recognition" : [
+         "hall_of_fame"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   }
 ]

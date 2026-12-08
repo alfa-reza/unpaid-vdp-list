@@ -1,618 +1,1087 @@
 [
-  {
-    "id": "ca-aiorouter",
-    "name": "AIOrouter",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
-    "policy_url": "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "aiorouter.ca"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "tiered HoF P0-P3; ack 48h + tracking ID",
-      "id": "HoF bertingkat P0-P3; ack 48 jam + tracking ID"
-    }
-  },
-  {
-    "id": "ca-alberta",
-    "name": "Alberta",
-    "country_code": "CA",
-    "category": "subnational_government",
-    "official_url": "https://www.alberta.ca/vulnerability-reporting-program",
-    "policy_url": "https://www.alberta.ca/vulnerability-reporting-program",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "alberta.ca"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Unless required by law, if you make a good faith effort to comply with this standard during your security research, we will consider your research to be authorized.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Alberta vulnerability reporting program featuring explicit safe harbor terms.",
-      "id": "Program pelaporan kerentanan Alberta yang menampilkan ketentuan safe harbor eksplisit."
-    }
-  },
-  {
-    "id": "ca-atb-financial",
-    "name": "ATB Financial",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.atb.com/company/privacy-and-security/report-vulnerability",
-    "policy_url": "https://www.atb.com/company/privacy-and-security/report-vulnerability",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "atb.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "no HoF; confirm written recognition; explicitly unpaid; in-policy research is \"authorized conduct\" but ATB \"reserves all legal rights\"",
-      "id": "tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah \"authorized conduct\" tetapi ATB \"reserves all legal rights\""
-    }
-  },
-  {
-    "id": "ca-canada-canadian-digital-service",
-    "name": "Canada; Canadian Digital Service",
-    "country_code": "CA",
-    "category": "national_government",
-    "official_url": "https://articles.alpha.canada.ca/security-notice/",
-    "policy_url": "https://articles.alpha.canada.ca/security-notice/",
-    "contact_url": null,
-    "contact_email": "security+securite@cds-snc.ca",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "articles.alpha.canada.ca"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty",
-      "id": "Terbuka untuk peneliti internasional. kebijakan keamanan siber dan disclosure CDS (di bawah kebijakan GC CVD, scope cds-snc.ca dan layanan cloud CDS): pengujian beritikad baik dalam aturan terlarang; ack ≤7 hari, triase ≤30 hari; disclosure publik 120 hari (hari ke-30 bila tanpa respons); CDS boleh mengkredit Anda di advisories GitHub-nya; lapor ke cybersecurity@cds-snc.ca"
-    }
-  },
-  {
-    "id": "ca-cccs-canadian-centre-for-cyber-security",
-    "name": "CCCS; Canadian Centre for Cyber Security",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
-    "policy_url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cyber.gc.ca"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; incident/threat reporting only",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; hanya pelaporan insiden/ancaman"
-    }
-  },
-  {
-    "id": "ca-clinical-support-systems-cab-md-mend-md",
-    "name": "Clinical Support Systems; cab.md/mend.md",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
-    "policy_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "support.cab.md"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope",
-      "id": "Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope"
-    }
-  },
-  {
-    "id": "ca-d2l-brightspace",
-    "name": "D2L Brightspace",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
-    "policy_url": "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "community.d2l.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "discretionary",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.",
-      "id": "Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta."
-    }
-  },
-  {
-    "id": "ca-gc-coordinated-vulnerability-disclosure-tbs",
-    "name": "GC Coordinated Vulnerability Disclosure / TBS",
-    "country_code": "CA",
-    "category": "national_government",
-    "official_url": "https://hackerone.com/tbs-sct",
-    "policy_url": "https://hackerone.com/tbs-sct",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": true,
-    "notes": {
-      "en": "Open to international researchers. HackerOne thanks (52 hackers thanked, 34 reports resolved, 22 assets in scope; average time to first response ~1 month 1 week; figures as of 2026-12-07, volatile); federal program launched Mar 2026; ack ≤5 workdays; AI allowed as a tool but meaningful human analysis required; unreviewed automated/AI reports may be closed; read live Scope asset list before testing",
-      "id": "Terbuka untuk peneliti internasional. thanks HackerOne (52 hacker di-thanked, 34 laporan resolved, 22 aset in scope; rata-rata respons pertama ~1 bulan 1 minggu; angka per 2026-12-07, volatil); program federal diluncurkan Mar 2026; ack ≤5 hari kerja; AI boleh sebagai alat tetapi wajib analisis manusia bermakna; laporan otomatis/AI tanpa review dapat ditutup; baca daftar aset Scope live sebelum pengujian"
-    }
-  },
-  {
-    "id": "ca-macewan-university-security-txt",
-    "name": "MacEwan University: security.txt",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://www.macewan.ca/.well-known/security.txt",
-    "policy_url": "https://www.macewan.ca/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://www.macewan.ca/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "macewan.ca"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.",
-      "id": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt."
-    }
-  },
-  {
-    "id": "ca-qu-bec",
-    "name": "Québec",
-    "country_code": "CA",
-    "category": "subnational_government",
-    "official_url": "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
-    "policy_url": "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cyber.gouv.qc.ca"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "The Québec government undertakes not to launch legal proceedings or file a complaint against you in connection with your report, provided that you comply with your undertaking (cyber.gouv.qc.ca/en/report/conditions-of-use).",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "FR",
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Québec cybersecurity platform with strong explicit safe harbor commitments.",
-      "id": "Platform keamanan siber Québec dengan komitmen safe harbor eksplisit yang kuat."
-    }
-  },
-  {
-    "id": "ca-ubc-physics-astronomy",
-    "name": "UBC Physics & Astronomy",
-    "country_code": "CA",
-    "category": "subnational_government",
-    "official_url": "https://phas.ubc.ca/.well-known/security-policy.html",
-    "policy_url": "https://phas.ubc.ca/.well-known/security-policy.html",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "phas.ubc.ca"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "small department scope",
-      "id": "scope departemen kecil"
-    }
-  },
-  {
-    "id": "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern",
-    "name": "UFV (University of the Fraser Valley): Report a Cybersecurity Concern",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://www.ufv.ca/cybersecurity/report-incident/",
-    "policy_url": "https://www.ufv.ca/cybersecurity/report-incident/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ufv.ca"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.",
-      "id": "Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650."
-    }
-  },
-  {
-    "id": "ca-university-of-guelph",
-    "name": "University of Guelph",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
-    "policy_url": "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ithelp.uoguelph.ca"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "reporting channel (no public credit)",
-      "id": "kanal pelaporan (tanpa kredit publik)"
-    }
-  },
-  {
-    "id": "ca-university-of-victoria",
-    "name": "University of Victoria",
-    "country_code": "CA",
-    "category": "subnational_government",
-    "official_url": "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
-    "policy_url": "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
-    "contact_url": null,
-    "contact_email": "vulnerabilities@uvic.ca",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "uvic.ca"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing; vulnerabilities@uvic.ca",
-      "id": "ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif; vulnerabilities@uvic.ca"
-    }
-  },
-  {
-    "id": "ca-university-of-waterloo",
-    "name": "University of Waterloo",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://soc.uwaterloo.ca",
-    "policy_url": "https://soc.uwaterloo.ca",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "soc.uwaterloo.ca"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "reporting channel (no public credit)",
-      "id": "kanal pelaporan (tanpa kredit publik)"
-    }
-  },
-  {
-    "id": "ca-vancouver-island-university-security-txt",
-    "name": "Vancouver Island University: security.txt",
-    "country_code": "CA",
-    "category": "passive_channel",
-    "official_url": "https://www.viu.ca/.well-known/security.txt",
-    "policy_url": "https://www.viu.ca/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://www.viu.ca/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "viu.ca"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.",
-      "id": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan."
-    }
-  },
-  {
-    "id": "ca-vid-otron",
-    "name": "Vidéotron",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://corpo.videotron.com/securite/vulnerabilite-web",
-    "policy_url": "https://corpo.videotron.com/securite/vulnerabilite-web",
-    "contact_url": null,
-    "contact_email": "declarationresponsable@videotron.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "corpo.videotron.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "FR"
-    ],
-    "restriction": null,
-    "source": "worldwide-vdp",
-    "featured_beginner": false,
-    "notes": {
-      "en": "acknowledgment for every report; request written credit; full, irrevocable safe harbor (authorized under Criminal Code 429(2)/342.1); declarationresponsable@videotron.com, PGP requested but key not listed",
-      "id": "ack untuk tiap laporan; minta kredit tertulis; safe harbor penuh dan irrevocable (terotorisasi menurut Criminal Code 429(2)/342.1); declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum"
-    }
-  }
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "aiorouter.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-aiorouter",
+      "languages" : [
+         "EN",
+         "FR"
+      ],
+      "name" : "AIOrouter",
+      "notes" : {
+         "en" : "tiered HoF P0-P3; ack 48h + tracking ID",
+         "id" : "HoF bertingkat P0-P3; ack 48 jam + tracking ID"
+      },
+      "official_url" : "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
+      "recognition" : [
+         "hall_of_fame"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "alberta.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-alberta",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Alberta",
+      "notes" : {
+         "en" : "Alberta vulnerability reporting program featuring explicit safe harbor terms.",
+         "id" : "Program pelaporan kerentanan Alberta yang menampilkan ketentuan safe harbor eksplisit."
+      },
+      "official_url" : "https://www.alberta.ca/vulnerability-reporting-program",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.alberta.ca/vulnerability-reporting-program",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : "Unless required by law, if you make a good faith effort to comply with this standard during your security research, we will consider your research to be authorized.",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "support@apparmor.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "apparmor.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-apparmor",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Apparmor",
+      "notes" : {
+         "en" : "Canadian mobile safety app developer headquartered in Toronto with a security disclosure page.",
+         "id" : "Pengembang aplikasi keselamatan mobile asal Kanada yang berkantor pusat di Toronto dengan halaman pengungkapan keamanan."
+      },
+      "official_url" : "https://www.apparmor.com/About/Security/Disclosure/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.apparmor.com/About/Security/Disclosure/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "atb.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-atb-financial",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "ATB Financial",
+      "notes" : {
+         "en" : "no HoF; confirm written recognition; explicitly unpaid; in-policy research is \"authorized conduct\" but ATB \"reserves all legal rights\"",
+         "id" : "tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah \"authorized conduct\" tetapi ATB \"reserves all legal rights\""
+      },
+      "official_url" : "https://www.atb.com/company/privacy-and-security/report-vulnerability",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.atb.com/company/privacy-and-security/report-vulnerability",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "partial",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@autoklose.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "autoklose.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-autoklose",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Autoklose",
+      "notes" : {
+         "en" : "Canadian email automation SaaS headquartered in Toronto with a vulnerability disclosure program.",
+         "id" : "SaaS otomasi email asal Kanada yang berkantor pusat di Toronto dengan program pengungkapan kerentanan."
+      },
+      "official_url" : "https://autoklose.com/vulnerability-disclosure-program/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://autoklose.com/vulnerability-disclosure-program/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "incident@auvik.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "auvik.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-auvik",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Auvik",
+      "notes" : {
+         "en" : "Canadian network monitoring SaaS headquartered in Waterloo, Ontario, with a disclosure policy.",
+         "id" : "SaaS pemantauan jaringan asal Kanada yang berkantor pusat di Waterloo, Ontario, dengan kebijakan pengungkapan."
+      },
+      "official_url" : "https://www.auvik.com/disclosure-policy.html",
+      "pgp_key_url" : "https://www.auvik.com/pgp-key.txt",
+      "policy_url" : "https://www.auvik.com/disclosure-policy.html",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue",
+      "country_code" : "CA",
+      "domains" : [
+         "blackberry.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-blackberry",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Blackberry",
+      "notes" : {
+         "en" : "Canadian cybersecurity software company headquartered in Waterloo, Ontario.",
+         "id" : "Perusahaan perangkat lunak keamanan siber Kanada yang berkantor pusat di Waterloo, Ontario."
+      },
+      "official_url" : "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "national_government",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security+securite@cds-snc.ca",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "articles.alpha.canada.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-canada-canadian-digital-service",
+      "languages" : [
+         "EN",
+         "FR"
+      ],
+      "name" : "Canada; Canadian Digital Service",
+      "notes" : {
+         "en" : "Open to international researchers. official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty",
+         "id" : "Terbuka untuk peneliti internasional. kebijakan keamanan siber dan disclosure CDS (di bawah kebijakan GC CVD, scope cds-snc.ca dan layanan cloud CDS): pengujian beritikad baik dalam aturan terlarang; ack ≤7 hari, triase ≤30 hari; disclosure publik 120 hari (hari ke-30 bila tanpa respons); CDS boleh mengkredit Anda di advisories GitHub-nya; lapor ke cybersecurity@cds-snc.ca"
+      },
+      "official_url" : "https://articles.alpha.canada.ca/security-notice/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://articles.alpha.canada.ca/security-notice/",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "partial",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "cyber.gc.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-cccs-canadian-centre-for-cyber-security",
+      "languages" : [
+         "EN",
+         "FR"
+      ],
+      "name" : "CCCS; Canadian Centre for Cyber Security",
+      "notes" : {
+         "en" : "no recognition promised; passive-findings channel; incident/threat reporting only",
+         "id" : "tanpa pengakuan dijanjikan; kanal temuan pasif; hanya pelaporan insiden/ancaman"
+      },
+      "official_url" : "https://www.cyber.gc.ca/en/contact-cyber-centre",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.cyber.gc.ca/en/contact-cyber-centre",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@reinvent.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "admin.reinvent.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-chitchats-com",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "chitchats.com",
+      "notes" : {
+         "en" : "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.",
+         "id" : "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
+      },
+      "official_url" : "https://admin.reinvent.com/security/security.policy.txt",
+      "pgp_key_url" : null,
+      "policy_url" : "https://admin.reinvent.com/security/security.policy.txt",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "support.cab.md"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-clinical-support-systems-cab-md-mend-md",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Clinical Support Systems; cab.md/mend.md",
+      "notes" : {
+         "en" : "Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope",
+         "id" : "Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope"
+      },
+      "official_url" : "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
+      "recognition" : [
+         "hall_of_fame"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@conferencebadge.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "conferencebadge.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-conferencebadge-com",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "conferencebadge.com",
+      "notes" : {
+         "en" : "ConferenceBadge is a Canadian event badge software company headquartered in Quebec.",
+         "id" : "ConferenceBadge adalah perusahaan perangkat lunak badge acara asal Kanada yang berkantor pusat di Quebec."
+      },
+      "official_url" : "https://www.conferencebadge.com/security",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.conferencebadge.com/security",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "community.d2l.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-d2l-brightspace",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "D2L Brightspace",
+      "notes" : {
+         "en" : "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.",
+         "id" : "Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta."
+      },
+      "official_url" : "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "discretionary",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "open_source",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "security@dmoj.ca",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "dmoj.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-dmoj-ca",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "dmoj.ca",
+      "notes" : {
+         "en" : "Canadian open-source competitive programming judge with a dedicated security policy page.",
+         "id" : "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
+      },
+      "official_url" : "https://dmoj.ca/security/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://dmoj.ca/security/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "national_government",
+      "channels" : [
+         "form",
+         "hackerone"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [],
+      "featured_beginner" : true,
+      "hall_of_fame_url" : null,
+      "id" : "ca-gc-coordinated-vulnerability-disclosure-tbs",
+      "languages" : [
+         "EN",
+         "FR"
+      ],
+      "name" : "GC Coordinated Vulnerability Disclosure / TBS",
+      "notes" : {
+         "en" : "Open to international researchers. HackerOne thanks (52 hackers thanked, 34 reports resolved, 22 assets in scope; average time to first response ~1 month 1 week; figures as of 2026-12-07, volatile); federal program launched Mar 2026; ack ≤5 workdays; AI allowed as a tool but meaningful human analysis required; unreviewed automated/AI reports may be closed; read live Scope asset list before testing",
+         "id" : "Terbuka untuk peneliti internasional. thanks HackerOne (52 hacker di-thanked, 34 laporan resolved, 22 aset in scope; rata-rata respons pertama ~1 bulan 1 minggu; angka per 2026-12-07, volatil); program federal diluncurkan Mar 2026; ack ≤5 hari kerja; AI boleh sebagai alat tetapi wajib analisis manusia bermakna; laporan otomatis/AI tanpa review dapat ditutup; baca daftar aset Scope live sebelum pengujian"
+      },
+      "official_url" : "https://hackerone.com/tbs-sct",
+      "pgp_key_url" : null,
+      "policy_url" : "https://hackerone.com/tbs-sct",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "security_txt"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "macewan.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-macewan-university-security-txt",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "MacEwan University: security.txt",
+      "notes" : {
+         "en" : "Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.",
+         "id" : "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt."
+      },
+      "official_url" : "https://www.macewan.ca/.well-known/security.txt",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.macewan.ca/.well-known/security.txt",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : "https://www.macewan.ca/.well-known/security.txt",
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "cyber.gouv.qc.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-qu-bec",
+      "languages" : [
+         "FR",
+         "EN"
+      ],
+      "name" : "Québec",
+      "notes" : {
+         "en" : "Québec cybersecurity platform with strong explicit safe harbor commitments.",
+         "id" : "Platform keamanan siber Québec dengan komitmen safe harbor eksplisit yang kuat."
+      },
+      "official_url" : "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : "The Québec government undertakes not to launch legal proceedings or file a complaint against you in connection with your report, provided that you comply with your undertaking (cyber.gouv.qc.ca/en/report/conditions-of-use).",
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "info+security@realpython.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "realpython.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-realpython-com",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "realpython.com",
+      "notes" : {
+         "en" : "Canada-based online Python education platform with a dedicated security page.",
+         "id" : "Platform pendidikan Python daring yang berbasis di Kanada dengan halaman keamanan khusus."
+      },
+      "official_url" : "https://realpython.com/security/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://realpython.com/security/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://www.ricoh.ca/en/support-and-download/contact-us",
+      "country_code" : "CA",
+      "domains" : [
+         "ricoh.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-ricoh",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Ricoh",
+      "notes" : {
+         "en" : "Ricoh Canada, part of the Ricoh imaging and IT services group, publishes a vulnerability disclosure policy for ricoh.ca. Listed in diodb as partial safe harbor (unverified).",
+         "id" : "Ricoh Kanada, bagian dari grup Ricoh di bidang pencitraan dan layanan TI, menerbitkan kebijakan pengungkapan kerentanan untuk ricoh.ca. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+      },
+      "official_url" : "https://www.ricoh.ca/en/about-us/vulnerability-disclosure-policy",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.ricoh.ca/en/about-us/vulnerability-disclosure-policy",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "paid",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "form"
+      ],
+      "contact_email" : null,
+      "contact_url" : "https://silvergoldbull.com/bug-bounty/",
+      "country_code" : "CA",
+      "domains" : [
+         "silvergoldbull.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-silvergoldbull",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "Silvergoldbull",
+      "notes" : {
+         "en" : "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified).",
+         "id" : "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+      },
+      "official_url" : "https://silvergoldbull.com/bug-bounty/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://silvergoldbull.com/bug-bounty/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "paid",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "admin@skilledhub.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "skilledhub.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-skilledhub",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "SkilledHub",
+      "notes" : {
+         "en" : "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.",
+         "id" : "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
+      },
+      "official_url" : "https://skilledhub.com/responsible-disclosure-policy/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://skilledhub.com/responsible-disclosure-policy/",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "c.rideron@gmail.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "tealyra.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-tealyra-co-uk",
+      "languages" : [
+         "unknown"
+      ],
+      "name" : "tealyra.co.uk",
+      "notes" : {
+         "en" : "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified).",
+         "id" : "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
+      },
+      "official_url" : "https://www.tealyra.com/.well-known/policy.txt",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.tealyra.com/.well-known/policy.txt",
+      "recognition" : [
+         "unknown"
+      ],
+      "restriction" : null,
+      "reward" : "unknown",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "diodb"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "security_txt"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "phas.ubc.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-ubc-physics-astronomy",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "UBC Physics & Astronomy",
+      "notes" : {
+         "en" : "small department scope",
+         "id" : "scope departemen kecil"
+      },
+      "official_url" : "https://phas.ubc.ca/.well-known/security-policy.html",
+      "pgp_key_url" : null,
+      "policy_url" : "https://phas.ubc.ca/.well-known/security-policy.html",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "ufv.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "UFV (University of the Fraser Valley): Report a Cybersecurity Concern",
+      "notes" : {
+         "en" : "Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.",
+         "id" : "Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650."
+      },
+      "official_url" : "https://www.ufv.ca/cybersecurity/report-incident/",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.ufv.ca/cybersecurity/report-incident/",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "unknown"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "ithelp.uoguelph.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-university-of-guelph",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "University of Guelph",
+      "notes" : {
+         "en" : "reporting channel (no public credit)",
+         "id" : "kanal pelaporan (tanpa kredit publik)"
+      },
+      "official_url" : "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
+      "pgp_key_url" : null,
+      "policy_url" : "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "subnational_government",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "vulnerabilities@uvic.ca",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "uvic.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-university-of-victoria",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "University of Victoria",
+      "notes" : {
+         "en" : "Open to international researchers. official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing; vulnerabilities@uvic.ca",
+         "id" : "ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif; vulnerabilities@uvic.ca"
+      },
+      "official_url" : "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "portal"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "soc.uwaterloo.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-university-of-waterloo",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "University of Waterloo",
+      "notes" : {
+         "en" : "reporting channel (no public credit)",
+         "id" : "kanal pelaporan (tanpa kredit publik)"
+      },
+      "official_url" : "https://soc.uwaterloo.ca",
+      "pgp_key_url" : null,
+      "policy_url" : "https://soc.uwaterloo.ca",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "passive_channel",
+      "channels" : [
+         "security_txt"
+      ],
+      "contact_email" : null,
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "viu.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-vancouver-island-university-security-txt",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Vancouver Island University: security.txt",
+      "notes" : {
+         "en" : "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.",
+         "id" : "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan."
+      },
+      "official_url" : "https://www.viu.ca/.well-known/security.txt",
+      "pgp_key_url" : null,
+      "policy_url" : "https://www.viu.ca/.well-known/security.txt",
+      "recognition" : [
+         "none"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "none",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : "https://www.viu.ca/.well-known/security.txt",
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email"
+      ],
+      "contact_email" : "declarationresponsable@videotron.com",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "corpo.videotron.com"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : null,
+      "id" : "ca-vid-otron",
+      "languages" : [
+         "FR"
+      ],
+      "name" : "Vidéotron",
+      "notes" : {
+         "en" : "acknowledgment for every report; request written credit; full, irrevocable safe harbor (authorized under Criminal Code 429(2)/342.1); declarationresponsable@videotron.com, PGP requested but key not listed",
+         "id" : "ack untuk tiap laporan; minta kredit tertulis; safe harbor penuh dan irrevocable (terotorisasi menurut Criminal Code 429(2)/342.1); declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum"
+      },
+      "official_url" : "https://corpo.videotron.com/securite/vulnerabilite-web",
+      "pgp_key_url" : null,
+      "policy_url" : "https://corpo.videotron.com/securite/vulnerabilite-web",
+      "recognition" : [
+         "thanks"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "explicit",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : null,
+      "source" : "worldwide-vdp"
+   },
+   {
+      "category" : "company",
+      "channels" : [
+         "email",
+         "security_txt"
+      ],
+      "contact_email" : "security@whatbox.ca",
+      "contact_url" : null,
+      "country_code" : "CA",
+      "domains" : [
+         "whatbox.ca"
+      ],
+      "featured_beginner" : false,
+      "hall_of_fame_url" : "https://whatbox.ca/policies/security/hall_of_fame",
+      "id" : "ca-whatbox",
+      "languages" : [
+         "EN"
+      ],
+      "name" : "Whatbox",
+      "notes" : {
+         "en" : "Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified).",
+         "id" : "Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame."
+      },
+      "official_url" : "https://whatbox.ca/policies/security",
+      "pgp_key_url" : null,
+      "policy_url" : "https://whatbox.ca/policies/security",
+      "recognition" : [
+         "hall_of_fame"
+      ],
+      "restriction" : null,
+      "reward" : "none",
+      "reward_details" : null,
+      "safe_harbor" : "unknown",
+      "safe_harbor_evidence" : null,
+      "securitytxt_url" : "https://whatbox.ca/.well-known/security.txt",
+      "source" : "diodb"
+   }
 ]
