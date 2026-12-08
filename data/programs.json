@@ -51115,16 +51115,20 @@
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "id_required",
+      "en": "Incident reports must attach an ID card photo or scan; vulnerability handling is limited to system owners.",
+      "id": "Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem."
+    },
     "verification": {
-      "status": "ai_checked",
+      "status": "human_verified",
       "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "University CSIRT information page with general contact email and phone numbers. Passive channel.",
-      "id": "Halaman informasi CSIRT universitas dengan email kontak umum dan nomor telepon. Kanal pasif."
+      "en": "University CSIRT (RFC 2350 v1.2, 22 September 2025) accepting incident reports by email for the UTA'45 Jakarta academic community. Incident reports must attach an ID card photo or scan plus evidence; vulnerability handling is limited to system owners, so this is not a target for external vulnerability testing. No safe harbor or reporter recognition published.",
+      "id": "CSIRT universitas (RFC 2350 v1.2, 22 September 2025) yang menerima laporan insiden via email untuk sivitas akademika UTA'45 Jakarta. Laporan insiden wajib melampirkan foto atau scan kartu identitas beserta bukti; penanganan kerawanan terbatas untuk pemilik sistem, sehingga ini bukan target pengujian kerentanan eksternal. Tanpa safe harbor atau pengakuan pelapor yang dipublikasikan."
     }
   },
   {
