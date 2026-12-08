@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Worldwide VDP Do-Not-Test Warnings",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "entity",
+      "country_code",
+      "category",
+      "summary_en",
+      "summary_id",
+      "source_url",
+      "last_checked"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "entity": { "type": "string", "minLength": 1 },
+      "country_code": { "type": "string", "pattern": "^([A-Z]{2}|GLOBAL)$" },
+      "category": {
+        "type": "string",
+        "enum": [
+          "testing_prohibited",
+          "no_safe_harbor",
+          "active_incident",
+          "invite_only",
+          "vendor_default",
+          "closed_channel",
+          "policy_conflict"
+        ]
+      },
+      "summary_en": { "type": "string", "minLength": 1 },
+      "summary_id": { "type": "string", "minLength": 1 },
+      "source_url": { "type": "string", "pattern": "^https?://" },
+      "last_checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+    }
+  }
+}

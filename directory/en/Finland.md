@@ -1,0 +1,31 @@
+# Finland
+
+[Back to Home](../../README.md) · [Guide](../../GUIDE.md)
+
+**3 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+
+## National government (1)
+
+- [**NCSC-FI Vulnerability Coordination**](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) · `VulnCoord@traficom.fi` · **Safe harbor:** None · EN/FI
+  Open to international researchers. Formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service "Report vulnerabilities"; no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program.
+
+## Companies & platforms (2)
+
+- [**Aktia Bank**](https://www.aktia.fi/security.txt) · **Safe harbor:** Partial · EN/FI
+  Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit.
+
+- [**Verisure**](https://www.verisure.fi/responsible-disclosure-policy) · **Safe harbor:** Explicit · FI/EN · *(Needs live check)*
+  Home-alarm/monitoring company operating in several European countries. No participant limit stated.
+
+## Passive reporting channels (4)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- **Helsinki** (`kaskotietoturvatilanne@hel.fi`, FI/EN, needs live check) - Open to international researchers. Contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found.
+- [**Tampere University**](https://www.tuni.fi/.well-known/security.txt) (`sec-report@tuni.fi`, EN/FI, needs live check) - Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file.
+- [**University of Helsinki**](https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations) (`tietoturva@helsinki.fi`, EN/FI) - Open to international researchers. Outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)
+- [**University of Turku**](https://security.utu.fi/) (`security@utu.fi`, EN) - "General cybersecurity contact and vulnerability reports: security@utu.fi". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published.
+
+---
+*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

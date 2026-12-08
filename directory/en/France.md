@@ -1,0 +1,67 @@
+# France
+
+[Back to Home](../../README.md) · [Guide](../../GUIDE.md)
+
+**6 active VDPs/bounties** · **24 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (24)](#passive-reporting-channels-24)
+
+## Legal Context
+
+> [!NOTE]
+> - **France:** Code penal Art. 323-1 penalizes fraudulent access to automated data systems (3-7 years imprisonment), while Code de la defense Art. L2321-4 shields good-faith whistleblowers who report vulnerabilities solely to ANSSI from Art. 40 CPP reporting obligations and protects their identity, without authorizing general testing. ([Primary source](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033206854), checked 2026-12-08)
+
+## Subnational governments (3)
+
+- [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** None · **Recognition:** Hall of Fame · FR/EN · *(Needs live check)*
+  Open to international researchers. Official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data.
+
+- [**CHU Lyon**](https://www.chu-lyon.fr/security-policy.html) · **Safe harbor:** None · EN · *(Needs live check)*
+  Open to international researchers. Explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)
+
+- [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Partial · **Recognition:** Letter · EN
+  Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff, OpenPGP supported. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.
+
+## Companies & platforms (1)
+
+- [**Aegirex**](https://www.aegirex.eu/en-gb/securite) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Public HoF (no names yet); AGPL; audit locally.
+
+## Universities & institutions (2)
+
+- [**Aix-Marseille Université (DIRCOM portals)**](https://dircom-prod.univ-amu.fr/securite.html) · `dircom-digital@univ-amu.fr` · **Safe harbor:** Explicit · **Recognition:** Letter · EN
+  Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope ("adressez-vous au RSSI"). Report to dircom-digital@univ-amu.fr. "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent", and the page cites art. 47 of loi 2016-1321. No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.
+
+- [**CaenHackYou: Université de Caen Normandie**](https://caenhackyou.fr/security/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  "nous autorisons expressément les tests"; a legal practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward. **Restriction:** Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address.
+
+## Passive reporting channels (24)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Good-faith disclosure to ANSSI only is legally protected; not a general hacking authorization.
+- [**Breizh Cyber**](https://breizhcyber.bzh) (`contact@breizhcyber.bzh`, FR) - Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France.
+- [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR, needs live check) - French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification.
+- [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - Health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only.
+- [**CSIRT Bourgogne-Franche-Comté**](https://www.csirt-bfc.fr/transparence/) (FR) - CSIRT BFC transparency page for passive reporting requiring prior written authorization.
+- [**CSIRT CyberCorsica**](https://www.cyber.corsica) (`contact@cyber.corsica`, FR) - Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition.
+- [**CSIRT Hauts-de-France**](https://csirt-hdf.fr) (`urgence-cyber@csirt-hdf.fr`, FR) - Territorial CSIRT with secure BlueFiles deposit; natural escalation partner for Université de Lille findings.
+- [**CSIRT La Réunion / Cyber Réunion**](https://www.cyber-reunion.fr/rfc-2350) (`csirt@cyber-reunion.fr`, FR) - Most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT.
+- [**CSIRT-ATLANTIC / ACCYB**](https://www.accyb.org/fr/FindOutAtlantic) (FR, needs live check) - One door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting.
+- [**Cyber'Occ**](https://cyberocc.com/nos-services/urgence-cyber-occitanie/) (`urgence@cyberocc.fr`, FR) - ANSSI-recognized Occitanie territorial CSIRT.
+- [**CybeRéponse - Centre-Val de Loire**](https://www.cybereponse.fr) (FR) - Regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area.
+- [**Grand Est Cybersécurité**](https://www.cybersecurite.grandest.fr) (FR) - Grand Est territorial CSIRT (Région Grand Est), RFC 2350 published, 24/7 web hotline.
+- [**Musée du Louvre**](https://www.louvre.fr/.well-known/security.txt) (FR/EN) - Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.
+- [**SIPF / DSI Polynésie française**](https://www.service-public.pf/dsi/category/securite/) (FR) - Territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French.
+- [**Université Bordeaux Montaigne**](https://etu.u-bordeaux-montaigne.fr/fr/aide/declarer-un-incident-de-securite-informatique.html) (`rssi@u-bordeaux-montaigne.fr`, FR) - rssi@u-bordeaux-montaigne.fr for security incidents (incident-phishing@ for phishing); mid-size humanities university; classic rarely-known target.
+- [**Université de La Rochelle**](https://services-numeriques.univ-larochelle.fr/conseil-en-securite-informatique) (`rssi@univ-lr.fr`, FR) - Small-mid Atlantic-coast university; rssi@univ-lr.fr + abuse@univ-lr.fr; smaller web surface, very low competition.
+- [**Université de Lille**](https://ssi.univ-lille.fr/plan-et-contact) (`rssi@univ-lille.fr`, FR) - Request written acknowledgment; the one French university explicitly routing "tout visiteur externe" (any external visitor) incident reports to a named service (copy rssi@univ-lille.fr); large university, very low external-researcher competition.
+- [**Université de Lorraine**](https://numerique.univ-lorraine.fr/organisation/securite-des-systemes-dinformation) (`rssi@univ-lorraine.fr`, FR) - Mature SSI governance (three named RSSI + per-component CSSI, escalation to CERT-RENATER)
+- [**Université de Montpellier**](https://numerique.umontpellier.fr/assistance-aux-usagers/foire-aux-questions/que-faire-si-je-suis-victime-dun-incident-de-securite-avere-comme-la-compromission-dun-serveur-de-services-externes-ou-un-vol-de-donnees/) (`contact-rssi@umontpellier.fr`, FR) - Official FAQ routes server compromise/data theft to contact-rssi@umontpellier.fr; large research university.
+- [**Université de Strasbourg**](https://www.unistra.fr/.well-known/policy.txt) (EN) - University of Strasbourg security.txt explicitly warns of prosecution without testing safe harbor.
+- [**Université Gustave Eiffel**](https://nouveaux-arrivants.univ-eiffel.fr/informatique-1) (`protectiondesdonneesdpo@univeiffel.fr`, FR, needs live check) - Data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings;. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending.
+- [**Urgence Cyber Région Sud**](https://www.urgencecyber-regionsud.fr) (`contact@urgencecyber-regionsud.fr`, FR) - PACA territorial CSIRT (Région Sud + ANSSI)
+- [**Urgence Cyber Île-de-France**](http://urgencecyber.iledefrance.fr) (FR) - Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention.
+- [**Ville de Bourges**](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) (FR) - Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.
+
+---
+*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

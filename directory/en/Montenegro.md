@@ -1,0 +1,15 @@
+# Montenegro
+
+[Back to Home](../../README.md) · [Guide](../../GUIDE.md)
+
+**0 active VDPs/bounties** · **1 passive channels** · [Passive reporting channels (1)](#passive-reporting-channels-1)
+
+## Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CIRT.ME / Government CIRT**](https://www.gov.me/cirt) (`kontakt@cirt.me`, EN) - Public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal.
+
+---
+*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

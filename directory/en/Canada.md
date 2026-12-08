@@ -1,0 +1,69 @@
+# Canada
+
+[Back to Home](../../README.md) · [Guide](../../GUIDE.md)
+
+**11 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+
+## National government (2)
+
+- [**Canadian Digital Service**](https://articles.alpha.canada.ca/security-notice/) · `security+securite@cds-snc.ca` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN/FR
+  Open to international researchers. Official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty.
+
+- [**GC Coordinated Vulnerability Disclosure / TBS**](https://hackerone.com/tbs-sct) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/FR
+  Open to international researchers. HackerOne thanks (52 hackers thanked, 34 reports resolved, 22 assets in scope; average time to first response ~1 month 1 week; figures as of 2026-12-07, volatile); federal program launched Mar 2026; ack ≤5 workdays; AI allowed as a tool but meaningful human analysis required; unreviewed automated/AI reports may be closed; read live Scope asset list before testing.
+
+## Subnational governments (4)
+
+- [**Alberta**](https://www.alberta.ca/vulnerability-reporting-program) · **Safe harbor:** Explicit · EN
+  Alberta vulnerability reporting program featuring explicit safe harbor terms.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Unless required by law, if you make a good faith effort to comply with this standard during your security research, we will consider your research to be authorized."
+
+  </details>
+
+- [**Québec**](https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform) · **Safe harbor:** Explicit · FR/EN
+  Québec cybersecurity platform with strong explicit safe harbor commitments.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "The Québec government undertakes not to launch legal proceedings or file a complaint against you in connection with your report, provided that you comply with your undertaking (cyber.gouv.qc.ca/en/report/conditions-of-use)."
+
+  </details>
+
+- [**UBC Physics & Astronomy**](https://phas.ubc.ca/.well-known/security-policy.html) · **Safe harbor:** Explicit · EN
+  Small department scope.
+
+- [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+  Open to international researchers. Official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing.
+
+## Companies & platforms (5)
+
+- [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/FR
+  Tiered HoF P0-P3; ack 48h + tracking ID.
+
+- [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Partial · EN · *(Needs live check)*
+  No HoF; confirm written recognition; explicitly unpaid; in-policy research is "authorized conduct" but ATB "reserves all legal rights"
+
+- [**Clinical Support Systems - cab.md/mend.md**](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope.
+
+- [**D2L Brightspace**](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
+  LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.
+
+- [**Vidéotron**](https://corpo.videotron.com/securite/vulnerabilite-web) · `declarationresponsable@videotron.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · FR
+  Acknowledgment for every report; request written credit; full, irrevocable safe harbor (authorized under Criminal Code 429(2)/342.1), PGP requested but key not listed.
+
+## Passive reporting channels (6)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CCCS - Canadian Centre for Cyber Security**](https://www.cyber.gc.ca/en/contact-cyber-centre) (EN/FR) - Incident/threat reporting only.
+- [**MacEwan University: security.txt**](https://www.macewan.ca/.well-known/security.txt) (EN) - Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.
+- [**UFV (University of the Fraser Valley): Report a Cybersecurity Concern**](https://www.ufv.ca/cybersecurity/report-incident/) (EN) - Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.
+- [**University of Guelph**](https://ithelp.uoguelph.ca/policy/responsible-disclosure-process) (EN) - Reporting channel (no public credit)
+- [**University of Waterloo**](https://soc.uwaterloo.ca) (EN) - Reporting channel (no public credit)
+- [**Vancouver Island University: security.txt**](https://www.viu.ca/.well-known/security.txt) (EN) - Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.
+
+---
+*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

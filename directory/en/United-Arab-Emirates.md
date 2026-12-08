@@ -1,0 +1,29 @@
+# United Arab Emirates
+
+[Back to Home](../../README.md) · [Guide](../../GUIDE.md)
+
+**4 active VDPs/bounties** · **0 passive channels** · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3)
+
+## Subnational governments (1)
+
+- [**Cyber Security Council VDP**](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) · **Safe harbor:** None · EN/AR · *(Needs live check)*
+  Tester/entity registration platform; non-monetary rewards.
+
+## Companies & platforms (3)
+
+- [**ALAbrish Technologies**](https://www.alabrishtechnologies.ae/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Letter, Thank-you credit · EN/AR
+  Responsible disclosure program with public credit.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow this policy in good faith, we will not pursue legal action against you, we will not ask your internet provider to identify you."
+
+  </details>
+
+- [**Mowazaf**](https://mowazaf.com/security/disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Public credit after fix (on request); own test companies only.
+
+- [**NovaLink**](https://novalink.technology) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame, Letter · EN
+  Public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)
+
+---
+*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*
