@@ -1,411 +1,411 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "csirt@active24.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "faq.active24.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-active24-cz",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "active24.cz",
-      "notes" : {
-         "en" : "Czech hosting provider publishing a security vulnerability reporting FAQ.",
-         "id" : "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
-      },
-      "official_url" : "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
-      "pgp_key_url" : null,
-      "policy_url" : "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://csirt.cesnet.cz/en/contact",
-      "country_code" : "CZ",
-      "domains" : [
-         "csirt.cesnet.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-archiv-cesnet-cz",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "archiv.cesnet.cz",
-      "notes" : {
-         "en" : "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
-         "id" : "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
-      },
-      "official_url" : "https://csirt.cesnet.cz/en/vulnerability_report",
-      "pgp_key_url" : null,
-      "policy_url" : "https://csirt.cesnet.cz/en/vulnerability_report",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://www.avast.com/bug-report",
-      "country_code" : "CZ",
-      "domains" : [
-         "avast.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-avast",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Avast!",
-      "notes" : {
-         "en" : "Czech security software company headquartered in Prague with a bug bounty page.",
-         "id" : "Perusahaan perangkat lunak keamanan asal Ceko yang berkantor pusat di Praha dengan halaman bug bounty."
-      },
-      "official_url" : "https://www.avast.com/bug-bounty",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.avast.com/bug-bounty",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "abuse@cuni.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "cuni.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-charles-university-prague",
-      "languages" : [
-         "EN",
-         "CS"
-      ],
-      "name" : "Charles University Prague",
-      "notes" : {
-         "en" : "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
-         "id" : "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
-      },
-      "official_url" : "https://cuni.cz/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://cuni.cz/.well-known/security.txt",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://cuni.cz/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://www.collabim.cz/kontakt.html",
-      "country_code" : "CZ",
-      "domains" : [
-         "collabim.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-collabim-cz",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "collabim.cz",
-      "notes" : {
-         "en" : "Czech SEO tool provider with a dedicated security page for vulnerability reports.",
-         "id" : "Penyedia alat SEO Ceko dengan halaman keamanan khusus untuk laporan kerentanan."
-      },
-      "official_url" : "https://www.collabim.cz/bezpecnost-collabimu.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.collabim.cz/bezpecnost-collabimu.html",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@csfd.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "csfd.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-csfd-cz",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "csfd.cz",
-      "notes" : {
-         "en" : "Czech film database whose developer page carries security contact information for researchers.",
-         "id" : "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
-      },
-      "official_url" : "https://www.csfd.cz/vyvojari/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.csfd.cz/vyvojari/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "hackerone",
-         "security_txt"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "kiwi.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-kiwi-com",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Kiwi.com",
-      "notes" : {
-         "en" : "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
-         "id" : "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
-      },
-      "official_url" : "https://www.kiwi.com/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.kiwi.com/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : {
-         "en" : "HackerOne bug bounty; amounts not verified",
-         "id" : "bug bounty HackerOne; nominal belum terverifikasi"
-      },
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.kiwi.com/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "cert",
-         "email"
-      ],
-      "contact_email" : "csirt@muni.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "it.muni.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-masaryk-university",
-      "languages" : [
-         "EN",
-         "CS"
-      ],
-      "name" : "Masaryk University",
-      "notes" : {
-         "en" : "practically community-limited; confirm foreign eligibility",
-         "id" : "praktis terbatas komunitas; konfirmasi kelayakan asing"
-      },
-      "official_url" : "https://it.muni.cz/en/services/security-incidents-reporting",
-      "pgp_key_url" : null,
-      "policy_url" : "https://it.muni.cz/en/services/security-incidents-reporting",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "security@npi.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "npi.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic",
-      "languages" : [
-         "EN",
-         "CS"
-      ],
-      "name" : "NPI / mojeedu (National Pedagogical Institute of the Czech Republic)",
-      "notes" : {
-         "en" : "RFC 9116 file: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.",
-         "id" : "File RFC 9116: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Kontak security@npi.cz; berlaku hingga 2027-06-11. Tidak ada kebijakan atau izin pengujian."
-      },
-      "official_url" : "https://www.npi.cz/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.npi.cz/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.npi.cz/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "kybez@brno.cz",
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "brno.cz"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-statut-rn-m-sto-brno",
-      "languages" : [
-         "EN",
-         "CS"
-      ],
-      "name" : "Statutární město Brno",
-      "notes" : {
-         "en" : "Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.",
-         "id" : "Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian."
-      },
-      "official_url" : "https://www.brno.cz/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.brno.cz/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.brno.cz/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "CZ",
-      "domains" : [
-         "prg.aero"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "cz-v-clav-havel-airport-prague-leti-t-praha",
-      "languages" : [
-         "EN",
-         "CS"
-      ],
-      "name" : "Václav Havel Airport Prague / Letiště Praha",
-      "notes" : {
-         "en" : "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
-         "id" : "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
-      },
-      "official_url" : "https://www.prg.aero/en/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.prg.aero/en/vulnerability-disclosure-policy",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   }
+  {
+    "id": "cz-charles-university-prague",
+    "name": "Charles University Prague",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://cuni.cz/.well-known/security.txt",
+    "policy_url": "https://cuni.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@cuni.cz",
+    "securitytxt_url": "https://cuni.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cuni.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
+      "id": "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
+    }
+  },
+  {
+    "id": "cz-kiwi-com",
+    "name": "Kiwi.com",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.kiwi.com/.well-known/security.txt",
+    "policy_url": "https://www.kiwi.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.kiwi.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kiwi.com"
+    ],
+    "channels": [
+      "hackerone",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "HackerOne bug bounty; amounts not verified",
+      "id": "bug bounty HackerOne; nominal belum terverifikasi"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
+      "id": "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "cz-masaryk-university",
+    "name": "Masaryk University",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://it.muni.cz/en/services/security-incidents-reporting",
+    "policy_url": "https://it.muni.cz/en/services/security-incidents-reporting",
+    "contact_url": null,
+    "contact_email": "csirt@muni.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "it.muni.cz"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "practically community-limited; confirm foreign eligibility",
+      "id": "praktis terbatas komunitas; konfirmasi kelayakan asing"
+    }
+  },
+  {
+    "id": "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic",
+    "name": "NPI / mojeedu (National Pedagogical Institute of the Czech Republic)",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://www.npi.cz/.well-known/security.txt",
+    "policy_url": "https://www.npi.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@npi.cz",
+    "securitytxt_url": "https://www.npi.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "npi.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 file: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.",
+      "id": "File RFC 9116: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Kontak security@npi.cz; berlaku hingga 2027-06-11. Tidak ada kebijakan atau izin pengujian."
+    }
+  },
+  {
+    "id": "cz-statut-rn-m-sto-brno",
+    "name": "Statutární město Brno",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://www.brno.cz/.well-known/security.txt",
+    "policy_url": "https://www.brno.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "kybez@brno.cz",
+    "securitytxt_url": "https://www.brno.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brno.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.",
+      "id": "Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian."
+    }
+  },
+  {
+    "id": "cz-v-clav-havel-airport-prague-leti-t-praha",
+    "name": "Václav Havel Airport Prague / Letiště Praha",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prg.aero"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
+      "id": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
+    }
+  },
+  {
+    "id": "cz-active24-cz",
+    "name": "active24.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "policy_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "contact_url": null,
+    "contact_email": "csirt@active24.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "faq.active24.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech hosting provider publishing a security vulnerability reporting FAQ.",
+      "id": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
+    }
+  },
+  {
+    "id": "cz-archiv-cesnet-cz",
+    "name": "archiv.cesnet.cz",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "policy_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "contact_url": "https://csirt.cesnet.cz/en/contact",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.cesnet.cz"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
+      "id": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "cz-avast",
+    "name": "Avast!",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.avast.com/bug-bounty",
+    "policy_url": "https://www.avast.com/bug-bounty",
+    "contact_url": "https://www.avast.com/bug-report",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avast.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech security software company headquartered in Prague with a bug bounty page.",
+      "id": "Perusahaan perangkat lunak keamanan asal Ceko yang berkantor pusat di Praha dengan halaman bug bounty."
+    }
+  },
+  {
+    "id": "cz-collabim-cz",
+    "name": "collabim.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.collabim.cz/bezpecnost-collabimu.html",
+    "policy_url": "https://www.collabim.cz/bezpecnost-collabimu.html",
+    "contact_url": "https://www.collabim.cz/kontakt.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "collabim.cz"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech SEO tool provider with a dedicated security page for vulnerability reports.",
+      "id": "Penyedia alat SEO Ceko dengan halaman keamanan khusus untuk laporan kerentanan."
+    }
+  },
+  {
+    "id": "cz-csfd-cz",
+    "name": "csfd.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.csfd.cz/vyvojari/",
+    "policy_url": "https://www.csfd.cz/vyvojari/",
+    "contact_url": null,
+    "contact_email": "security@csfd.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csfd.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech film database whose developer page carries security contact information for researchers.",
+      "id": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
+    }
+  }
 ]

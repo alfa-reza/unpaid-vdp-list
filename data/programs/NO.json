@@ -1,518 +1,518 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "responsible-disclosure@bankid.com",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "bankid.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-bankid-com",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "bankid.com",
-      "notes" : {
-         "en" : "BankID is Norway's national electronic identity provider and publishes a dedicated vulnerability disclosure page.",
-         "id" : "BankID adalah penyedia identitas elektronik nasional Norwegia yang menerbitkan halaman pengungkapan kerentanan."
-      },
-      "official_url" : "https://www.bankid.com/disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.bankid.com/disclosure",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "itsikkerhet@bergen.kommune.no",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "bergen.kommune.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-bergen-kommune",
-      "languages" : [
-         "NO",
-         "EN"
-      ],
-      "name" : "Bergen kommune",
-      "notes" : {
-         "en" : "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed",
-         "id" : "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
-      },
-      "official_url" : "https://www.bergen.kommune.no/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.bergen.kommune.no/.well-known/security.txt",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.bergen.kommune.no/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "itslearning.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-itslearning",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "itslearning",
-      "notes" : {
-         "en" : "LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit.",
-         "id" : "Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta."
-      },
-      "official_url" : "https://itslearning.com/privacy-commitment/responsible-disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://itslearning.com/privacy-commitment/responsible-disclosure",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "discretionary",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "kahoot.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-kahoot",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Kahoot!",
-      "notes" : {
-         "en" : "Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit.",
-         "id" : "Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta."
-      },
-      "official_url" : "https://kahoot.com/disclosure-policy.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://kahoot.com/disclosure-policy.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "IT-Sikkerhetsgruppe@nrk.no",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "info.nrk.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-nrk-no",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "nrk.no",
-      "notes" : {
-         "en" : "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
-         "id" : "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
-      },
-      "official_url" : "https://info.nrk.no/hjem/responsible-disclosure-policy/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://info.nrk.no/hjem/responsible-disclosure-policy/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "soc@ntnu.no",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "ntnu.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-ntnu-norwegian-university-of-science-and-technology",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "NTNU (Norwegian University of Science and Technology)",
-      "notes" : {
-         "en" : "Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.",
-         "id" : "File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak."
-      },
-      "official_url" : "https://www.ntnu.no/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ntnu.no/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.ntnu.no/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "unknown"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "oslo.kommune.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-oslo",
-      "languages" : [
-         "NO",
-         "EN"
-      ],
-      "name" : "Oslo",
-      "notes" : {
-         "en" : "public acknowledgment for higher severity (1 entry, Nov 2025)",
-         "id" : "pengakuan publik severity tinggi (1 entri, Nov 2025)"
-      },
-      "official_url" : "https://www.oslo.kommune.no/security-policy/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.oslo.kommune.no/security-policy/",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@oslobors.no",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "oslobors.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-oslo-bors",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "OSLO BORS",
-      "notes" : {
-         "en" : "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-         "id" : "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-      },
-      "official_url" : "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "docs.qbee.io"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-qbee",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Qbee",
-      "notes" : {
-         "en" : "Comprehensive VDP offering explicit safe harbor, advisory credits, swag, recommendation letters, and CVE IDs.",
-         "id" : "VDP komprehensif yang menawarkan safe harbor eksplisit, kredit penasihat, swag, surat rekomendasi, dan ID CVE."
-      },
-      "official_url" : "https://docs.qbee.io/security/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://docs.qbee.io/security/vulnerability-disclosure-policy",
-      "recognition" : [
-         "cve",
-         "hall_of_fame",
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "token",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : "Qbee will not pursue legal action against researchers who discover and report vulnerabilities in good faith and in accordance with this policy.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form",
-         "intigriti"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-signicat",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Signicat",
-      "notes" : {
-         "en" : "Open to international researchers. code/config-changing reports may earn a private paid-program invite",
-         "id" : "Terbuka untuk peneliti internasional. laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat"
-      },
-      "official_url" : "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
-      "pgp_key_url" : null,
-      "policy_url" : "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "form",
-         "security_txt"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://www.stavanger.kommune.no/kontakt-oss/",
-      "country_code" : "NO",
-      "domains" : [
-         "stavanger.kommune.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-stavanger-kommune",
-      "languages" : [
-         "NO"
-      ],
-      "name" : "Stavanger kommune",
-      "notes" : {
-         "en" : "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed",
-         "id" : "isi security.txt (dikoleksi 2026-10-23) menyambut \"friendly bug report\" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui"
-      },
-      "official_url" : "https://www.stavanger.kommune.no/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.stavanger.kommune.no/.well-known/security.txt",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.stavanger.kommune.no/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "it@uib.no",
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "uib.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-university-of-bergen",
-      "languages" : [
-         "EN",
-         "NO"
-      ],
-      "name" : "University of Bergen",
-      "notes" : {
-         "en" : "permission first",
-         "id" : "izin dulu"
-      },
-      "official_url" : "https://www.uib.no/en/about-uib/organization/it-division",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.uib.no/en/about-uib/organization/it-division",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "unknown"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "NO",
-      "domains" : [
-         "uio.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "no-university-of-oslo",
-      "languages" : [
-         "EN",
-         "NO"
-      ],
-      "name" : "University of Oslo",
-      "notes" : {
-         "en" : "appreciation letter and/or HoF; PoC required",
-         "id" : "surat apresiasi dan/atau HoF; PoC wajib"
-      },
-      "official_url" : "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
-      "recognition" : [
-         "hall_of_fame",
-         "letter"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email",
-         "form",
-         "security_txt"
-      ],
-      "contact_email" : "responsible-disclosure@vipps.no",
-      "contact_url" : "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
-      "country_code" : "NO",
-      "domains" : [
-         "vipps.no"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : "https://www.vipps.no/sikkerhet/security-hall-of-fame/",
-      "id" : "no-vipps-as",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Vipps AS",
-      "notes" : {
-         "en" : "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified).",
-         "id" : "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
-      },
-      "official_url" : "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
-      "pgp_key_url" : "https://www.vipps.no/sikkerhet/pgp/",
-      "policy_url" : "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
-      "recognition" : [
-         "hall_of_fame",
-         "swag"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://vipps.no/.well-known/security.txt",
-      "source" : "diodb"
-   }
+  {
+    "id": "no-bergen-kommune",
+    "name": "Bergen kommune",
+    "country_code": "NO",
+    "category": "passive_channel",
+    "official_url": "https://www.bergen.kommune.no/.well-known/security.txt",
+    "policy_url": "https://www.bergen.kommune.no/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "itsikkerhet@bergen.kommune.no",
+    "securitytxt_url": "https://www.bergen.kommune.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bergen.kommune.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed",
+      "id": "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
+    }
+  },
+  {
+    "id": "no-itslearning",
+    "name": "itslearning",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
+    "policy_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itslearning.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit.",
+      "id": "Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "no-kahoot",
+    "name": "Kahoot!",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://kahoot.com/disclosure-policy.txt",
+    "policy_url": "https://kahoot.com/disclosure-policy.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kahoot.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit.",
+      "id": "Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "no-ntnu-norwegian-university-of-science-and-technology",
+    "name": "NTNU (Norwegian University of Science and Technology)",
+    "country_code": "NO",
+    "category": "passive_channel",
+    "official_url": "https://www.ntnu.no/.well-known/security.txt",
+    "policy_url": "https://www.ntnu.no/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "soc@ntnu.no",
+    "securitytxt_url": "https://www.ntnu.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ntnu.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.",
+      "id": "File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak."
+    }
+  },
+  {
+    "id": "no-oslo",
+    "name": "Oslo",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "official_url": "https://www.oslo.kommune.no/security-policy/",
+    "policy_url": "https://www.oslo.kommune.no/security-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oslo.kommune.no"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public acknowledgment for higher severity (1 entry, Nov 2025)",
+      "id": "pengakuan publik severity tinggi (1 entri, Nov 2025)"
+    }
+  },
+  {
+    "id": "no-qbee",
+    "name": "Qbee",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
+    "policy_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "docs.qbee.io"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Qbee will not pursue legal action against researchers who discover and report vulnerabilities in good faith and in accordance with this policy.",
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Comprehensive VDP offering explicit safe harbor, advisory credits, swag, recommendation letters, and CVE IDs.",
+      "id": "VDP komprehensif yang menawarkan safe harbor eksplisit, kredit penasihat, swag, surat rekomendasi, dan ID CVE."
+    }
+  },
+  {
+    "id": "no-signicat",
+    "name": "Signicat",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
+    "policy_url": "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. code/config-changing reports may earn a private paid-program invite",
+      "id": "Terbuka untuk peneliti internasional. laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat"
+    }
+  },
+  {
+    "id": "no-stavanger-kommune",
+    "name": "Stavanger kommune",
+    "country_code": "NO",
+    "category": "passive_channel",
+    "official_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
+    "policy_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
+    "contact_url": "https://www.stavanger.kommune.no/kontakt-oss/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stavanger.kommune.no"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed",
+      "id": "isi security.txt (dikoleksi 2026-10-23) menyambut \"friendly bug report\" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui"
+    }
+  },
+  {
+    "id": "no-university-of-bergen",
+    "name": "University of Bergen",
+    "country_code": "NO",
+    "category": "passive_channel",
+    "official_url": "https://www.uib.no/en/about-uib/organization/it-division",
+    "policy_url": "https://www.uib.no/en/about-uib/organization/it-division",
+    "contact_url": null,
+    "contact_email": "it@uib.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uib.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "no-university-of-oslo",
+    "name": "University of Oslo",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "official_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
+    "policy_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uio.no"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "appreciation letter and/or HoF; PoC required",
+      "id": "surat apresiasi dan/atau HoF; PoC wajib"
+    }
+  },
+  {
+    "id": "no-bankid-com",
+    "name": "bankid.com",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://www.bankid.com/disclosure",
+    "policy_url": "https://www.bankid.com/disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@bankid.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BankID is Norway's national electronic identity provider and publishes a dedicated vulnerability disclosure page.",
+      "id": "BankID adalah penyedia identitas elektronik nasional Norwegia yang menerbitkan halaman pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "no-nrk-no",
+    "name": "nrk.no",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "IT-Sikkerhetsgruppe@nrk.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "info.nrk.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-oslo-bors",
+    "name": "OSLO BORS",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
+    "policy_url": "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
+    "contact_url": null,
+    "contact_email": "security@oslobors.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oslobors.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-vipps-as",
+    "name": "Vipps AS",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "policy_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "contact_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "contact_email": "responsible-disclosure@vipps.no",
+    "securitytxt_url": "https://vipps.no/.well-known/security.txt",
+    "pgp_key_url": "https://www.vipps.no/sikkerhet/pgp/",
+    "hall_of_fame_url": "https://www.vipps.no/sikkerhet/security-hall-of-fame/",
+    "domains": [
+      "vipps.no"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified).",
+      "id": "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
+    }
+  }
 ]

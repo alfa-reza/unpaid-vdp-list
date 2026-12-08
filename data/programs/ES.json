@@ -1,583 +1,583 @@
 [
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "incidentes.soc@juntadeandalucia.es",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "juntadeandalucia.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-andaluc-a-soc-andaluc-acert",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "Andalucía SOC / AndalucíaCERT",
-      "notes" : {
-         "en" : "no recognition promised; regional SOC for Junta systems; incidentes.soc@juntadeandalucia.es; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; SOC regional untuk sistem Junta; incidentes.soc@juntadeandalucia.es; kanal temuan pasif"
-      },
-      "official_url" : "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://athento.zendesk.com/hc/es/articles/360023151053",
-      "country_code" : "ES",
-      "domains" : [
-         "athento.zendesk.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-athento",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Athento",
-      "notes" : {
-         "en" : "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.",
-         "id" : "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
-      },
-      "official_url" : "https://athento.zendesk.com/hc/es/articles/360010484720",
-      "pgp_key_url" : null,
-      "policy_url" : "https://athento.zendesk.com/hc/es/articles/360010484720",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cibercentro@gobiernodecanarias.org",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "gobiernodecanarias.org"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-canarias-csirt-can-cibercentro",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "Canarias CSIRT-CAN / CiberCentro",
-      "notes" : {
-         "en" : "no recognition promised; shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation; cibercentro@gobiernodecanarias.org; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CSIRT bersama untuk 95 entitas lokal (cabildos/ayuntamientos), operasi 24/7; cibercentro@gobiernodecanarias.org; kanal temuan pasif"
-      },
-      "official_url" : "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cert@ciberseguretat.cat",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "ciberseguretat.gencat.cat"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-catalonia-cert",
-      "languages" : [
-         "CA"
-      ],
-      "name" : "CATALONIA-CERT",
-      "notes" : {
-         "en" : "no recognition promised; Generalitat CSIRT (FIRST member); cert@ciberseguretat.cat; separate controlled-access bug bounty in PAID; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CSIRT Generalitat (anggota FIRST); cert@ciberseguretat.cat; bug bounty akses terkontrol terpisah di PAID; kanal temuan pasif"
-      },
-      "official_url" : "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
-      "pgp_key_url" : null,
-      "policy_url" : "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "incidentes@ccncert.cni.es",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "ccn-cert.cni.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-ccn-cert",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "CCN-CERT",
-      "notes" : {
-         "en" : "no recognition promised; government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); incidentes@ccncert.cni.es; RFC 2350 page body needs live verification; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CERT sektor publik Spanyol (CNI); koordinasi CVD Spanyol berada di INCIBE-CERT; isi halaman RFC 2350 perlu verifikasi langsung; incidentes@ccncert.cni.es; kanal temuan pasif"
-      },
-      "official_url" : "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "madrid.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-city-of-madrid",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "City of Madrid",
-      "notes" : {
-         "en" : "Municipal VDP with explicit safe harbor and hall of fame.",
-         "id" : "VDP munisipal dengan safe harbor eksplisit dan hall of fame."
-      },
-      "official_url" : "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : "Cualquier actividad realizada de forma coherente con esta politica sera considerada una actuacion autorizada y no iniciaremos acciones legales contra usted.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "012@xunta.gal",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "amtega.xunta.gal"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-csirt-gal-amtega",
-      "languages" : [
-         "GL",
-         "ES"
-      ],
-      "name" : "CSIRT.gal / Amtega",
-      "notes" : {
-         "en" : "no recognition promised; Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CSIRT Galicia yang mencakup administrasi lokal; tidak ditemukan email peneliti langsung; gunakan 012@xunta.gal dengan subjek CSIRT.gal yang jelas; kanal temuan pasif"
-      },
-      "official_url" : "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
-      "pgp_key_url" : null,
-      "policy_url" : "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "ciberseguridad.euskadi.eus"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-cyberzaintza-basque-country",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "Cyberzaintza / Basque Country",
-      "notes" : {
-         "en" : "Regional cybersecurity agency disclosure policy with acknowledgements.",
-         "id" : "Kebijakan pengungkapan badan siber regional dengan pengakuan."
-      },
-      "official_url" : "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : "Basque cybersecurity agency vulnerability disclosure guidelines.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "educa2.madrid.org"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-educamadrid-007",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "EducaMadrid \"007\"",
-      "notes" : {
-         "en" : "Educational platform vulnerability reporting with hall of fame.",
-         "id" : "Pelaporan kerentanan platform pendidikan dengan hall of fame."
-      },
-      "official_url" : "https://www.educa2.madrid.org/.well-known/halloffame.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.educa2.madrid.org/.well-known/halloffame.html",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : "EducaMadrid vulnerability reporting and hall of fame.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@factorialhr.com",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "factorialhr.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-factorialhr-com",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "factorialhr.com",
-      "notes" : {
-         "en" : "Spanish HR software company Factorial runs a security page for vulnerability reports. Listed in diodb as partial safe harbor (unverified).",
-         "id" : "Perusahaan perangkat lunak HR asal Spanyol, Factorial, memiliki halaman keamanan untuk laporan kerentanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-      },
-      "official_url" : "https://www.factorialhr.com/security",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.factorialhr.com/security",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "unknown"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "caib.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-illes-balears-ib-digital-consell-de-mallorca",
-      "languages" : [
-         "CA",
-         "ES"
-      ],
-      "name" : "Illes Balears; IB Digital / Consell de Mallorca",
-      "notes" : {
-         "en" : "no recognition promised; new Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio; kanal temuan pasif"
-      },
-      "official_url" : "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
-      "pgp_key_url" : null,
-      "policy_url" : "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "incidencias@incibe-cert.es",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "incibe-cert.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-incibe-cert",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "incibe-cert",
-      "notes" : {
-         "en" : "Spanish national CERT operated by INCIBE with a vulnerability disclosure policy.",
-         "id" : "CERT nasional Spanyol yang dioperasikan INCIBE dengan kebijakan pengungkapan kerentanan."
-      },
-      "official_url" : "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "unknown"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "malaga.eu"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-m-laga",
-      "languages" : [
-         "ES"
-      ],
-      "name" : "Málaga",
-      "notes" : {
-         "en" : "thin CVD page",
-         "id" : "halaman CVD tipis"
-      },
-      "official_url" : "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "incibe.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-spain-incibe-cert-cvd",
-      "languages" : [
-         "EN",
-         "ES"
-      ],
-      "name" : "Spain; INCIBE-CERT CVD",
-      "notes" : {
-         "en" : "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor (reporting does not exempt anyone from applicable law)",
-         "id" : "⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es"
-      },
-      "official_url" : "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
-      "recognition" : [
-         "cve",
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "csirtcv@gva.es",
-      "contact_url" : null,
-      "country_code" : "ES",
-      "domains" : [
-         "talaia.gva.es"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-talaia-csirt-cv",
-      "languages" : [
-         "ES",
-         "CA"
-      ],
-      "name" : "Talaia / CSIRT-CV",
-      "notes" : {
-         "en" : "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CSIRT regional Valencia; csirtcv@gva.es; kanal temuan pasif"
-      },
-      "official_url" : "https://talaia.gva.es/es/contacte-csirt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://talaia.gva.es/es/contacte-csirt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://corporate.tuenti.com/en/contact/security",
-      "country_code" : "ES",
-      "domains" : [
-         "corporate.tuenti.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "es-tuenti",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Tuenti",
-      "notes" : {
-         "en" : "Spanish mobile operator with a developer security page.",
-         "id" : "Operator seluler Spanyol dengan halaman keamanan untuk pengembang."
-      },
-      "official_url" : "http://corporate.tuenti.com/en/dev/security",
-      "pgp_key_url" : null,
-      "policy_url" : "http://corporate.tuenti.com/en/dev/security",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   }
+  {
+    "id": "es-andaluc-a-soc-andaluc-acert",
+    "name": "Andalucía SOC / AndalucíaCERT",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
+    "policy_url": "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
+    "contact_url": null,
+    "contact_email": "incidentes.soc@juntadeandalucia.es",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "juntadeandalucia.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; regional SOC for Junta systems; incidentes.soc@juntadeandalucia.es; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; SOC regional untuk sistem Junta; incidentes.soc@juntadeandalucia.es; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-canarias-csirt-can-cibercentro",
+    "name": "Canarias CSIRT-CAN / CiberCentro",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
+    "policy_url": "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
+    "contact_url": null,
+    "contact_email": "cibercentro@gobiernodecanarias.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gobiernodecanarias.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation; cibercentro@gobiernodecanarias.org; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT bersama untuk 95 entitas lokal (cabildos/ayuntamientos), operasi 24/7; cibercentro@gobiernodecanarias.org; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-catalonia-cert",
+    "name": "CATALONIA-CERT",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
+    "policy_url": "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
+    "contact_url": null,
+    "contact_email": "cert@ciberseguretat.cat",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ciberseguretat.gencat.cat"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Generalitat CSIRT (FIRST member); cert@ciberseguretat.cat; separate controlled-access bug bounty in PAID; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT Generalitat (anggota FIRST); cert@ciberseguretat.cat; bug bounty akses terkontrol terpisah di PAID; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-ccn-cert",
+    "name": "CCN-CERT",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
+    "policy_url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
+    "contact_url": null,
+    "contact_email": "incidentes@ccncert.cni.es",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ccn-cert.cni.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); incidentes@ccncert.cni.es; RFC 2350 page body needs live verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CERT sektor publik Spanyol (CNI); koordinasi CVD Spanyol berada di INCIBE-CERT; isi halaman RFC 2350 perlu verifikasi langsung; incidentes@ccncert.cni.es; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-city-of-madrid",
+    "name": "City of Madrid",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "official_url": "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
+    "policy_url": "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "madrid.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Cualquier actividad realizada de forma coherente con esta politica sera considerada una actuacion autorizada y no iniciaremos acciones legales contra usted.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal VDP with explicit safe harbor and hall of fame.",
+      "id": "VDP munisipal dengan safe harbor eksplisit dan hall of fame."
+    }
+  },
+  {
+    "id": "es-csirt-gal-amtega",
+    "name": "CSIRT.gal / Amtega",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
+    "policy_url": "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
+    "contact_url": null,
+    "contact_email": "012@xunta.gal",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amtega.xunta.gal"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "GL",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT Galicia yang mencakup administrasi lokal; tidak ditemukan email peneliti langsung; gunakan 012@xunta.gal dengan subjek CSIRT.gal yang jelas; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-cyberzaintza-basque-country",
+    "name": "Cyberzaintza / Basque Country",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "official_url": "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
+    "policy_url": "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ciberseguridad.euskadi.eus"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Basque cybersecurity agency vulnerability disclosure guidelines.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional cybersecurity agency disclosure policy with acknowledgements.",
+      "id": "Kebijakan pengungkapan badan siber regional dengan pengakuan."
+    }
+  },
+  {
+    "id": "es-educamadrid-007",
+    "name": "EducaMadrid \"007\"",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "official_url": "https://www.educa2.madrid.org/.well-known/halloffame.html",
+    "policy_url": "https://www.educa2.madrid.org/.well-known/halloffame.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "educa2.madrid.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "EducaMadrid vulnerability reporting and hall of fame.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Educational platform vulnerability reporting with hall of fame.",
+      "id": "Pelaporan kerentanan platform pendidikan dengan hall of fame."
+    }
+  },
+  {
+    "id": "es-illes-balears-ib-digital-consell-de-mallorca",
+    "name": "Illes Balears; IB Digital / Consell de Mallorca",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
+    "policy_url": "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "caib.es"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CA",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; new Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-m-laga",
+    "name": "Málaga",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "official_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
+    "policy_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "malaga.eu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "thin CVD page",
+      "id": "halaman CVD tipis"
+    }
+  },
+  {
+    "id": "es-spain-incibe-cert-cvd",
+    "name": "Spain; INCIBE-CERT CVD",
+    "country_code": "ES",
+    "category": "national_government",
+    "official_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
+    "policy_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "incibe.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor (reporting does not exempt anyone from applicable law)",
+      "id": "⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es"
+    }
+  },
+  {
+    "id": "es-talaia-csirt-cv",
+    "name": "Talaia / CSIRT-CV",
+    "country_code": "ES",
+    "category": "passive_channel",
+    "official_url": "https://talaia.gva.es/es/contacte-csirt",
+    "policy_url": "https://talaia.gva.es/es/contacte-csirt",
+    "contact_url": null,
+    "contact_email": "csirtcv@gva.es",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "talaia.gva.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "CA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional Valencia; csirtcv@gva.es; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-athento",
+    "name": "Athento",
+    "country_code": "ES",
+    "category": "company",
+    "official_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "policy_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "contact_url": "https://athento.zendesk.com/hc/es/articles/360023151053",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "athento.zendesk.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.",
+      "id": "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
+    }
+  },
+  {
+    "id": "es-factorialhr-com",
+    "name": "factorialhr.com",
+    "country_code": "ES",
+    "category": "company",
+    "official_url": "https://www.factorialhr.com/security",
+    "policy_url": "https://www.factorialhr.com/security",
+    "contact_url": null,
+    "contact_email": "security@factorialhr.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "factorialhr.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish HR software company Factorial runs a security page for vulnerability reports. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan perangkat lunak HR asal Spanyol, Factorial, memiliki halaman keamanan untuk laporan kerentanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "es-incibe-cert",
+    "name": "incibe-cert",
+    "country_code": "ES",
+    "category": "national_government",
+    "official_url": "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
+    "policy_url": "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "incidencias@incibe-cert.es",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "incibe-cert.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish national CERT operated by INCIBE with a vulnerability disclosure policy.",
+      "id": "CERT nasional Spanyol yang dioperasikan INCIBE dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "es-tuenti",
+    "name": "Tuenti",
+    "country_code": "ES",
+    "category": "company",
+    "official_url": "http://corporate.tuenti.com/en/dev/security",
+    "policy_url": "http://corporate.tuenti.com/en/dev/security",
+    "contact_url": "https://corporate.tuenti.com/en/contact/security",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "corporate.tuenti.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish mobile operator with a developer security page.",
+      "id": "Operator seluler Spanyol dengan halaman keamanan untuk pengembang."
+    }
+  }
 ]

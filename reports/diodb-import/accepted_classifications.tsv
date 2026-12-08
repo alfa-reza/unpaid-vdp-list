@@ -5,7 +5,6 @@ nl-asn-bank	NL	company	high	ASN Bank	https://www.devolksbank.nl/over-ons/kwetsba
 nl-abn-amro	NL	company	high	Abn Amro	https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html	detected_country NL; abnamro.nl is a Dutch bank with a responsible disclosure page.
 nl-achmea	NL	company	high	Achmea	https://www.achmea.nl/en/responsibledisclosure	detected_country NL; achmea.nl is a Dutch insurer with a responsible disclosure page.
 nl-air-miles	NL	company	high	Air Miles	https://www.airmiles.nl/responsible-disclosure	detected_country NL; airmiles.nl is a Dutch loyalty program with a responsible disclosure page.
-nl-air-miles-shop	NL	company	high	Air Miles Shop	https://www.airmilesshop.nl/responsible-disclosure	detected_country NL; airmilesshop.nl is a Dutch web shop with a responsible disclosure page.
 nl-alcyon	NL	company	medium	Alcyon	https://www.alcyon.nl/responsible-disclosure/	detected_country NL; alcyon.nl is a Dutch domain with a responsible disclosure page.
 us-american-battle-monuments-commission	US	national_government	high	American Battle Monuments Commission	https://www.abmc.gov/vulnerability-disclosure-policy	detected_country US; abmc.gov is a US federal agency with a VDP page.
 de-audi	DE	company	medium	Audi	https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html	detected_country DE; audi.de and vulnerability@audi.de indicate a German reporting channel, though the policy URL is a contact page layer.
@@ -15,7 +14,6 @@ de-bitcoin-de	DE	company	medium	Bitcoin.de	https://www.bitcoin.de/en/bug-bounty	
 nl-bitsoffreedom	NL	company	high	Bitsoffreedom	https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure-en/	detected_country NL; bitsoffreedom.nl is a Dutch digital rights group with a CVD page.
 us-board-of-governors-of-the-federal-reserve	US	national_government	high	Board of Governors of the Federal Reserve	https://www.federalreserve.gov/vulnerability-disclosure-policy	detected_country US; federalreserve.gov is a US federal entity with a VDP page.
 gb-british-gas	GB	company	high	British Gas	https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html	detected_country GB; britishgas.co.uk is a UK energy supplier with a responsible disclosure page.
-gb-british-gas-evolve	GB	company	high	British Gas Evolve	https://www.britishgasevolve.co.uk/responsible-disclosure	detected_country GB; britishgasevolve.co.uk is a UK energy supplier with a responsible disclosure page.
 au-buildxact	AU	company	high	Buildxact	https://www.buildxact.com.au/responsible-disclosure/	detected_country AU; buildxact.com.au is an Australian software company with a responsible disclosure page.
 in-cert-in	IN	national_government	high	CERT-In	https://www.cert-in.org.in/PDF/Vul_Report.pdf	detected_country IN; cert-in.org.in is the Indian national CERT and the policy URL is a vulnerability reporting document.
 us-centers-for-medicare-medicaid-services	US	national_government	high	Centers for Medicare & Medicaid Services	https://www.cms.gov/Research-Statistics-Data-and-Systems/CMS-Information-Technology/CIO-Directives-and-Policies/Downloads/CMS-Vulnerability-Disclosure-Policy.pdf	detected_country US; cms.gov is a US federal agency with a VDP PDF.
@@ -214,7 +212,6 @@ global-ampcode-com	GLOBAL	company	high	AmpCode.com	https://ampcode.com/security/
 us-analog-devices	US	company	high	Analog Devices	https://www.analog.com/en/support/technical-support/product-security-response-center/vulnerability-disclosure-policy.html	HQ Wilmington, Massachusetts, US; product security response center VDP.
 us-andreessen-horowitz	US	company	high	Andreessen Horowitz	https://a16z.com/security-policy	HQ Menlo Park, California, US; dedicated security policy.
 us-anomali	US	company	high	Anomali	https://www.anomali.com/security	HQ Redwood City, California, US; security page.
-global-antavo-loyalty-management-platform	GLOBAL	company	medium	Antavo Loyalty Management Platform	https://www.hacktify.eu/en/public-programs/	HQ Budapest, Hungary; Hungary is not an allowed country code, so GLOBAL fallback.
 global-apache	GLOBAL	open_source	high	Apache	https://www.apache.org/security/	Open-source project; GLOBAL per open-source rule.
 ca-apparmor	CA	company	high	Apparmor	https://www.apparmor.com/About/Security/Disclosure/	HQ Toronto, Ontario, Canada; disclosure page.
 us-appcelerator	US	company	high	Appcelerator	https://www.appcelerator.com/responsible-disclosure-of-security-vulnerabilities/	HQ San Jose, California, US; responsible disclosure page.
@@ -276,7 +273,6 @@ global-bitmex	GLOBAL	company	medium	BitMEX	https://www.bitmex.com/app/security	C
 us-bitgo	US	company	high	Bitgo	https://www.bitgo.com/bug-bounty	Crypto custody provider with HQ in San Francisco; bug bounty page.
 us-bitpay	US	company	high	Bitpay	https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-	Crypto payments company with HQ in Atlanta; support article on the bounty program.
 us-bizmerlin	US	company	high	Bizmerlin	https://www.bizmerlin.com/responsible-disclosure-policy/	US SaaS company with HQ in Reston, Virginia; responsible disclosure policy.
-us-blackbaud	US	company	high	Blackbaud	https://www.blackbaud.com/security/responsible-disclosure	US SaaS company; responsible disclosure page.
 ca-blackberry	CA	company	high	Blackberry	https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response	Canadian company; PSIRT disclosure page.
 ee-blade-storm	EE	company	high	Blade Storm	https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program	Estonian-registered IT company (Firenova OU); Zendesk bug bounty article.
 us-blinkforhome	US	company	high	Blinkforhome	https://blinkforhome.com/pages/responsible-disclosure-policy?locale=en	US company; responsible disclosure policy page.
@@ -389,7 +385,6 @@ gb-deltatre	GB	company	medium	Deltatre	https://www.deltatre.com/coordinated-vuln
 us-democracy-live	US	company	high	Democracy Live	https://democracylive.com/disclosure-policy/	Disclosure policy on democracylive.com; US election technology vendor.
 us-dentrix	US	company	high	Dentrix	https://www.dentrix.com/support/data-security/bug-bounty-program	Bug bounty program page on dentrix.com; US dental software brand.
 jp-dentsu	JP	company	high	Dentsu	https://www.dentsu.com/uk/en/policies/responsible-disclosure-policy	Responsible disclosure policy on dentsu.com; HQ Tokyo, Japan.
-br-deps	BR	company	low	Deps	https://www.deps.co/security/	Security page on deps.co; closest match is Deps Tecnologia in Criciúma, Brazil.
 global-deputy	GLOBAL	company	high	Deputy	https://www.deputy.com/terms/responsible-disclosure-safe-harbor-policy	Responsible disclosure safe harbor policy on deputy.com; global SaaS HQ Sydney.
 global-deskpro	GLOBAL	company	high	DeskPro	https://www.deskpro.com/security/responsible-disclosure/	Responsible disclosure page on deskpro.com; global helpdesk SaaS HQ London.
 global-detectify	GLOBAL	company	high	Detectify	https://detectify.com/responsible-disclosure	Specific responsible disclosure page for Detectify; SaaS product so GLOBAL.
@@ -625,7 +620,6 @@ global-marvel	GLOBAL	company	medium	Marvel	https://marvelapp.com/security/	Secur
 us-massachusetts-institute-of-technology	US	university	high	Massachusetts Institute of Technology	https://bounty.mit.edu/	Official university bug bounty site.
 global-mathworks	GLOBAL	company	high	Mathworks	https://www.mathworks.com/company/aboutus/policies_statements/vulnerability-disclosure-policy.html	Official vulnerability disclosure policy page on the vendor domain.
 global-mcafee	GLOBAL	company	high	McAfee	https://www.mcafee.com/enterprise/en-us/threat-center/advanced-threat-research/disclosure.html	Official disclosure process page from the security vendor.
-us-mcgarrybowen	US	company	low	Mcgarrybowen	http://www.mcgarrybowen.com/Responsible-Disclosure-Policy	Agency responsible disclosure page; the http URL may be stale.
 us-medisao	US	company	high	MedISAO	https://members.medisao.com/vulnerability_disclosure/	Dedicated vulnerability disclosure page on its member portal.
 global-medium	GLOBAL	company	high	Medium	https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program	Official bug bounty and disclosure program page.
 us-meet-fabric	US	company	high	Meet Fabric	https://meetfabric.com/legal/security-policy	Security policy page on meetfabric.com.
@@ -805,7 +799,6 @@ global-riskalyze	GLOBAL	company	medium	Riskalyze	https://www.riskalyze.com/secur
 global-roadie	GLOBAL	company	high	Roadie	https://roadie.io/security/responsible-disclosure/	Dedicated responsible disclosure page of a developer tools SaaS.
 nl-robeco	NL	company	high	Robeco	https://www.robeco.com/en/responsible-disclosure.html	Dedicated responsible disclosure page of a Dutch asset manager.
 us-rocksurance-solutions	US	company	high	Rocksurance Solutions	https://www.mynameflow.com/vulnerability-disclosure/	Dedicated vulnerability disclosure page of a US software provider.
-us-rockwell-automation	US	company	low	Rockwell Automation	https://www.rockwellautomation.com/en-us/capabilities/industrial-security.html	Security contact is listed, but the policy URL is a general industrial security page rather than a dedicated VDP.
 global-rollbar	GLOBAL	company	high	Rollbar	https://docs.rollbar.com/docs/responsible-disclosure-policy	Dedicated responsible disclosure policy of a developer tools SaaS.
 global-rust	GLOBAL	open_source	high	Rust	https://www.rust-lang.org/policies/security	Published security policy of the Rust open source project.
 global-sails-js	GLOBAL	open_source	high	Sails.js	https://sailsjs.com/security	sailsjs.com/security is a project security policy with a security contact.
@@ -901,7 +894,6 @@ global-tcl-security-response-center	GLOBAL	company	medium	TCL Security Response 
 us-td-ameritrade	US	company	medium	TD Ameritrade	https://www.tdameritrade.com/security/security-vulnerability.page	TD Ameritrade is a US broker now owned by Charles Schwab and the URL targets vulnerability reporting.
 za-take-a-lot	ZA	company	high	Take A Lot	https://www.takealot.com/help/responsible-disclosure-policy	Takealot is headquartered in Cape Town, South Africa, and publishes a responsible disclosure policy.
 global-talent-wall	GLOBAL	company	low	Talent Wall	https://talentwall.io/responsible-disclosure/	talentwall.io is a small SaaS product with a responsible disclosure page and unknown HQ.
-global-tally	GLOBAL	company	low	Tally	https://www.meettally.com/rvd/	meettally.com publishes an RVD page and the entity HQ is unconfirmed.
 global-tapatalk	GLOBAL	company	medium	Tapatalk	https://tapatalk.com/security.php	Tapatalk is a cross-border forum app and security.php hosts its vulnerability reporting form.
 us-target	US	company	high	Target	https://security.target.com/vdp/	Target is a US retailer and security.target.com/vdp is its vulnerability disclosure program.
 global-tarsnap	GLOBAL	company	medium	Tarsnap	https://www.tarsnap.com/bugbounty.html	Tarsnap is a cloud backup service with a published bug bounty page and unconfirmed HQ.
@@ -911,7 +903,6 @@ in-techgig	IN	company	medium	TechGig	https://www.techgig.com/bugbounty	Dedicated
 us-techsmith	US	company	medium	TechSmith	https://www.techsmith.com/security.html	Security page on the company domain is the designated reporting channel.
 global-tenable	GLOBAL	company	high	Tenable	https://www.tenable.com/security/report	Dedicated vulnerability reporting page on the company domain.
 global-termius	GLOBAL	company	high	Termius	https://termius.com/responsible-disclosure	Company-hosted responsible disclosure page with a security contact.
-global-terra	GLOBAL	company	medium	Terra	https://www.terra.money/bugcrowd	Official domain links to the project's Bugcrowd bounty program.
 us-the-atlantic	US	company	high	The Atlantic	https://www.theatlantic.com/responsible-disclosure-policy/	Dedicated responsible disclosure policy page on the publisher's domain.
 nl-the-dutch-security-cluster	NL	company	high	The Dutch Security Cluster	https://www.thehaguesecuritydelta.com/responsible-disclosure	Organization-hosted responsible disclosure page with a named security contact.
 gb-the-hut-group	GB	company	high	The Hut Group	https://www.thg.com/bounty	Dedicated /bounty page on the corporate domain with security contact and PGP key.
@@ -972,7 +963,6 @@ global-wandera	GLOBAL	company	high	Wandera	https://www.wandera.com/responsible-d
 global-wevpn	GLOBAL	company	medium	WeVPN	https://wevpn.com/responsible-disclosure	Vendor-owned responsible disclosure page; HQ not confirmed.
 us-wearsafe	US	company	high	Wearsafe	https://wearsafe.com/wearsafe-vulnerability-disclosure-policy/	Vendor-owned vulnerability disclosure policy page.
 global-webconverger	GLOBAL	open_source	medium	Webconverger	http://webconverger.org/security/	Project security page describing how to report vulnerabilities.
-id-wedbio	ID	company	medium	Wedbio	https://wedbio.com/report-incident	report-incident page is a VDP; company profiles place HQ in Jakarta.
 us-wells-fargo	US	company	high	Wells Fargo	https://www.wellsfargo.com/privacy-security/fraud/responsible-disclosure-program/	Dedicated responsible disclosure program on wellsfargo.com.
 us-western-digital	US	company	high	Western Digital	https://www.westerndigital.com/support/productsecurity	Product security page at westerndigital.com.
 global-wickr	GLOBAL	company	high	Wickr	https://wickr.com/security/bug-bounty/	Bug bounty page on wickr.com; cross-border messaging service.

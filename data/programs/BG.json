@@ -1,76 +1,76 @@
 [
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cert@govcert.bg",
-      "contact_url" : null,
-      "country_code" : "BG",
-      "domains" : [
-         "govcert.bg"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "bg-cert-bulgaria",
-      "languages" : [
-         "BG",
-         "EN"
-      ],
-      "name" : "CERT Bulgaria",
-      "notes" : {
-         "en" : "designated national CVD coordinator (NIS2/ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor; public reporting procedure needs live verification; cert@govcert.bg",
-         "id" : "koordinator CVD nasional terdesignasi (NIS2/daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg"
-      },
-      "official_url" : "https://www.govcert.bg/en/csirt-handbook/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.govcert.bg/en/csirt-handbook/",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "security@payhawk.com",
-      "contact_url" : null,
-      "country_code" : "BG",
-      "domains" : [
-         "payhawk.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "bg-payhawk",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Payhawk",
-      "notes" : {
-         "en" : "Payhawk is a Bulgarian spend-management fintech with a security disclosure page.",
-         "id" : "Payhawk adalah fintech manajemen pengeluaran asal Bulgaria dengan halaman pengungkapan keamanan."
-      },
-      "official_url" : "https://payhawk.com/security/disclosure",
-      "pgp_key_url" : "https://keybase.io/payhawk/pgp_keys.asc",
-      "policy_url" : "https://payhawk.com/security/disclosure",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://payhawk.com/security.txt",
-      "source" : "diodb"
-   }
+  {
+    "id": "bg-cert-bulgaria",
+    "name": "CERT Bulgaria",
+    "country_code": "BG",
+    "category": "national_government",
+    "official_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "policy_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "contact_url": null,
+    "contact_email": "cert@govcert.bg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govcert.bg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BG",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "designated national CVD coordinator (NIS2/ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor; public reporting procedure needs live verification; cert@govcert.bg",
+      "id": "koordinator CVD nasional terdesignasi (NIS2/daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg"
+    }
+  },
+  {
+    "id": "bg-payhawk",
+    "name": "Payhawk",
+    "country_code": "BG",
+    "category": "company",
+    "official_url": "https://payhawk.com/security/disclosure",
+    "policy_url": "https://payhawk.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@payhawk.com",
+    "securitytxt_url": "https://payhawk.com/security.txt",
+    "pgp_key_url": "https://keybase.io/payhawk/pgp_keys.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "payhawk.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Payhawk is a Bulgarian spend-management fintech with a security disclosure page.",
+      "id": "Payhawk adalah fintech manajemen pengeluaran asal Bulgaria dengan halaman pengungkapan keamanan."
+    }
+  }
 ]

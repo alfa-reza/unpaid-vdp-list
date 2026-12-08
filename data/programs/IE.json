@@ -1,111 +1,111 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://accenture.responsibledisclosure.com/hc/en-us/requests/new",
-      "country_code" : "IE",
-      "domains" : [
-         "accenture.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ie-accenture",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Accenture",
-      "notes" : {
-         "en" : "Irish-headquartered professional services firm with a responsible disclosure program. Listed in diodb as full safe harbor (unverified).",
-         "id" : "Firma jasa profesional berbasis di Irlandia dengan program pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-      },
-      "official_url" : "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email",
-         "form"
-      ],
-      "contact_email" : "cvdreport@ncsc.gov.ie",
-      "contact_url" : null,
-      "country_code" : "IE",
-      "domains" : [
-         "ncsc.gov.ie"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ie-ireland-ncsc-cvd",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Ireland; NCSC CVD",
-      "notes" : {
-         "en" : "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.",
-         "id" : "Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan."
-      },
-      "official_url" : "https://www.ncsc.gov.ie/NCSC_CVD/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ncsc.gov.ie/NCSC_CVD/",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "responsible-disclosure@ichec.ie",
-      "contact_url" : null,
-      "country_code" : "IE",
-      "domains" : [
-         "ichec.ie"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ie-irish-centre-for-high-end-computing-ichec",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Irish Centre for High-End Computing (ICHEC)",
-      "notes" : {
-         "en" : "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",
-         "id" : "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
-      },
-      "official_url" : "https://www.ichec.ie/itsecurity/responsible-disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ichec.ie/itsecurity/responsible-disclosure",
-      "recognition" : [
-         "letter"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   }
+  {
+    "id": "ie-ireland-ncsc-cvd",
+    "name": "Ireland; NCSC CVD",
+    "country_code": "IE",
+    "category": "national_government",
+    "official_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
+    "policy_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
+    "contact_url": null,
+    "contact_email": "cvdreport@ncsc.gov.ie",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.gov.ie"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.",
+      "id": "Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "ie-irish-centre-for-high-end-computing-ichec",
+    "name": "Irish Centre for High-End Computing (ICHEC)",
+    "country_code": "IE",
+    "category": "passive_channel",
+    "official_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
+    "policy_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@ichec.ie",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ichec.ie"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",
+      "id": "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
+    }
+  },
+  {
+    "id": "ie-accenture",
+    "name": "Accenture",
+    "country_code": "IE",
+    "category": "company",
+    "official_url": "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
+    "policy_url": "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
+    "contact_url": "https://accenture.responsibledisclosure.com/hc/en-us/requests/new",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "accenture.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Irish-headquartered professional services firm with a responsible disclosure program. Listed in diodb as full safe harbor (unverified).",
+      "id": "Firma jasa profesional berbasis di Irlandia dengan program pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  }
 ]

@@ -1297,3 +1297,13 @@ ai_non_vdp_privacy_page	policy_url is the site's /privacy/ page.	tvprofil.com	ht
 ai_non_vdp_privacy_page	policy_url is /info/privacy on tyle.io.	tyle.io	https://tyle.io/info/privacy		support@tyle.io
 ai_non_vdp_privacy_page	policy_url is https://www.verance.com/privacy/.	verance.com	https://www.verance.com/privacy/		vulnerabilities@verance.com
 ai_non_vdp_privacy_page	policy_url is /privacy-policy/.	yeahhub.com	https://www.yeahhub.com/privacy-policy/		contact@yeahhub.com
+ai_dead_or_invalid	HTTP 404 on deps.co/responsible-disclosure	Deps	https://www.deps.co/security/		security@deps.co
+ai_dead_or_invalid	DNS NXDOMAIN on britishgasevolve.co.uk	British Gas Evolve	https://www.britishgasevolve.co.uk/responsible-disclosure	https://www.britishgasevolve.co.uk/responsible-disclosure	
+ai_platform_excluded	Points to hacktify.eu third-party platform	Antavo Loyalty Management Platform	https://www.hacktify.eu/en/public-programs/	https://app.hacktify.eu/en/login/	
+ai_dead_or_invalid	Tally shut down; redirects to lendingclub.com/tally	Tally	https://www.meettally.com/rvd/		security@meettally.com
+ai_platform_excluded	Points to terra.money/bugcrowd	Terra	https://www.terra.money/bugcrowd	https://www.terra.money/bugcrowd	
+ai_dead_or_invalid	Redirects to hugedomains.com (for sale)	Wedbio	https://wedbio.com/report-incident		contact@wedbio.com
+ai_dead_or_invalid	Unreachable / connection timeout	Air Miles Shop	https://www.airmilesshop.nl/responsible-disclosure		klantenservice@airmilesshop.nl
+ai_platform_excluded	contact_email routes to submit.bugcrowd.com	Blackbaud	https://www.blackbaud.com/security/responsible-disclosure		blackbaud-vdp@submit.bugcrowd.com
+ai_dead_or_invalid	Redirects to generic dentsucreative.com	Mcgarrybowen	http://www.mcgarrybowen.com/Responsible-Disclosure-Policy		ResponsibleDisclosure@Dentsuaegis.com
+ai_non_vdp_privacy_page	General industrial security overview page, not VDP	Rockwell Automation	https://www.rockwellautomation.com/en-us/capabilities/industrial-security.html		secure@ra.rockwell.com

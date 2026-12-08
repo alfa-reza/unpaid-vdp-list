@@ -1,147 +1,147 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@bladestorm.org",
-      "contact_url" : null,
-      "country_code" : "EE",
-      "domains" : [
-         "bladestorm.zendesk.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ee-blade-storm",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Blade Storm",
-      "notes" : {
-         "en" : "Estonian app developer Bladestorm Agency registered in Tallinn.",
-         "id" : "Pengembang aplikasi Estonia Bladestorm Agency yang terdaftar di Tallinn."
-      },
-      "official_url" : "https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program",
-      "pgp_key_url" : null,
-      "policy_url" : "https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cert@cert.ee",
-      "contact_url" : null,
-      "country_code" : "EE",
-      "domains" : [
-         "ria.ee"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ee-cert-ee-ria",
-      "languages" : [
-         "EN",
-         "ET"
-      ],
-      "name" : "CERT-EE / RIA",
-      "notes" : {
-         "en" : "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing",
-         "id" : "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (NIS2, daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (scope/tenggat/perlindungan peneliti) secara langsung sebelum uji aktif"
-      },
-      "official_url" : "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "unknown"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "EE",
-      "domains" : [
-         "bugbounty.fyi"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ee-omnios-vultax",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "OmniOS / VulTax",
-      "notes" : {
-         "en" : "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",
-         "id" : "Program bug bounty VulTax yang menampilkan ketentuan safe harbor eksplisit dan ucapan terima kasih."
-      },
-      "official_url" : "https://bugbounty.fyi/programs/vultax-com",
-      "pgp_key_url" : null,
-      "policy_url" : "https://bugbounty.fyi/programs/vultax-com",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : "Full safe harbor (bugbounty.fyi): If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "report-vulnerability@patchstack.com",
-      "contact_url" : null,
-      "country_code" : "EE",
-      "domains" : [
-         "patchstack.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "ee-patchstack-com",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "patchstack.com",
-      "notes" : {
-         "en" : "Estonian WordPress security company with a dedicated vulnerability disclosure policy and public hall of fame.",
-         "id" : "Perusahaan keamanan WordPress asal Estonia dengan kebijakan pengungkapan kerentanan dan hall of fame publik."
-      },
-      "official_url" : "https://patchstack.com/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://patchstack.com/vulnerability-disclosure-policy",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   }
+  {
+    "id": "ee-cert-ee-ria",
+    "name": "CERT-EE / RIA",
+    "country_code": "EE",
+    "category": "national_government",
+    "official_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
+    "policy_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
+    "contact_url": null,
+    "contact_email": "cert@cert.ee",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ria.ee"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing",
+      "id": "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (NIS2, daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (scope/tenggat/perlindungan peneliti) secara langsung sebelum uji aktif"
+    }
+  },
+  {
+    "id": "ee-omnios-vultax",
+    "name": "OmniOS / VulTax",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://bugbounty.fyi/programs/vultax-com",
+    "policy_url": "https://bugbounty.fyi/programs/vultax-com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Full safe harbor (bugbounty.fyi): If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",
+      "id": "Program bug bounty VulTax yang menampilkan ketentuan safe harbor eksplisit dan ucapan terima kasih."
+    }
+  },
+  {
+    "id": "ee-blade-storm",
+    "name": "Blade Storm",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program",
+    "policy_url": "https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program",
+    "contact_url": null,
+    "contact_email": "security@bladestorm.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bladestorm.zendesk.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian app developer Bladestorm Agency registered in Tallinn.",
+      "id": "Pengembang aplikasi Estonia Bladestorm Agency yang terdaftar di Tallinn."
+    }
+  },
+  {
+    "id": "ee-patchstack-com",
+    "name": "patchstack.com",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://patchstack.com/vulnerability-disclosure-policy",
+    "policy_url": "https://patchstack.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "report-vulnerability@patchstack.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "patchstack.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian WordPress security company with a dedicated vulnerability disclosure policy and public hall of fame.",
+      "id": "Perusahaan keamanan WordPress asal Estonia dengan kebijakan pengungkapan kerentanan dan hall of fame publik."
+    }
+  }
 ]

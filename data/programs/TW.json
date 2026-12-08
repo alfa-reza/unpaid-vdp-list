@@ -1,474 +1,474 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "asus.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-asus-psirt",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "ASUS PSIRT",
-      "notes" : {
-         "en" : "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized",
-         "id" : "Terbuka untuk peneliti internasional. Hall of Fame bulanan aktif (±50 nama/tahun, termasuk peneliti Indonesia); aturan responsible reporting tanpa janji anti-penuntutan tertulis; akui ≤3 hari kerja; kompensasi eksplisit tidak dipertimbangkan; analisis manual + PoC wajib; laporan murni tool dideprioritaskan"
-      },
-      "official_url" : "https://www.asus.com/security-advisory",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.asus.com/security-advisory",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "auodplus.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-auo-display-plus",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "AUO Display Plus",
-      "notes" : {
-         "en" : "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026",
-         "id" : "Terbuka untuk peneliti internasional. kredit advisory + CVE + HoF; laporan anonim diterima; kebijakan v1.0 Nov 2026"
-      },
-      "official_url" : "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
-      "recognition" : [
-         "cve",
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@dlink.com",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "securityadvisories.dlink.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-d-link-security",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "D-Link Security",
-      "notes" : {
-         "en" : "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com",
-         "id" : "advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN; security@dlink.com"
-      },
-      "official_url" : "http://securityadvisories.dlink.com/security/",
-      "pgp_key_url" : null,
-      "policy_url" : "http://securityadvisories.dlink.com/security/",
-      "recognition" : [
-         "cve"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "form",
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "zeroday.hitcon.org"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-hitcon-zeroday",
-      "languages" : [
-         "ZH"
-      ],
-      "name" : "HITCON ZeroDay",
-      "notes" : {
-         "en" : "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition",
-         "id" : "perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi"
-      },
-      "official_url" : "https://zeroday.hitcon.org",
-      "pgp_key_url" : null,
-      "policy_url" : "https://zeroday.hitcon.org",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@htc.com",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "htc.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-htc",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "HTC",
-      "notes" : {
-         "en" : "Taiwanese consumer electronics maker with a product security page.",
-         "id" : "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
-      },
-      "official_url" : "https://www.htc.com/us/terms/product-security/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.htc.com/us/terms/product-security/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "PSIRT@ite.com.tw",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "ite.com.tw"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-ite-tech-psirt",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "ITE Tech PSIRT",
-      "notes" : {
-         "en" : "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting",
-         "id" : "advisory produk masih kosong (\"TBA\"); peluang pelapor pertama; PSIRT Taiwan dengan safe harbor eksplisit; PSIRT@ite.com.tw, PGP diterbitkan, ISO 29147/30111; verifikasi redaksi kebijakan langsung di browser sebelum melapor"
-      },
-      "official_url" : "https://www.ite.com.tw/en/about/vision",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.ite.com.tw/en/about/vision",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "meritlilin.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-lilin-psirt",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "LILIN PSIRT",
-      "notes" : {
-         "en" : "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page",
-         "id" : "Security Bulletins publik; kredit pelapor tidak dijanjikan; balas ≤72 jam; niche kamera/NVR/VMS; konfirmasi email pelaporan langsung di halaman resmi"
-      },
-      "official_url" : "https://meritlilin.com/en/security",
-      "pgp_key_url" : null,
-      "policy_url" : "https://meritlilin.com/en/security",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "corp.mediatek.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-mediatek-product-security",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "MediaTek Product Security",
-      "notes" : {
-         "en" : "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit",
-         "id" : "halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal"
-      },
-      "official_url" : "https://corp.mediatek.com/product-security-bulletin/January-2026",
-      "pgp_key_url" : null,
-      "policy_url" : "https://corp.mediatek.com/product-security-bulletin/January-2026",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "synology.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-synology",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Synology",
-      "notes" : {
-         "en" : "Taiwanese NAS and storage vendor with a security bounty program.",
-         "id" : "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
-      },
-      "official_url" : "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "service@cert.tanet.edu.tw",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "info.cert.tanet.edu.tw"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-tanet-cert",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "TANet CERT",
-      "notes" : {
-         "en" : "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel",
-         "id" : "tanpa pengakuan yang dijanjikan; CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis; service@cert.tanet.edu.tw; kanal temuan pasif"
-      },
-      "official_url" : "https://info.cert.tanet.edu.tw/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://info.cert.tanet.edu.tw/",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cve@cert.org.tw",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "twcert.org.tw"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-twcert-cc-coordinated-vulnerability-disclosure",
-      "languages" : [
-         "EN",
-         "ZH"
-      ],
-      "name" : "TWCERT/CC Coordinated Vulnerability Disclosure",
-      "notes" : {
-         "en" : "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)",
-         "id" : "Terbuka untuk peneliti internasional. kredit CVE resmi (CNA sejak 2018) + publikasi Taiwan Vulnerability Note mencantumkan pelapor; publikasi ≤90 hari kalender; CVD produk saja; uji produk milik sendiri, situs pemerintah lewat HITCON ZeroDay; kerentanan situs web/SaaS tidak diterbitkan CVE; cve@cert.org.tw (PGP)"
-      },
-      "official_url" : "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
-      "recognition" : [
-         "cve",
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "inbound-psirt-v26@radiantek.com.tw",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "zytemp.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-zytemp-radiant-innovation",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "ZyTemp / Radiant Innovation",
-      "notes" : {
-         "en" : "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw",
-         "id" : "pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah; inbound-psirt-v26@radiantek.com.tw"
-      },
-      "official_url" : "https://www.zytemp.com/support/security/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.zytemp.com/support/security/",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@zyxel.com.tw",
-      "contact_url" : null,
-      "country_code" : "TW",
-      "domains" : [
-         "zyxel.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "tw-zyxel-psirt",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Zyxel PSIRT",
-      "notes" : {
-         "en" : "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",
-         "id" : "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
-      },
-      "official_url" : "https://www.zyxel.com/global/en/support/security-psirt-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.zyxel.com/global/en/support/security-psirt-policy",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   }
+  {
+    "id": "tw-asus-psirt",
+    "name": "ASUS PSIRT",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.asus.com/security-advisory",
+    "policy_url": "https://www.asus.com/security-advisory",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asus.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame bulanan aktif (±50 nama/tahun, termasuk peneliti Indonesia); aturan responsible reporting tanpa janji anti-penuntutan tertulis; akui ≤3 hari kerja; kompensasi eksplisit tidak dipertimbangkan; analisis manual + PoC wajib; laporan murni tool dideprioritaskan"
+    }
+  },
+  {
+    "id": "tw-auo-display-plus",
+    "name": "AUO Display Plus",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
+    "policy_url": "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auodplus.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026",
+      "id": "Terbuka untuk peneliti internasional. kredit advisory + CVE + HoF; laporan anonim diterima; kebijakan v1.0 Nov 2026"
+    }
+  },
+  {
+    "id": "tw-d-link-security",
+    "name": "D-Link Security",
+    "country_code": "TW",
+    "category": "passive_channel",
+    "official_url": "http://securityadvisories.dlink.com/security/",
+    "policy_url": "http://securityadvisories.dlink.com/security/",
+    "contact_url": null,
+    "contact_email": "security@dlink.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securityadvisories.dlink.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com",
+      "id": "advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN; security@dlink.com"
+    }
+  },
+  {
+    "id": "tw-hitcon-zeroday",
+    "name": "HITCON ZeroDay",
+    "country_code": "TW",
+    "category": "subnational_government",
+    "official_url": "https://zeroday.hitcon.org",
+    "policy_url": "https://zeroday.hitcon.org",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zeroday.hitcon.org"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition",
+      "id": "perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi"
+    }
+  },
+  {
+    "id": "tw-ite-tech-psirt",
+    "name": "ITE Tech PSIRT",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.ite.com.tw/en/about/vision",
+    "policy_url": "https://www.ite.com.tw/en/about/vision",
+    "contact_url": null,
+    "contact_email": "PSIRT@ite.com.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ite.com.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting",
+      "id": "advisory produk masih kosong (\"TBA\"); peluang pelapor pertama; PSIRT Taiwan dengan safe harbor eksplisit; PSIRT@ite.com.tw, PGP diterbitkan, ISO 29147/30111; verifikasi redaksi kebijakan langsung di browser sebelum melapor"
+    }
+  },
+  {
+    "id": "tw-lilin-psirt",
+    "name": "LILIN PSIRT",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://meritlilin.com/en/security",
+    "policy_url": "https://meritlilin.com/en/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meritlilin.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page",
+      "id": "Security Bulletins publik; kredit pelapor tidak dijanjikan; balas ≤72 jam; niche kamera/NVR/VMS; konfirmasi email pelaporan langsung di halaman resmi"
+    }
+  },
+  {
+    "id": "tw-mediatek-product-security",
+    "name": "MediaTek Product Security",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://corp.mediatek.com/product-security-bulletin/January-2026",
+    "policy_url": "https://corp.mediatek.com/product-security-bulletin/January-2026",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "corp.mediatek.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit",
+      "id": "halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal"
+    }
+  },
+  {
+    "id": "tw-tanet-cert",
+    "name": "TANet CERT",
+    "country_code": "TW",
+    "category": "passive_channel",
+    "official_url": "https://info.cert.tanet.edu.tw/",
+    "policy_url": "https://info.cert.tanet.edu.tw/",
+    "contact_url": null,
+    "contact_email": "service@cert.tanet.edu.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "info.cert.tanet.edu.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis; service@cert.tanet.edu.tw; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "tw-twcert-cc-coordinated-vulnerability-disclosure",
+    "name": "TWCERT/CC Coordinated Vulnerability Disclosure",
+    "country_code": "TW",
+    "category": "national_government",
+    "official_url": "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
+    "policy_url": "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
+    "contact_url": null,
+    "contact_email": "cve@cert.org.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "twcert.org.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)",
+      "id": "Terbuka untuk peneliti internasional. kredit CVE resmi (CNA sejak 2018) + publikasi Taiwan Vulnerability Note mencantumkan pelapor; publikasi ≤90 hari kalender; CVD produk saja; uji produk milik sendiri, situs pemerintah lewat HITCON ZeroDay; kerentanan situs web/SaaS tidak diterbitkan CVE; cve@cert.org.tw (PGP)"
+    }
+  },
+  {
+    "id": "tw-zytemp-radiant-innovation",
+    "name": "ZyTemp / Radiant Innovation",
+    "country_code": "TW",
+    "category": "passive_channel",
+    "official_url": "https://www.zytemp.com/support/security/",
+    "policy_url": "https://www.zytemp.com/support/security/",
+    "contact_url": null,
+    "contact_email": "inbound-psirt-v26@radiantek.com.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zytemp.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw",
+      "id": "pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah; inbound-psirt-v26@radiantek.com.tw"
+    }
+  },
+  {
+    "id": "tw-zyxel-psirt",
+    "name": "Zyxel PSIRT",
+    "country_code": "TW",
+    "category": "passive_channel",
+    "official_url": "https://www.zyxel.com/global/en/support/security-psirt-policy",
+    "policy_url": "https://www.zyxel.com/global/en/support/security-psirt-policy",
+    "contact_url": null,
+    "contact_email": "security@zyxel.com.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zyxel.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",
+      "id": "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
+    }
+  },
+  {
+    "id": "tw-htc",
+    "name": "HTC",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.htc.com/us/terms/product-security/",
+    "policy_url": "https://www.htc.com/us/terms/product-security/",
+    "contact_url": null,
+    "contact_email": "security@htc.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese consumer electronics maker with a product security page.",
+      "id": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
+    }
+  },
+  {
+    "id": "tw-synology",
+    "name": "Synology",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "policy_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "contact_url": null,
+    "contact_email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synology.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese NAS and storage vendor with a security bounty program.",
+      "id": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
+    }
+  }
 ]

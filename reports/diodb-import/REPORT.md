@@ -2,7 +2,7 @@
 
 - **Source:** `disclose/diodb` (`program-list.json`, License: CC0 1.0 Universal)
 - **Attribution & License Copy:** `NOTICE/README.md` & `NOTICE/CC0-1.0.txt`
-- **Platform Policy:** Excluded all entries with `policy_url` or `contact_url` on third-party bug bounty platforms (`hackerone`, `bugcrowd`, `intigriti`, `yeswehack`, `federacy`, `zerocopter`, `openbugbounty`, `cobalt`, `synack`, `yogosha`, etc.).
+- **Platform Policy:** Excluded all entries with `policy_url`, `contact_url`, or `contact_email` on third-party bug bounty platforms (`hackerone`, `bugcrowd`, `intigriti`, `yeswehack`, `federacy`, `zerocopter`, `openbugbounty`, `cobalt`, `synack`, `yogosha`, `hacktify`, etc.).
 - **Safe Harbor Policy:** Set `safe_harbor: "unknown"` across imported entries (strict evidence rule; `diodb` claims preserved in `notes`).
 
 ## 1. Reconciliation Funnel
@@ -16,37 +16,37 @@
 | (-) Duplicate with existing repo (1,262) | 672 |
 | (-) Internal `diodb` duplicate `policy_url` clusters merged | 234 |
 | **= Unique candidates sent to AI (`subq/subq-savant-1.4` + `exa`)** | **1210** |
-| (-) Post-review rejected (`non_vdp_privacy_page`, `vendor_default`, etc.) | 75 |
+| (-) Post-review rejected (`non_vdp_privacy_page`, `dead_or_invalid`, `platform_excluded`, etc.) | 85 |
 | (-) Missing AI decision | 2 |
-| **= Total New Entries Accepted** | **1133** |
+| **= Total New Entries Accepted** | **1123** |
 
-**Repository Total:** `1262` -> **`2395`** (+`1133`)
+**Repository Total:** `1262` -> **`2385`** (+`1123`)
 
 ## 2. Post-Review Rejections Breakdown
 
 | Reason | Count |
 | --- | ---: |
-| `dead_or_invalid` | 12 |
-| `non_vdp_privacy_page` | 61 |
-| `platform_excluded` | 1 |
+| `dead_or_invalid` | 18 |
+| `non_vdp_privacy_page` | 62 |
+| `platform_excluded` | 4 |
 | `vendor_default` | 1 |
 
 ## 3. Confidence Distribution (Accepted)
 
 | Confidence | Count |
 | --- | ---: |
-| `high` | 777 |
-| `low` | 19 |
-| `medium` | 337 |
+| `high` | 774 |
+| `low` | 15 |
+| `medium` | 334 |
 
 ## 4. Additions Per Country (`data/programs/<CC>.json`)
 
 | Country Code | Added | New Total |
 | --- | ---: | ---: |
-| `GLOBAL` | +522 | 641 |
-| `US` | +299 | 385 |
-| `NL` | +71 | 165 |
-| `GB` | +49 | 115 |
+| `GLOBAL` | +519 | 638 |
+| `US` | +296 | 382 |
+| `NL` | +70 | 164 |
+| `GB` | +48 | 114 |
 | `DE` | +26 | 56 |
 | `IN` | +24 | 47 |
 | `AU` | +18 | 46 |
@@ -61,10 +61,10 @@
 | `FI` | +5 | 12 |
 | `AT` | +4 | 12 |
 | `ES` | +4 | 16 |
-| `ID` | +4 | 151 |
 | `NO` | +4 | 14 |
 | `SG` | +4 | 11 |
 | `AE` | +3 | 7 |
+| `ID` | +3 | 150 |
 | `IL` | +3 | 6 |
 | `IT` | +3 | 21 |
 | `JP` | +3 | 19 |
@@ -75,7 +75,6 @@
 | `AR` | +1 | 15 |
 | `BD` | +1 | 14 |
 | `BG` | +1 | 2 |
-| `BR` | +1 | 41 |
 | `IE` | +1 | 3 |
 | `IS` | +1 | 4 |
 | `LK` | +1 | 11 |

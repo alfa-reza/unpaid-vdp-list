@@ -1,219 +1,219 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "7it.co.il"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-7it-solutions",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "7IT Solutions",
-      "notes" : {
-         "en" : "named thanks after fix; short reports accepted",
-         "id" : "terima kasih bernama setelah perbaikan; laporan singkat diterima"
-      },
-      "official_url" : "https://7it.co.il/security/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://7it.co.il/security/",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "psirt@aquasec.com",
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "aquasec.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-aqua-security",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Aqua Security",
-      "notes" : {
-         "en" : "Cloud security SaaS headquartered in Israel with a responsible disclosure program.",
-         "id" : "SaaS keamanan cloud yang berkantor pusat di Israel dengan program pengungkapan bertanggung jawab."
-      },
-      "official_url" : "https://www.aquasec.com/trust/security/responsible-disclosure-program/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.aquasec.com/trust/security/responsible-disclosure-program/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "national_government",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "govforms.gov.il"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-incd-cvd-cna",
-      "languages" : [
-         "EN",
-         "HE"
-      ],
-      "name" : "INCD CVD/CNA",
-      "notes" : {
-         "en" : "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
-         "id" : "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
-      },
-      "official_url" : "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
-      "pgp_key_url" : null,
-      "policy_url" : "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
-      "recognition" : [
-         "cve"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "gov.il"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-israel-tel-aviv-yafo-jerusalem-via-incd-119",
-      "languages" : [
-         "HE"
-      ],
-      "name" : "Israel; Tel Aviv-Yafo & Jerusalem via INCD 119",
-      "notes" : {
-         "en" : "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",
-         "id" : "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
-      },
-      "official_url" : "https://www.gov.il/he/service/cyber-event-report",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.gov.il/he/service/cyber-event-report",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@jsof-tech.com",
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "jsof-tech.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-jsof",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "JSOF",
-      "notes" : {
-         "en" : "JSOF is an Israeli security research company with a vulnerability disclosure policy.",
-         "id" : "JSOF adalah perusahaan riset keamanan asal Israel dengan kebijakan pengungkapan kerentanan."
-      },
-      "official_url" : "https://www.jsof-tech.com/vulnerability-disclosure-policy/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.jsof-tech.com/vulnerability-disclosure-policy/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "HWBugBounty@solaredge.com",
-      "contact_url" : null,
-      "country_code" : "IL",
-      "domains" : [
-         "solaredge.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "il-solaredge",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "SolarEdge",
-      "notes" : {
-         "en" : "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified).",
-         "id" : "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
-      },
-      "official_url" : "https://www.solaredge.com/us/cyber-security-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.solaredge.com/us/cyber-security-policy",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   }
+  {
+    "id": "il-7it-solutions",
+    "name": "7IT Solutions",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://7it.co.il/security/",
+    "policy_url": "https://7it.co.il/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "7it.co.il"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "named thanks after fix; short reports accepted",
+      "id": "terima kasih bernama setelah perbaikan; laporan singkat diterima"
+    }
+  },
+  {
+    "id": "il-incd-cvd-cna",
+    "name": "INCD CVD/CNA",
+    "country_code": "IL",
+    "category": "national_government",
+    "official_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "policy_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govforms.gov.il"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
+      "id": "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
+    }
+  },
+  {
+    "id": "il-israel-tel-aviv-yafo-jerusalem-via-incd-119",
+    "name": "Israel; Tel Aviv-Yafo & Jerusalem via INCD 119",
+    "country_code": "IL",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.il/he/service/cyber-event-report",
+    "policy_url": "https://www.gov.il/he/service/cyber-event-report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.il"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",
+      "id": "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
+    }
+  },
+  {
+    "id": "il-aqua-security",
+    "name": "Aqua Security",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://www.aquasec.com/trust/security/responsible-disclosure-program/",
+    "policy_url": "https://www.aquasec.com/trust/security/responsible-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "psirt@aquasec.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aquasec.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cloud security SaaS headquartered in Israel with a responsible disclosure program.",
+      "id": "SaaS keamanan cloud yang berkantor pusat di Israel dengan program pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "il-jsof",
+    "name": "JSOF",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://www.jsof-tech.com/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.jsof-tech.com/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@jsof-tech.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jsof-tech.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "JSOF is an Israeli security research company with a vulnerability disclosure policy.",
+      "id": "JSOF adalah perusahaan riset keamanan asal Israel dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "il-solaredge",
+    "name": "SolarEdge",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "policy_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "contact_url": null,
+    "contact_email": "HWBugBounty@solaredge.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solaredge.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
+    }
+  }
 ]

@@ -1,191 +1,191 @@
 [
-   {
-      "category" : "national_government",
-      "channels" : [
-         "cert",
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://knvd.krcert.or.kr",
-      "country_code" : "KR",
-      "domains" : [
-         "kisa.or.kr"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "kr-kisa-programs",
-      "languages" : [
-         "KO"
-      ],
-      "name" : "KISA programs",
-      "notes" : {
-         "en" : "Official software vulnerability reward scheme rather than live service testing VDP.",
-         "id" : "Skema imbalan kerentanan perangkat lunak resmi daripada VDP pengujian layanan langsung."
-      },
-      "official_url" : "http://www.kisa.or.kr/1020901",
-      "pgp_key_url" : null,
-      "policy_url" : "http://www.kisa.or.kr/1020901",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : {
-         "en" : "citizens only",
-         "id" : "khusus warga negara",
-         "type" : "id_required"
-      },
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : "Official KISA vulnerability-report reward program.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://bugbounty.whale.naver.com/en/",
-      "country_code" : "KR",
-      "domains" : [
-         "bugbounty.whale.naver.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "kr-naver-whale",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Naver Whale",
-      "notes" : {
-         "en" : "Naver Whale runs a bug bounty program for its Chromium-based web browser.",
-         "id" : "Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya."
-      },
-      "official_url" : "http://bugbounty.whale.naver.com",
-      "pgp_key_url" : null,
-      "policy_url" : "http://bugbounty.whale.naver.com",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@samsung.com",
-      "contact_url" : null,
-      "country_code" : "KR",
-      "domains" : [
-         "securityreport.samsung.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "kr-samsung",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Samsung",
-      "notes" : {
-         "en" : "Samsung Electronics vulnerability reporting portal covering its products and services.",
-         "id" : "Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya."
-      },
-      "official_url" : "https://securityreport.samsung.com",
-      "pgp_key_url" : null,
-      "policy_url" : "https://securityreport.samsung.com",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form"
-      ],
-      "contact_email" : null,
-      "contact_url" : "https://samsungtvbounty.com/ReportBug.aspx",
-      "country_code" : "KR",
-      "domains" : [
-         "samsungtvbounty.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "kr-samsung-smarttv",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Samsung SmartTV",
-      "notes" : {
-         "en" : "Samsung Smart TV bug bounty program with a dedicated reporting site.",
-         "id" : "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
-      },
-      "official_url" : "https://samsungtvbounty.com/ReportBug.aspx",
-      "pgp_key_url" : null,
-      "policy_url" : "https://samsungtvbounty.com/ReportBug.aspx",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "university",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "skku.secu@skku.edu",
-      "contact_url" : null,
-      "country_code" : "KR",
-      "domains" : [
-         "bugbounty.skku.edu"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "kr-skku-sungkyunkwan-university-program",
-      "languages" : [
-         "KO"
-      ],
-      "name" : "SKKU (Sungkyunkwan University) program",
-      "notes" : {
-         "en" : "Periodic competition restricted to university members.",
-         "id" : "Kompetisi berkala yang dibatasi untuk anggota universitas."
-      },
-      "official_url" : "https://bugbounty.skku.edu/bugbounty/intro.do",
-      "pgp_key_url" : null,
-      "policy_url" : "https://bugbounty.skku.edu/bugbounty/intro.do",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : {
-         "en" : "SKKU students & staff only",
-         "id" : "khusus mahasiswa dan staf SKKU",
-         "type" : "students_staff"
-      },
-      "reward" : "paid",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : "Annual bug bounty competition for university members only.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   }
+  {
+    "id": "kr-kisa-programs",
+    "name": "KISA programs",
+    "country_code": "KR",
+    "category": "national_government",
+    "official_url": "http://www.kisa.or.kr/1020901",
+    "policy_url": "http://www.kisa.or.kr/1020901",
+    "contact_url": "https://knvd.krcert.or.kr",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kisa.or.kr"
+    ],
+    "channels": [
+      "cert",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Official KISA vulnerability-report reward program.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "citizens only",
+      "id": "khusus warga negara"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official software vulnerability reward scheme rather than live service testing VDP.",
+      "id": "Skema imbalan kerentanan perangkat lunak resmi daripada VDP pengujian layanan langsung."
+    }
+  },
+  {
+    "id": "kr-skku-sungkyunkwan-university-program",
+    "name": "SKKU (Sungkyunkwan University) program",
+    "country_code": "KR",
+    "category": "university",
+    "official_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "policy_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "contact_url": null,
+    "contact_email": "skku.secu@skku.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.skku.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Annual bug bounty competition for university members only.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "SKKU students & staff only",
+      "id": "khusus mahasiswa dan staf SKKU"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Periodic competition restricted to university members.",
+      "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
+    }
+  },
+  {
+    "id": "kr-naver-whale",
+    "name": "Naver Whale",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "http://bugbounty.whale.naver.com",
+    "policy_url": "http://bugbounty.whale.naver.com",
+    "contact_url": "https://bugbounty.whale.naver.com/en/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.whale.naver.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Naver Whale runs a bug bounty program for its Chromium-based web browser.",
+      "id": "Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya."
+    }
+  },
+  {
+    "id": "kr-samsung",
+    "name": "Samsung",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://securityreport.samsung.com",
+    "policy_url": "https://securityreport.samsung.com",
+    "contact_url": null,
+    "contact_email": "security@samsung.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securityreport.samsung.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Samsung Electronics vulnerability reporting portal covering its products and services.",
+      "id": "Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya."
+    }
+  },
+  {
+    "id": "kr-samsung-smarttv",
+    "name": "Samsung SmartTV",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://samsungtvbounty.com/ReportBug.aspx",
+    "policy_url": "https://samsungtvbounty.com/ReportBug.aspx",
+    "contact_url": "https://samsungtvbounty.com/ReportBug.aspx",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "samsungtvbounty.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Samsung Smart TV bug bounty program with a dedicated reporting site.",
+      "id": "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
+    }
+  }
 ]

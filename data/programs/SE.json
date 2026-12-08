@@ -1,550 +1,550 @@
 [
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "info@accodeing.com",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "accodeing.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-accodeing-com",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "accodeing.com",
-      "notes" : {
-         "en" : "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-         "id" : "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-      },
-      "official_url" : "https://accodeing.com/security/policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://accodeing.com/security/policy",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "securityreport@avanza.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "avanza.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-avanza-se",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "avanza.se",
-      "notes" : {
-         "en" : "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
-         "id" : "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
-      },
-      "official_url" : "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "responsible-disclosure@bankid.com",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "bankid.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-bankid",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "BankID",
-      "notes" : {
-         "en" : "Swedish electronic identification provider headquartered in Stockholm.",
-         "id" : "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
-      },
-      "official_url" : "https://www.bankid.com/en/disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.bankid.com/en/disclosure",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@stockholm.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "start.stockholm"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-city-of-stockholm",
-      "languages" : [
-         "SV"
-      ],
-      "name" : "City of Stockholm",
-      "notes" : {
-         "en" : "official \"Rapportera säkerhetsbrister\" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF",
-         "id" : "halaman resmi \"Rapportera säkerhetsbrister\" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF"
-      },
-      "official_url" : "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "security@betternow.org",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "intl.betternow.org"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-egeninsamling-minstoradag-org",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "egeninsamling.minstoradag.org",
-      "notes" : {
-         "en" : "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
-         "id" : "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
-      },
-      "official_url" : "https://intl.betternow.org/security",
-      "pgp_key_url" : null,
-      "policy_url" : "https://intl.betternow.org/security",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "unknown",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "security@einride.tech",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "einride.tech"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : "https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt",
-      "id" : "se-einride",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Einride",
-      "notes" : {
-         "en" : "Einride is a Swedish electric freight technology company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-         "id" : "Einride adalah perusahaan teknologi angkutan listrik Swedia dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
-      },
-      "official_url" : "https://www.einride.tech/vulnerability-disclosure-policy",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.einride.tech/vulnerability-disclosure-policy",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://einride.tech/security.txt",
-      "source" : "diodb"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "it-sak-soc@intraservice.goteborg.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "goteborg.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-g-teborgs-stad",
-      "languages" : [
-         "EN",
-         "SV"
-      ],
-      "name" : "Göteborgs Stad",
-      "notes" : {
-         "en" : "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
-         "id" : "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
-      },
-      "official_url" : "https://goteborg.se/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://goteborg.se/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://goteborg.se/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "abuse@kth.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "kth.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-kth-royal-institute-of-technology",
-      "languages" : [
-         "EN",
-         "SV"
-      ],
-      "name" : "KTH Royal Institute of Technology",
-      "notes" : {
-         "en" : "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)",
-         "id" : "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
-      },
-      "official_url" : "https://www.kth.se/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.kth.se/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.kth.se/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "passive_channel",
-      "channels" : [
-         "email",
-         "security_txt"
-      ],
-      "contact_email" : "abuse@lu.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "lunduniversity.lu.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-lund-university",
-      "languages" : [
-         "EN",
-         "SV"
-      ],
-      "name" : "Lund University",
-      "notes" : {
-         "en" : "no recognition promised; passive-findings channel; security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)",
-         "id" : "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)"
-      },
-      "official_url" : "https://www.lunduniversity.lu.se/.well-known/security.txt",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.lunduniversity.lu.se/.well-known/security.txt",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "none",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : "https://www.lunduniversity.lu.se/.well-known/security.txt",
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "sirt@sbab.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "sbab.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-sbab",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "SBAB",
-      "notes" : {
-         "en" : "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-         "id" : "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-      },
-      "official_url" : "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "responsible.disclosure@securitas.com",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "securitas.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-securitas",
-      "languages" : [
-         "unknown"
-      ],
-      "name" : "Securitas",
-      "notes" : {
-         "en" : "Global security services company headquartered in Stockholm, Sweden.",
-         "id" : "Perusahaan layanan keamanan global yang berkantor pusat di Stockholm, Swedia."
-      },
-      "official_url" : "https://www.securitas.com/en/about-us/responsible-disclosure/",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.securitas.com/en/about-us/responsible-disclosure/",
-      "recognition" : [
-         "unknown"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "unknown",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "diodb"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form",
-         "intigriti"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-swedavia",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Swedavia",
-      "notes" : {
-         "en" : "Open to international researchers. launched Jul 2026, near-zero traffic",
-         "id" : "Terbuka untuk peneliti internasional. meluncur Jul 2026, nyaris tanpa trafik"
-      },
-      "official_url" : "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
-      "pgp_key_url" : null,
-      "policy_url" : "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "subnational_government",
-      "channels" : [
-         "email"
-      ],
-      "contact_email" : "cyberincident@taby.se",
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "taby.se"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-t-by-kommun",
-      "languages" : [
-         "EN",
-         "SV"
-      ],
-      "name" : "Täby kommun",
-      "notes" : {
-         "en" : "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
-         "id" : "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
-      },
-      "official_url" : "https://www.taby.se/sakerhetsbrist",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.taby.se/sakerhetsbrist",
-      "recognition" : [
-         "none"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "explicit",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "trustly.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-trustly",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Trustly",
-      "notes" : {
-         "en" : "Responsible disclosure policy with hall of fame recognition.",
-         "id" : "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
-      },
-      "official_url" : "https://www.trustly.com/security/disclosure",
-      "pgp_key_url" : null,
-      "policy_url" : "https://www.trustly.com/security/disclosure",
-      "recognition" : [
-         "hall_of_fame"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : "Responsible disclosure policy for reporting security issues.",
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   },
-   {
-      "category" : "company",
-      "channels" : [
-         "form",
-         "portal"
-      ],
-      "contact_email" : null,
-      "contact_url" : null,
-      "country_code" : "SE",
-      "domains" : [
-         "group.vattenfall.com"
-      ],
-      "featured_beginner" : false,
-      "hall_of_fame_url" : null,
-      "id" : "se-vattenfall",
-      "languages" : [
-         "EN"
-      ],
-      "name" : "Vattenfall",
-      "notes" : {
-         "en" : "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
-         "id" : "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
-      },
-      "official_url" : "https://group.vattenfall.com/site-assets/privacy-policy---general",
-      "pgp_key_url" : null,
-      "policy_url" : "https://group.vattenfall.com/site-assets/privacy-policy---general",
-      "recognition" : [
-         "thanks"
-      ],
-      "restriction" : null,
-      "reward" : "none",
-      "reward_details" : null,
-      "safe_harbor" : "partial",
-      "safe_harbor_evidence" : null,
-      "securitytxt_url" : null,
-      "source" : "worldwide-vdp"
-   }
+  {
+    "id": "se-city-of-stockholm",
+    "name": "City of Stockholm",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "official_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
+    "policy_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
+    "contact_url": null,
+    "contact_email": "security@stockholm.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "start.stockholm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Rapportera säkerhetsbrister\" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF",
+      "id": "halaman resmi \"Rapportera säkerhetsbrister\" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF"
+    }
+  },
+  {
+    "id": "se-g-teborgs-stad",
+    "name": "Göteborgs Stad",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://goteborg.se/.well-known/security.txt",
+    "policy_url": "https://goteborg.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it-sak-soc@intraservice.goteborg.se",
+    "securitytxt_url": "https://goteborg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "goteborg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
+      "id": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
+    }
+  },
+  {
+    "id": "se-kth-royal-institute-of-technology",
+    "name": "KTH Royal Institute of Technology",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://www.kth.se/.well-known/security.txt",
+    "policy_url": "https://www.kth.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@kth.se",
+    "securitytxt_url": "https://www.kth.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kth.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
+    }
+  },
+  {
+    "id": "se-lund-university",
+    "name": "Lund University",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "policy_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@lu.se",
+    "securitytxt_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lunduniversity.lu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)"
+    }
+  },
+  {
+    "id": "se-swedavia",
+    "name": "Swedavia",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. launched Jul 2026, near-zero traffic",
+      "id": "Terbuka untuk peneliti internasional. meluncur Jul 2026, nyaris tanpa trafik"
+    }
+  },
+  {
+    "id": "se-t-by-kommun",
+    "name": "Täby kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "official_url": "https://www.taby.se/sakerhetsbrist",
+    "policy_url": "https://www.taby.se/sakerhetsbrist",
+    "contact_url": null,
+    "contact_email": "cyberincident@taby.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "taby.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
+      "id": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
+    }
+  },
+  {
+    "id": "se-trustly",
+    "name": "Trustly",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.trustly.com/security/disclosure",
+    "policy_url": "https://www.trustly.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trustly.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Responsible disclosure policy for reporting security issues.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with hall of fame recognition.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
+    }
+  },
+  {
+    "id": "se-vattenfall",
+    "name": "Vattenfall",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
+    "policy_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "group.vattenfall.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
+      "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
+    }
+  },
+  {
+    "id": "se-accodeing-com",
+    "name": "accodeing.com",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://accodeing.com/security/policy",
+    "policy_url": "https://accodeing.com/security/policy",
+    "contact_url": null,
+    "contact_email": "info@accodeing.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "accodeing.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-avanza-se",
+    "name": "avanza.se",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "policy_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "contact_url": null,
+    "contact_email": "securityreport@avanza.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avanza.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
+      "id": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "se-bankid",
+    "name": "BankID",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.bankid.com/en/disclosure",
+    "policy_url": "https://www.bankid.com/en/disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@bankid.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swedish electronic identification provider headquartered in Stockholm.",
+      "id": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
+    }
+  },
+  {
+    "id": "se-egeninsamling-minstoradag-org",
+    "name": "egeninsamling.minstoradag.org",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://intl.betternow.org/security",
+    "policy_url": "https://intl.betternow.org/security",
+    "contact_url": null,
+    "contact_email": "security@betternow.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intl.betternow.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
+      "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    }
+  },
+  {
+    "id": "se-einride",
+    "name": "Einride",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.einride.tech/vulnerability-disclosure-policy",
+    "policy_url": "https://www.einride.tech/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@einride.tech",
+    "securitytxt_url": "https://einride.tech/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt",
+    "domains": [
+      "einride.tech"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Einride is a Swedish electric freight technology company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Einride adalah perusahaan teknologi angkutan listrik Swedia dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-sbab",
+    "name": "SBAB",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "policy_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "contact_url": null,
+    "contact_email": "sirt@sbab.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sbab.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-securitas",
+    "name": "Securitas",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.securitas.com/en/about-us/responsible-disclosure/",
+    "policy_url": "https://www.securitas.com/en/about-us/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@securitas.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securitas.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global security services company headquartered in Stockholm, Sweden.",
+      "id": "Perusahaan layanan keamanan global yang berkantor pusat di Stockholm, Swedia."
+    }
+  }
 ]
