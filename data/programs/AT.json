@@ -293,44 +293,8 @@
     }
   },
   {
-    "id": "at-borealis",
-    "name": "Borealis",
-    "country_code": "AT",
-    "category": "company",
-    "official_url": "https://www.borealisgroup.com/legal/responsible-disclosure",
-    "policy_url": "https://www.borealisgroup.com/legal/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "infosecurity@borealisgroup.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "borealisgroup.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Austrian chemicals and plastics producer headquartered in Vienna; listed in diodb as full safe harbor (unverified).",
-      "id": "Produsen bahan kimia dan plastik Austria yang berkantor pusat di Wina; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
     "id": "at-cert-at",
-    "name": "cert.at",
+    "name": "CERT.at",
     "country_code": "AT",
     "category": "passive_channel",
     "official_url": "https://cert.at/de/ueber-uns/rfc2350/",

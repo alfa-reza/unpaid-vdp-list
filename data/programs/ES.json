@@ -473,48 +473,12 @@
     }
   },
   {
-    "id": "es-factorialhr-com",
-    "name": "factorialhr.com",
-    "country_code": "ES",
-    "category": "company",
-    "official_url": "https://www.factorialhr.com/security",
-    "policy_url": "https://www.factorialhr.com/security",
-    "contact_url": null,
-    "contact_email": "security@factorialhr.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "factorialhr.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Spanish HR software company Factorial runs a security page for vulnerability reports. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak HR asal Spanyol, Factorial, memiliki halaman keamanan untuk laporan kerentanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
     "id": "es-incibe-cert",
     "name": "incibe-cert",
     "country_code": "ES",
     "category": "national_government",
-    "official_url": "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
-    "policy_url": "https://www.incibe-cert.es/en/what-is-incibe-cert/vulnerability-disclosure-policy",
+    "official_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy.",
+    "policy_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy.",
     "contact_url": null,
     "contact_email": "incidencias@incibe-cert.es",
     "securitytxt_url": null,
@@ -542,42 +506,6 @@
     "notes": {
       "en": "Spanish national CERT operated by INCIBE with a vulnerability disclosure policy.",
       "id": "CERT nasional Spanyol yang dioperasikan INCIBE dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "es-tuenti",
-    "name": "Tuenti",
-    "country_code": "ES",
-    "category": "company",
-    "official_url": "http://corporate.tuenti.com/en/dev/security",
-    "policy_url": "http://corporate.tuenti.com/en/dev/security",
-    "contact_url": "https://corporate.tuenti.com/en/contact/security",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "corporate.tuenti.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Spanish mobile operator with a developer security page.",
-      "id": "Operator seluler Spanyol dengan halaman keamanan untuk pengembang."
     }
   }
 ]

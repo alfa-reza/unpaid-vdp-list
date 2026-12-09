@@ -21,6 +21,13 @@
     "legal_notes": []
   },
   {
+    "country_code": "AO",
+    "slug": "Angola",
+    "name_en": "Angola",
+    "name_id": "Angola",
+    "legal_notes": []
+  },
+  {
     "country_code": "AG",
     "slug": "Antigua-and-Barbuda",
     "name_en": "Antigua and Barbuda",
@@ -88,6 +95,13 @@
     "slug": "Barbados",
     "name_en": "Barbados",
     "name_id": "Barbados",
+    "legal_notes": []
+  },
+  {
+    "country_code": "BY",
+    "slug": "Belarus",
+    "name_en": "Belarus",
+    "name_id": "Belarus",
     "legal_notes": []
   },
   {
@@ -226,17 +240,17 @@
     "legal_notes": []
   },
   {
+    "country_code": "CN",
+    "slug": "China",
+    "name_en": "China",
+    "name_id": "Tiongkok",
+    "legal_notes": []
+  },
+  {
     "country_code": "CO",
     "slug": "Colombia",
     "name_en": "Colombia",
     "name_id": "Kolombia",
-    "legal_notes": []
-  },
-  {
-    "country_code": "CG",
-    "slug": "Congo",
-    "name_en": "Republic of the Congo",
-    "name_id": "Kongo",
     "legal_notes": []
   },
   {
@@ -247,17 +261,17 @@
     "legal_notes": []
   },
   {
-    "country_code": "CI",
-    "slug": "Cote-d-Ivoire",
-    "name_en": "Côte d'Ivoire",
-    "name_id": "Pantai Gading",
-    "legal_notes": []
-  },
-  {
     "country_code": "HR",
     "slug": "Croatia",
     "name_en": "Croatia",
     "name_id": "Kroasia",
+    "legal_notes": []
+  },
+  {
+    "country_code": "CU",
+    "slug": "Cuba",
+    "name_en": "Cuba",
+    "name_id": "Kuba",
     "legal_notes": []
   },
   {
@@ -279,6 +293,13 @@
     "slug": "Czech-Republic",
     "name_en": "Czech Republic",
     "name_id": "Ceko",
+    "legal_notes": []
+  },
+  {
+    "country_code": "CI",
+    "slug": "Cote-d-Ivoire",
+    "name_en": "Côte d'Ivoire",
+    "name_id": "Pantai Gading",
     "legal_notes": []
   },
   {
@@ -431,6 +452,13 @@
     "legal_notes": []
   },
   {
+    "country_code": "GT",
+    "slug": "Guatemala",
+    "name_en": "Guatemala",
+    "name_id": "Guatemala",
+    "legal_notes": []
+  },
+  {
     "country_code": "GN",
     "slug": "Guinea",
     "name_en": "Guinea",
@@ -456,6 +484,13 @@
     "slug": "Hong-Kong",
     "name_en": "Hong Kong",
     "name_id": "Hong Kong",
+    "legal_notes": []
+  },
+  {
+    "country_code": "HU",
+    "slug": "Hungary",
+    "name_en": "Hungary",
+    "name_id": "Hongaria",
     "legal_notes": []
   },
   {
@@ -929,10 +964,24 @@
     "legal_notes": []
   },
   {
+    "country_code": "CG",
+    "slug": "Congo",
+    "name_en": "Republic of the Congo",
+    "name_id": "Kongo",
+    "legal_notes": []
+  },
+  {
     "country_code": "RO",
     "slug": "Romania",
     "name_en": "Romania",
     "name_id": "Romania",
+    "legal_notes": []
+  },
+  {
+    "country_code": "RU",
+    "slug": "Russia",
+    "name_en": "Russia",
+    "name_id": "Rusia",
     "legal_notes": []
   },
   {
@@ -989,6 +1038,13 @@
     "slug": "Singapore",
     "name_en": "Singapore",
     "name_id": "Singapura",
+    "legal_notes": []
+  },
+  {
+    "country_code": "SK",
+    "slug": "Slovakia",
+    "name_en": "Slovakia",
+    "name_id": "Slowakia",
     "legal_notes": []
   },
   {
@@ -1174,6 +1230,13 @@
     "slug": "Uganda",
     "name_en": "Uganda",
     "name_id": "Uganda",
+    "legal_notes": []
+  },
+  {
+    "country_code": "UA",
+    "slug": "Ukraine",
+    "name_en": "Ukraine",
+    "name_id": "Ukraina",
     "legal_notes": []
   },
   {

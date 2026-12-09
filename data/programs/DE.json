@@ -1172,8 +1172,8 @@
     }
   },
   {
-    "id": "de-avm-de",
-    "name": "avm.de",
+    "id": "de-avm",
+    "name": "AVM",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
@@ -1392,8 +1392,8 @@
     "name": "caspar-health.com",
     "country_code": "DE",
     "category": "company",
-    "official_url": "https://caspar-health.com/rdp/",
-    "policy_url": "https://caspar-health.com/rdp/",
+    "official_url": "https://trust.caspar-health.de/.",
+    "policy_url": "https://trust.caspar-health.de/.",
     "contact_url": null,
     "contact_email": "security@caspar-health.com",
     "securitytxt_url": null,
@@ -1424,8 +1424,8 @@
     }
   },
   {
-    "id": "de-chip-de",
-    "name": "chip.de",
+    "id": "de-chip",
+    "name": "CHIP",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://www.burda-forward.de/en/security/",
@@ -1460,8 +1460,8 @@
     }
   },
   {
-    "id": "de-corporate-xing-com",
-    "name": "corporate.xing.com",
+    "id": "de-xing",
+    "name": "XING",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://www.xing.com/rfc-2350.txt",
@@ -1493,42 +1493,6 @@
     "notes": {
       "en": "Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.",
       "id": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
-    }
-  },
-  {
-    "id": "de-daimler",
-    "name": "Daimler",
-    "country_code": "DE",
-    "category": "company",
-    "official_url": "https://www.daimler.com/whitehat/",
-    "policy_url": "https://www.daimler.com/whitehat/",
-    "contact_url": null,
-    "contact_email": "security@daimler.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "daimler.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German automotive group with a whitehat vulnerability disclosure page.",
-      "id": "Produsen otomotif asal Jerman dengan program whitehat."
     }
   },
   {
@@ -1568,8 +1532,8 @@
     }
   },
   {
-    "id": "de-df-eu",
-    "name": "df.eu",
+    "id": "de-domainfactory",
+    "name": "DomainFactory",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://df.eu/whitehat/policy",
@@ -1601,42 +1565,6 @@
     "notes": {
       "en": "DomainFactory is a German hosting company headquartered in Munich with a whitehat policy page.",
       "id": "DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat."
-    }
-  },
-  {
-    "id": "de-finleap-connect",
-    "name": "Finleap Connect",
-    "country_code": "DE",
-    "category": "company",
-    "official_url": "https://connect.finleap.com/responsible-disclosure-statement/",
-    "policy_url": "https://connect.finleap.com/responsible-disclosure-statement/",
-    "contact_url": null,
-    "contact_email": "responsibledisclosure-connect@finleap.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "connect.finleap.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Finleap Connect, a Berlin-based open banking platform, publishes a responsible disclosure statement.",
-      "id": "Finleap Connect, platform open banking yang berbasis di Berlin, menerbitkan pernyataan pengungkapan bertanggung jawab."
     }
   },
   {
@@ -1680,8 +1608,8 @@
     "name": "GreenBone",
     "country_code": "DE",
     "category": "company",
-    "official_url": "https://www.greenbone.net/en/responsible-disclosure/",
-    "policy_url": "https://www.greenbone.net/en/responsible-disclosure/",
+    "official_url": "https://www.greenbone.net/en/security-response/",
+    "policy_url": "https://www.greenbone.net/en/security-response/",
     "contact_url": "https://www.greenbone.net/en/contact/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -1712,8 +1640,8 @@
     }
   },
   {
-    "id": "de-helios-gesundheit-de",
-    "name": "helios-gesundheit.de",
+    "id": "de-helios",
+    "name": "Helios",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://www.helios-gesundheit.de/bugbounty.html",
@@ -1856,8 +1784,8 @@
     }
   },
   {
-    "id": "de-nospamproxy-de",
-    "name": "nospamproxy.de",
+    "id": "de-nospamproxy",
+    "name": "NoSpamProxy",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/",
@@ -1896,8 +1824,8 @@
     "name": "Paymill",
     "country_code": "DE",
     "category": "company",
-    "official_url": "https://developers.paymill.com/guides/security/security-standards",
-    "policy_url": "https://developers.paymill.com/guides/security/security-standards",
+    "official_url": "https://www.paymill.com/security/",
+    "policy_url": "https://www.paymill.com/security/",
     "contact_url": null,
     "contact_email": "security@paymill.com",
     "securitytxt_url": null,
@@ -1928,45 +1856,8 @@
     }
   },
   {
-    "id": "de-polypoly",
-    "name": "polypoly",
-    "country_code": "DE",
-    "category": "company",
-    "official_url": "https://polypoly.net/en/security/vdp/",
-    "policy_url": "https://polypoly.net/en/security/vdp/",
-    "contact_url": null,
-    "contact_email": "security@polypoly.net",
-    "securitytxt_url": "https://polypoly.net/.well-known/security.txt",
-    "pgp_key_url": "https://polypoly.net/en/security/polypoly-security-pgp-key.txt",
-    "hall_of_fame_url": null,
-    "domains": [
-      "polypoly.net"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Berlin-based data privacy company with a dedicated vulnerability disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan privasi data asal Berlin dengan halaman pengungkapan kerentanan khusus. Tercatat di diodb sebagai full safe harbor (belum terverifikasi)."
-    }
-  },
-  {
-    "id": "de-raidboxes-io",
-    "name": "raidboxes.io",
+    "id": "de-raidboxes",
+    "name": "raidboxes",
     "country_code": "DE",
     "category": "company",
     "official_url": "https://raidboxes.io/vulnerability-disclosure-program/",

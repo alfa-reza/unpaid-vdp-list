@@ -581,42 +581,6 @@
     }
   },
   {
-    "id": "jp-dentsu",
-    "name": "Dentsu",
-    "country_code": "JP",
-    "category": "company",
-    "official_url": "https://www.dentsu.com/uk/en/policies/responsible-disclosure-policy",
-    "policy_url": "https://www.dentsu.com/uk/en/policies/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "ResponsibleDisclosure@dentsu.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "dentsu.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dentsu is a Japanese advertising and marketing group; its responsible disclosure policy is hosted on the UK site. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Dentsu adalah grup periklanan dan pemasaran Jepang; kebijakan pengungkapan yang bertanggung jawabnya dihosting di situs Inggris."
-    }
-  },
-  {
     "id": "jp-panasonic",
     "name": "Panasonic",
     "country_code": "JP",

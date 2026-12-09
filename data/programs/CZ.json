@@ -229,8 +229,8 @@
     }
   },
   {
-    "id": "cz-active24-cz",
-    "name": "active24.cz",
+    "id": "cz-active24",
+    "name": "Active24",
     "country_code": "CZ",
     "category": "company",
     "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
@@ -265,8 +265,8 @@
     }
   },
   {
-    "id": "cz-archiv-cesnet-cz",
-    "name": "archiv.cesnet.cz",
+    "id": "cz-cesnet",
+    "name": "CESNET",
     "country_code": "CZ",
     "category": "passive_channel",
     "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
@@ -301,80 +301,8 @@
     }
   },
   {
-    "id": "cz-avast",
-    "name": "Avast!",
-    "country_code": "CZ",
-    "category": "company",
-    "official_url": "https://www.avast.com/bug-bounty",
-    "policy_url": "https://www.avast.com/bug-bounty",
-    "contact_url": "https://www.avast.com/bug-report",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "avast.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Czech security software company headquartered in Prague with a bug bounty page.",
-      "id": "Perusahaan perangkat lunak keamanan asal Ceko yang berkantor pusat di Praha dengan halaman bug bounty."
-    }
-  },
-  {
-    "id": "cz-collabim-cz",
-    "name": "collabim.cz",
-    "country_code": "CZ",
-    "category": "company",
-    "official_url": "https://www.collabim.cz/bezpecnost-collabimu.html",
-    "policy_url": "https://www.collabim.cz/bezpecnost-collabimu.html",
-    "contact_url": "https://www.collabim.cz/kontakt.html",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "collabim.cz"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Czech SEO tool provider with a dedicated security page for vulnerability reports.",
-      "id": "Penyedia alat SEO Ceko dengan halaman keamanan khusus untuk laporan kerentanan."
-    }
-  },
-  {
-    "id": "cz-csfd-cz",
-    "name": "csfd.cz",
+    "id": "cz-csfd",
+    "name": "CSFD",
     "country_code": "CZ",
     "category": "company",
     "official_url": "https://www.csfd.cz/vyvojari/",

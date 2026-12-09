@@ -259,42 +259,6 @@
     }
   },
   {
-    "id": "pt-cleverly",
-    "name": "Cleverly",
-    "country_code": "PT",
-    "category": "company",
-    "official_url": "https://cleverly.ai/responsible-disclosure-program/",
-    "policy_url": "https://cleverly.ai/responsible-disclosure-program/",
-    "contact_url": null,
-    "contact_email": "security@cleverly.ai",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cleverly.ai"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Cleverly is a Lisbon-based AI customer service software company, now acquired by Zendesk.",
-      "id": "Cleverly adalah perusahaan perangkat lunak layanan pelanggan berbasis AI yang berkedudukan di Lisbon, Portugal."
-    }
-  },
-  {
     "id": "pt-nos-comunica-es-s-a",
     "name": "NOS Comunicações S.A.",
     "country_code": "PT",

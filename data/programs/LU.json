@@ -74,8 +74,8 @@
     }
   },
   {
-    "id": "lu-circ-lu",
-    "name": "Circ.lu",
+    "id": "lu-circl",
+    "name": "CIRCL",
     "country_code": "LU",
     "category": "national_government",
     "official_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",

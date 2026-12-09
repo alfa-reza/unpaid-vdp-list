@@ -5513,8 +5513,8 @@
     }
   },
   {
-    "id": "id-kelashack-id",
-    "name": "kelashack.id",
+    "id": "id-kelashack",
+    "name": "KelasHack",
     "country_code": "ID",
     "category": "company",
     "official_url": "https://kelashack.id/vulnerability-disclosure-program",
@@ -5547,81 +5547,6 @@
     "notes": {
       "en": "Indonesian security community KelasHack with a vulnerability disclosure program.",
       "id": "Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "id-kynekt-id",
-    "name": "kynekt.id",
-    "country_code": "ID",
-    "category": "company",
-    "official_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
-    "policy_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
-    "contact_url": "https://kynekt.id/contact",
-    "contact_email": "security@kynekt.id",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "kynekt.id"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "ID"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian technology company Kynekt with a public vulnerability disclosure policy.",
-      "id": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
-    }
-  },
-  {
-    "id": "id-redstorm-io",
-    "name": "redstorm.io",
-    "country_code": "ID",
-    "category": "company",
-    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "redstorm.io"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "ID"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty.",
-      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty."
     }
   }
 ]

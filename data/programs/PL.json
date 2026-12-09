@@ -225,41 +225,5 @@
       "en": "acknowledgment publishable with consent; very new institution",
       "id": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
     }
-  },
-  {
-    "id": "pl-predica",
-    "name": "Predica",
-    "country_code": "PL",
-    "category": "company",
-    "official_url": "https://www.predicagroup.com/cvd/",
-    "policy_url": "https://www.predicagroup.com/cvd/",
-    "contact_url": "https://www.predicagroup.com/cvd/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "predicagroup.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Predica is a Polish cybersecurity consultancy that runs a coordinated vulnerability disclosure program.",
-      "id": "Predica adalah konsultan keamanan siber asal Polandia yang menjalankan program pengungkapan kerentanan terkoordinasi."
-    }
   }
 ]

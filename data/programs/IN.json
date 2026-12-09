@@ -942,42 +942,6 @@
     }
   },
   {
-    "id": "in-dream11",
-    "name": "Dream11",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.dream11.com/security/rvdp",
-    "policy_url": "https://www.dream11.com/security/rvdp",
-    "contact_url": null,
-    "contact_email": "security@dream11.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "dream11.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dream11 is an Indian fantasy sports platform with a vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Dream11 adalah platform olahraga fantasi India dengan program pengungkapan kerentanan dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)."
-    }
-  },
-  {
     "id": "in-droom",
     "name": "Droom",
     "country_code": "IN",
@@ -1047,150 +1011,6 @@
     "notes": {
       "en": "Indian online grocery company with a dedicated bug bounty page.",
       "id": "Perusahaan belanja daring asal India dengan halaman bug bounty khusus."
-    }
-  },
-  {
-    "id": "in-hackchecks-infosec-solutions",
-    "name": "Hackchecks Infosec Solutions",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://hackchecks.in/responsible-disclosure/",
-    "policy_url": "https://hackchecks.in/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@hackchecks.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hackchecks.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indian infosec firm Hackchecks responsible disclosure page.",
-      "id": "Halaman pengungkapan yang bertanggung jawab perusahaan infosec India Hackchecks."
-    }
-  },
-  {
-    "id": "in-hcl",
-    "name": "HCL",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.hcltech.com/software/psirt/hcl-software-vulnerability-disclosure-policy",
-    "policy_url": "https://www.hcltech.com/software/psirt/hcl-software-vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "PSIRT@hcl.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hcltech.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indian multinational IT services company with a PSIRT vulnerability disclosure policy.",
-      "id": "Perusahaan layanan TI multinasional asal India dengan kebijakan pengungkapan kerentanan PSIRT."
-    }
-  },
-  {
-    "id": "in-idfc",
-    "name": "IDFC",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.idfcbank.com/content/dam/idfc/image/security-tips/pdf/Responsible-Disclosure-Program.pdf",
-    "policy_url": "https://www.idfcbank.com/content/dam/idfc/image/security-tips/pdf/Responsible-Disclosure-Program.pdf",
-    "contact_url": null,
-    "contact_email": "responsible.disclosure@idfcbank.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "idfcbank.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "IDFC Bank is an Indian bank with a responsible disclosure program documented in a PDF policy.",
-      "id": "IDFC Bank adalah bank India dengan program pengungkapan yang bertanggung jawab yang didokumentasikan dalam kebijakan PDF."
-    }
-  },
-  {
-    "id": "in-mobikwik",
-    "name": "Mobikwik",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.mobikwik.com/bug-bounty",
-    "policy_url": "https://www.mobikwik.com/bug-bounty",
-    "contact_url": null,
-    "contact_email": "infosec@mobikwik.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mobikwik.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "MobiKwik is an Indian digital wallet and payments company with a dedicated bug bounty page.",
-      "id": "MobiKwik adalah perusahaan dompet digital dan pembayaran India yang memiliki halaman bug bounty."
     }
   },
   {
@@ -1342,8 +1162,8 @@
     "name": "Pepperfry",
     "country_code": "IN",
     "category": "company",
-    "official_url": "https://www.pepperfry.com/whitehat.html",
-    "policy_url": "https://www.pepperfry.com/whitehat.html",
+    "official_url": "https://www.pepperfry.com/tnc/whitehat.html",
+    "policy_url": "https://www.pepperfry.com/tnc/whitehat.html",
     "contact_url": null,
     "contact_email": "security@pepperfry.com",
     "securitytxt_url": null,
@@ -1407,42 +1227,6 @@
     "notes": {
       "en": "Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Practo adalah platform kesehatan digital asal India yang memiliki kebijakan pengungkapan kerentanan yang dipublikasikan."
-    }
-  },
-  {
-    "id": "in-pushcrew-com",
-    "name": "pushcrew.com",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://pushcrew.com/security-compliance/responsible-disclosure-policy/",
-    "policy_url": "https://pushcrew.com/security-compliance/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security@wingify.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pushcrew.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Marketing SaaS product of India-based Wingify with a responsible disclosure policy.",
-      "id": "Produk SaaS pemasaran dari Wingify yang berbasis di India dengan kebijakan pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -1515,78 +1299,6 @@
     "notes": {
       "en": "Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified).",
       "id": "Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "in-techgig",
-    "name": "TechGig",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.techgig.com/bugbounty",
-    "policy_url": "https://www.techgig.com/bugbounty",
-    "contact_url": "https://www.techgig.com/bugbounty#security-issue",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "techgig.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "swag"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indian tech community and hiring platform with a bug bounty page that offers swag.",
-      "id": "Platform komunitas teknologi dan rekrutmen asal India dengan halaman bug bounty yang menawarkan swag."
-    }
-  },
-  {
-    "id": "in-twintech-solutions",
-    "name": "Twintech Solutions",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://twintechsolutions.in/security-research/vulnerability-disclosure/",
-    "policy_url": "https://twintechsolutions.in/security-research/vulnerability-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@twintechsolutions.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "twintechsolutions.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indian IT solutions company with a dedicated vulnerability disclosure page.",
-      "id": "Perusahaan solusi TI India dengan halaman pengungkapan kerentanan khusus."
     }
   },
   {

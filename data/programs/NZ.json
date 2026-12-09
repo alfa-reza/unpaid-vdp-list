@@ -148,156 +148,12 @@
     }
   },
   {
-    "id": "nz-cert-govt-nz",
-    "name": "cert.govt.nz",
-    "country_code": "NZ",
-    "category": "national_government",
-    "official_url": "https://www.cert.govt.nz/it-specialists/guides/reporting-a-vulnerability/cert-nz-coordinated-vulnerability-disclosure-policy/",
-    "policy_url": "https://www.cert.govt.nz/it-specialists/guides/reporting-a-vulnerability/cert-nz-coordinated-vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "disclosure@ops.cert.govt.nz",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cert.govt.nz"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand CERT with an official coordinated vulnerability disclosure policy.",
-      "id": "CERT Selandia Baru dengan kebijakan pengungkapan kerentanan terkoordinasi resmi."
-    }
-  },
-  {
-    "id": "nz-cloudcannon",
-    "name": "CloudCannon",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://cloudcannon.com/bug-bounty/",
-    "policy_url": "https://cloudcannon.com/bug-bounty/",
-    "contact_url": "https://cloudcannon.com/bug-bounty/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cloudcannon.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "CloudCannon is a New Zealand-based static site CMS and developer platform. Listed in diodb as full safe harbor (unverified).",
-      "id": "CloudCannon adalah platform CMS situs statis asal Selandia Baru."
-    }
-  },
-  {
-    "id": "nz-gallagher",
-    "name": "Gallagher",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
-    "policy_url": "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
-    "contact_url": "https://security.gallagher.com/en/Responsible-Disclosure-Policy",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "security.gallagher.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Gallagher Security is a New Zealand access control company with a responsible disclosure policy.",
-      "id": "Gallagher Security adalah perusahaan kontrol akses asal Selandia Baru dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "nz-geekzone-co-nz",
-    "name": "geekzone.co.nz",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
-    "policy_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
-    "contact_url": "https://twitter.com/freitasm",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "geekzone.co.nz"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand technology community and news site Geekzone.",
-      "id": "Situs komunitas dan berita teknologi Selandia Baru, Geekzone."
-    }
-  },
-  {
     "id": "nz-loans-cashconverters-co-nz",
     "name": "loans.cashconverters.co.nz",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://loans.cashconverters.co.nz/security-policy",
-    "policy_url": "https://loans.cashconverters.co.nz/security-policy",
+    "official_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
+    "policy_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
     "contact_url": null,
     "contact_email": "appdev@cashconverters.co.nz",
     "securitytxt_url": null,
@@ -404,8 +260,8 @@
     "name": ".nz Registry",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://registry.internetnz.nz/about/vulnerability-disclosure-policy/",
-    "policy_url": "https://registry.internetnz.nz/about/vulnerability-disclosure-policy/",
+    "official_url": "https://internetnz.nz/report-a-vulnerability/",
+    "policy_url": "https://internetnz.nz/report-a-vulnerability/",
     "contact_url": null,
     "contact_email": "security@internetnz.net.nz",
     "securitytxt_url": null,
@@ -440,8 +296,8 @@
     "name": "Sky TV",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
-    "policy_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
+    "official_url": "https://help.sky.co.nz/s/coordinated-vulnerability.",
+    "policy_url": "https://help.sky.co.nz/s/coordinated-vulnerability.",
     "contact_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
     "contact_email": null,
     "securitytxt_url": null,

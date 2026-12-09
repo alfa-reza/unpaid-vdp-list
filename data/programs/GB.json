@@ -2435,42 +2435,6 @@
     }
   },
   {
-    "id": "gb-azimo",
-    "name": "Azimo",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://azimo.com/en/lp/responsible-disclosure",
-    "policy_url": "https://azimo.com/en/lp/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@azimo.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "azimo.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "UK money transfer company headquartered in London with a responsible disclosure page.",
-      "id": "Perusahaan transfer uang asal Inggris yang berkantor pusat di London dengan halaman pengungkapan bertanggung jawab."
-    }
-  },
-  {
     "id": "gb-bbc",
     "name": "BBC",
     "country_code": "GB",
@@ -2504,42 +2468,6 @@
     "notes": {
       "en": "UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified).",
       "id": "Penyiar publik Inggris yang berkantor pusat di London; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "gb-blog-oneiroi-co-uk",
-    "name": "blog.oneiroi.co.uk",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://oneiroi.co.uk/.well-known/policy.txt",
-    "policy_url": "https://oneiroi.co.uk/.well-known/policy.txt",
-    "contact_url": null,
-    "contact_email": "security@oneiroi.co.uk",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "oneiroi.co.uk"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Oneiroi is a UK security consultancy that publishes a security policy at its well-known endpoint.",
-      "id": "Oneiroi adalah konsultan keamanan Inggris yang menerbitkan kebijakan keamanan di endpoint well-known."
     }
   },
   {
@@ -2651,8 +2579,8 @@
     }
   },
   {
-    "id": "gb-clamxav-com",
-    "name": "clamxav.com",
+    "id": "gb-clamxav",
+    "name": "ClamXAV",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
@@ -2723,42 +2651,6 @@
     }
   },
   {
-    "id": "gb-cloudreach",
-    "name": "Cloudreach",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.cloudreach.com/en/legal/vulnerability-disclosure-notice/",
-    "policy_url": "https://www.cloudreach.com/en/legal/vulnerability-disclosure-notice/",
-    "contact_url": null,
-    "contact_email": "security@cloudreach.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cloudreach.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Cloudreach is a London-based cloud services consultancy with a vulnerability disclosure notice.",
-      "id": "Cloudreach adalah konsultan layanan cloud yang berbasis di London, Inggris."
-    }
-  },
-  {
     "id": "gb-co-operative-bank",
     "name": "Co-Operative bank",
     "country_code": "GB",
@@ -2795,8 +2687,8 @@
     }
   },
   {
-    "id": "gb-contensis-com",
-    "name": "contensis.com",
+    "id": "gb-contensis",
+    "name": "Contensis",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://www.contensis.com/security",
@@ -2907,8 +2799,8 @@
     "name": "dssw.co.uk",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.dssw.co.uk/readme/security.html",
-    "policy_url": "https://www.dssw.co.uk/readme/security.html",
+    "official_url": "https://www.dssw.co.uk/readme/security/",
+    "policy_url": "https://www.dssw.co.uk/readme/security/",
     "contact_url": null,
     "contact_email": "support@dssw.co.uk",
     "securitytxt_url": null,
@@ -2943,8 +2835,8 @@
     "name": "easyHotel",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://easyshotel.com/vulnerability-disclosure-policy",
-    "policy_url": "https://easyshotel.com/vulnerability-disclosure-policy",
+    "official_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "security@easyhotel.com",
     "securitytxt_url": "https://easyhotel.com/.well-known/security.txt",
@@ -2980,8 +2872,8 @@
     "name": "Elive",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.elvie.com/security-research-and-responsible-disclosure",
-    "policy_url": "https://www.elvie.com/security-research-and-responsible-disclosure",
+    "official_url": "https://elvie.com/pages/security",
+    "policy_url": "https://elvie.com/pages/security",
     "contact_url": null,
     "contact_email": "security@elvie.com",
     "securitytxt_url": null,
@@ -3045,42 +2937,6 @@
     "notes": {
       "en": "UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified).",
       "id": "Perusahaan media dan hiburan Inggris dengan kebijakan bug bounty dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "gb-gsma",
-    "name": "GSMA",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.gsma.com/security/gsma-coordinated-vulnerability-disclosure-programme/",
-    "policy_url": "https://www.gsma.com/security/gsma-coordinated-vulnerability-disclosure-programme/",
-    "contact_url": null,
-    "contact_email": "security@gsma.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "gsma.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "GSMA is the London-based mobile industry association that runs a coordinated vulnerability disclosure programme.",
-      "id": "GSMA adalah asosiasi industri seluler yang berbasis di London dan menjalankan program pengungkapan kerentanan terkoordinasi."
     }
   },
   {
@@ -3232,8 +3088,8 @@
     "name": "Impero Software",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.imperosoftware.com/fr/reporting-vulnerabilities/",
-    "policy_url": "https://www.imperosoftware.com/fr/reporting-vulnerabilities/",
+    "official_url": "https://www.ativion.com/security",
+    "policy_url": "https://www.ativion.com/security",
     "contact_url": null,
     "contact_email": "security@imperosoftware.com",
     "securitytxt_url": null,
@@ -3264,8 +3120,8 @@
     }
   },
   {
-    "id": "gb-intl-nothing-tech",
-    "name": "intl.nothing.tech",
+    "id": "gb-nothing",
+    "name": "Nothing",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://intl.nothing.tech/pages/vulnerability-report",
@@ -3340,7 +3196,7 @@
     "id": "gb-jisc",
     "name": "Jisc",
     "country_code": "GB",
-    "category": "university",
+    "category": "company",
     "official_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
     "policy_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -3409,114 +3265,6 @@
     }
   },
   {
-    "id": "gb-jumplead",
-    "name": "JumpleAd",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://jumplead.com/about/security",
-    "policy_url": "https://jumplead.com/about/security",
-    "contact_url": "https://jumplead.com/about/security",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "jumplead.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Leicester-based marketing automation provider with a security and disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Penyedia otomasi pemasaran yang berbasis di Leicester dengan halaman keamanan dan pengungkapan."
-    }
-  },
-  {
-    "id": "gb-local-heroes",
-    "name": "Local Heroes",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.localheroes.com/security",
-    "policy_url": "https://www.localheroes.com/security",
-    "contact_url": "https://www.localheroes.com/security",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "localheroes.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Local Heroes is a UK company with a security page for vulnerability reports; listed in diodb as partial safe harbor (unverified).",
-      "id": "Local Heroes adalah perusahaan asal Inggris dengan halaman keamanan untuk pelaporan kerentanan; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "gb-micro-focus",
-    "name": "Micro Focus",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.microfocus.com/support-and-services/report-security/",
-    "policy_url": "https://www.microfocus.com/support-and-services/report-security/",
-    "contact_url": "https://softwaresupport.softwaregrp.com/psrt",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "microfocus.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Micro Focus provides a security reporting channel for vulnerabilities in its enterprise software products.",
-      "id": "Micro Focus menyediakan saluran pelaporan keamanan untuk kerentanan pada produk perangkat lunak perusahaannya."
-    }
-  },
-  {
     "id": "gb-ministry-of-justice",
     "name": "Ministry of Justice",
     "country_code": "GB",
@@ -3553,44 +3301,8 @@
     }
   },
   {
-    "id": "gb-missguided-com",
-    "name": "missguided.com",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.missguided.co.uk/responsible-disclosure",
-    "policy_url": "https://www.missguided.co.uk/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "cybersecurity@missguided.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "missguided.co.uk"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "UK fashion retailer Missguided with a responsible disclosure page.",
-      "id": "Peritel fesyen Inggris Missguided dengan halaman pengungkapan bertanggung jawab."
-    }
-  },
-  {
-    "id": "gb-national-lottery-co-uk",
-    "name": "national-lottery.co.uk",
+    "id": "gb-the-national-lottery",
+    "name": "The National Lottery",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://www.national-lottery.co.uk/security",
@@ -3625,8 +3337,8 @@
     }
   },
   {
-    "id": "gb-ncsc-gov-uk",
-    "name": "ncsc.gov.uk",
+    "id": "gb-ncsc",
+    "name": "NCSC",
     "country_code": "GB",
     "category": "national_government",
     "official_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
@@ -3665,8 +3377,8 @@
     "name": "News UK",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.news.co.uk/responsible-disclosure-policy/",
-    "policy_url": "https://www.news.co.uk/responsible-disclosure-policy/",
+    "official_url": "https://www.news.co.uk/vulnerability-disclosure/",
+    "policy_url": "https://www.news.co.uk/vulnerability-disclosure/",
     "contact_url": null,
     "contact_email": "responsible-disclosure@news.co.uk",
     "securitytxt_url": null,
@@ -3734,8 +3446,8 @@
     }
   },
   {
-    "id": "gb-ofwat-gov-uk",
-    "name": "ofwat.gov.uk",
+    "id": "gb-ofwat",
+    "name": "Ofwat",
     "country_code": "GB",
     "category": "national_government",
     "official_url": "https://www.ofwat.gov.uk/vulnerability-disclosure-policy",
@@ -3770,8 +3482,8 @@
     }
   },
   {
-    "id": "gb-oviva-com",
-    "name": "oviva.com",
+    "id": "gb-oviva",
+    "name": "Oviva",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://oviva.com/uk/en/security/",
@@ -3842,8 +3554,8 @@
     }
   },
   {
-    "id": "gb-pitchero-com",
-    "name": "pitchero.com",
+    "id": "gb-pitchero",
+    "name": "Pitchero",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://www.pitchero.com/security-policy",
@@ -3986,8 +3698,8 @@
     }
   },
   {
-    "id": "gb-smile-co-uk",
-    "name": "smile.co.uk",
+    "id": "gb-smile",
+    "name": "Smile",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
@@ -4022,8 +3734,8 @@
     }
   },
   {
-    "id": "gb-starlingbank-co-uk",
-    "name": "starlingbank.co.uk",
+    "id": "gb-starling-bank",
+    "name": "Starling Bank",
     "country_code": "GB",
     "category": "company",
     "official_url": "https://www.starlingbank.com/security/disclosure/",
@@ -4098,8 +3810,8 @@
     "name": "The Hut Group",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.thg.com/bounty",
-    "policy_url": "https://www.thg.com/bounty",
+    "official_url": "https://www.thg.com/security-issues",
+    "policy_url": "https://www.thg.com/security-issues",
     "contact_url": null,
     "contact_email": "securitybugs@thehutgroup.com",
     "securitytxt_url": null,
@@ -4127,6 +3839,44 @@
     "notes": {
       "en": "British e-commerce group headquartered in Manchester with a bounty page and PGP key.",
       "id": "Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP."
+    }
+  },
+  {
+    "id": "gb-kynekt",
+    "name": "Kynekt",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
+    "policy_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
+    "contact_url": "https://kynekt.id/contact",
+    "contact_email": "security@kynekt.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kynekt.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian technology company Kynekt with a public vulnerability disclosure policy.",
+      "id": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
     }
   }
 ]

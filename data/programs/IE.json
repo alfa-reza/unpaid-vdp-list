@@ -71,41 +71,5 @@
       "en": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",
       "id": "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
     }
-  },
-  {
-    "id": "ie-accenture",
-    "name": "Accenture",
-    "country_code": "IE",
-    "category": "company",
-    "official_url": "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
-    "policy_url": "https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure",
-    "contact_url": "https://accenture.responsibledisclosure.com/hc/en-us/requests/new",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "accenture.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Irish-headquartered professional services firm with a responsible disclosure program. Listed in diodb as full safe harbor (unverified).",
-      "id": "Firma jasa profesional berbasis di Irlandia dengan program pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
   }
 ]

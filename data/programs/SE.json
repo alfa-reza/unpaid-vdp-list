@@ -295,8 +295,8 @@
     }
   },
   {
-    "id": "se-accodeing-com",
-    "name": "accodeing.com",
+    "id": "se-accodeing",
+    "name": "Accodeing",
     "country_code": "SE",
     "category": "company",
     "official_url": "https://accodeing.com/security/policy",
@@ -331,8 +331,8 @@
     }
   },
   {
-    "id": "se-avanza-se",
-    "name": "avanza.se",
+    "id": "se-avanza",
+    "name": "Avanza",
     "country_code": "SE",
     "category": "company",
     "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
@@ -403,8 +403,8 @@
     }
   },
   {
-    "id": "se-egeninsamling-minstoradag-org",
-    "name": "egeninsamling.minstoradag.org",
+    "id": "se-min-stora-dag",
+    "name": "Min Stora Dag",
     "country_code": "SE",
     "category": "company",
     "official_url": "https://intl.betternow.org/security",
@@ -436,43 +436,6 @@
     "notes": {
       "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
       "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
-    }
-  },
-  {
-    "id": "se-einride",
-    "name": "Einride",
-    "country_code": "SE",
-    "category": "company",
-    "official_url": "https://www.einride.tech/vulnerability-disclosure-policy",
-    "policy_url": "https://www.einride.tech/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "security@einride.tech",
-    "securitytxt_url": "https://einride.tech/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt",
-    "domains": [
-      "einride.tech"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Einride is a Swedish electric freight technology company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Einride adalah perusahaan teknologi angkutan listrik Swedia dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
     }
   },
   {
@@ -509,42 +472,6 @@
     "notes": {
       "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "se-securitas",
-    "name": "Securitas",
-    "country_code": "SE",
-    "category": "company",
-    "official_url": "https://www.securitas.com/en/about-us/responsible-disclosure/",
-    "policy_url": "https://www.securitas.com/en/about-us/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "responsible.disclosure@securitas.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "securitas.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Global security services company headquartered in Stockholm, Sweden.",
-      "id": "Perusahaan layanan keamanan global yang berkantor pusat di Stockholm, Swedia."
     }
   }
 ]

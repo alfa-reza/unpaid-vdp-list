@@ -1086,80 +1086,8 @@
     }
   },
   {
-    "id": "fr-alcatel-lucent",
-    "name": "Alcatel Lucent",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://www.al-enterprise.com/en/support/security-advisories",
-    "policy_url": "https://www.al-enterprise.com/en/support/security-advisories",
-    "contact_url": null,
-    "contact_email": "psirt@al-enterprise.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "al-enterprise.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French enterprise networking vendor publishing security advisories and a PSIRT contact.",
-      "id": "Vendor jaringan perusahaan asal Prancis yang menerbitkan saran keamanan dan kontak PSIRT."
-    }
-  },
-  {
-    "id": "fr-dassault-systemes-se-3ds",
-    "name": "Dassault Systemes SE (3DS)",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://www.3ds.com/vulnerability-reporting/",
-    "policy_url": "https://www.3ds.com/vulnerability-reporting/",
-    "contact_url": null,
-    "contact_email": "3ds.information-security@3ds.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "3ds.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French industrial software company with a vulnerability reporting page.",
-      "id": "Perusahaan perangkat lunak industri asal Prancis dengan halaman pelaporan kerentanan."
-    }
-  },
-  {
-    "id": "fr-etsi-org",
-    "name": "etsi.org",
+    "id": "fr-etsi",
+    "name": "ETSI",
     "country_code": "FR",
     "category": "company",
     "official_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
@@ -1194,44 +1122,8 @@
     }
   },
   {
-    "id": "fr-group-renault",
-    "name": "Group Renault",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://group.renault.com/en/vulnerability-disclosure-policy/",
-    "policy_url": "https://group.renault.com/en/vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "alert.cyber-security@renault.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "group.renault.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French multinational automaker with a dedicated vulnerability disclosure policy.",
-      "id": "Produsen mobil multinasional asal Prancis dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "fr-lafabriquedelacite-com",
-    "name": "lafabriquedelacite.com",
+    "id": "fr-la-fabrique-de-la-cite",
+    "name": "La Fabrique de la Cite",
     "country_code": "FR",
     "category": "company",
     "official_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
@@ -1263,114 +1155,6 @@
     "notes": {
       "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
       "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
-    }
-  },
-  {
-    "id": "fr-schneider-electric",
-    "name": "Schneider Electric",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy.jsp",
-    "policy_url": "https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy.jsp",
-    "contact_url": "https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "se.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French industrial automation and energy company with a formal vulnerability disclosure policy.",
-      "id": "Perusahaan otomasi industri dan energi Prancis dengan kebijakan pengungkapan kerentanan resmi."
-    }
-  },
-  {
-    "id": "fr-supersonic-image",
-    "name": "Supersonic Image",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://www.supersonicimagine.com/security",
-    "policy_url": "https://www.supersonicimagine.com/security",
-    "contact_url": null,
-    "contact_email": "security@supersonicimagine.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "supersonicimagine.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French medical imaging company with a security disclosure page.",
-      "id": "Perusahaan pencitraan medis asal Prancis dengan halaman pengungkapan keamanan."
-    }
-  },
-  {
-    "id": "fr-viadeo",
-    "name": "Viadeo",
-    "country_code": "FR",
-    "category": "company",
-    "official_url": "https://www.viadeo.com/en/securite",
-    "policy_url": "https://www.viadeo.com/en/securite",
-    "contact_url": null,
-    "contact_email": "security@viadeo.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "viadeo.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "French professional social network with a security page covering vulnerability reports.",
-      "id": "Jejaring sosial profesional Prancis dengan halaman keamanan yang mencakup laporan kerentanan."
     }
   }
 ]

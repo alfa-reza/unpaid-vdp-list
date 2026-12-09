@@ -369,44 +369,8 @@
     }
   },
   {
-    "id": "no-bankid-com",
-    "name": "bankid.com",
-    "country_code": "NO",
-    "category": "company",
-    "official_url": "https://www.bankid.com/disclosure",
-    "policy_url": "https://www.bankid.com/disclosure",
-    "contact_url": null,
-    "contact_email": "responsible-disclosure@bankid.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bankid.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "BankID is Norway's national electronic identity provider and publishes a dedicated vulnerability disclosure page.",
-      "id": "BankID adalah penyedia identitas elektronik nasional Norwegia yang menerbitkan halaman pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "no-nrk-no",
-    "name": "nrk.no",
+    "id": "no-nrk",
+    "name": "NRK",
     "country_code": "NO",
     "category": "company",
     "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
@@ -445,8 +409,8 @@
     "name": "OSLO BORS",
     "country_code": "NO",
     "category": "company",
-    "official_url": "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
-    "policy_url": "https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure",
+    "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting.",
+    "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting.",
     "contact_url": null,
     "contact_email": "security@oslobors.no",
     "securitytxt_url": null,

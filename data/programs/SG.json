@@ -304,8 +304,8 @@
     }
   },
   {
-    "id": "sg-dbs-com",
-    "name": "dbs.com",
+    "id": "sg-dbs-bank",
+    "name": "DBS Bank",
     "country_code": "SG",
     "category": "company",
     "official_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
@@ -338,42 +338,6 @@
     "notes": {
       "en": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
       "id": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
-    }
-  },
-  {
-    "id": "sg-float",
-    "name": "Float",
-    "country_code": "SG",
-    "category": "company",
-    "official_url": "https://www.float.sg/disclosure",
-    "policy_url": "https://www.float.sg/disclosure",
-    "contact_url": null,
-    "contact_email": "support@float.sg",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "float.sg"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Singapore fintech Float's disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Halaman pengungkapan fintech Float Singapura. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   },
   {
@@ -410,6 +374,43 @@
     "notes": {
       "en": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "sg-redstorm",
+    "name": "RedStorm",
+    "country_code": "SG",
+    "category": "company",
+    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "redstorm.io"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall).",
+      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
     }
   }
 ]

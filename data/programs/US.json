@@ -3103,48 +3103,12 @@
     }
   },
   {
-    "id": "us-18f",
-    "name": "18F",
-    "country_code": "US",
-    "category": "national_government",
-    "official_url": "https://18f.gsa.gov/vulnerability-disclosure-policy/",
-    "policy_url": "https://18f.gsa.gov/vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "tts-vulnerability-reports@gsa.gov",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "18f.gsa.gov"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US government digital services team within the General Services Administration. Listed in diodb as full safe harbor (unverified).",
-      "id": "Tim layanan digital pemerintah AS di bawah General Services Administration."
-    }
-  },
-  {
     "id": "us-abbott",
     "name": "Abbott",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.abbott.com/policies/cybersecurity/cybersecurity-coordinated-product-disclosure.html",
-    "policy_url": "https://www.abbott.com/policies/cybersecurity/cybersecurity-coordinated-product-disclosure.html",
+    "official_url": "https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html",
+    "policy_url": "https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html",
     "contact_url": null,
     "contact_email": "cybersecurity@abbott.com",
     "securitytxt_url": null,
@@ -3215,8 +3179,8 @@
     "name": "Agent Legend",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://agentlegend.com/vulnerability-disclosure-policy/",
-    "policy_url": "https://agentlegend.com/vulnerability-disclosure-policy/",
+    "official_url": "https://help.agentlegend.com/article/94-vulnerability-disclosure-policy",
+    "policy_url": "https://help.agentlegend.com/article/94-vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "security@agentlegend.com",
     "securitytxt_url": null,
@@ -3280,42 +3244,6 @@
     "notes": {
       "en": "US enterprise software vendor for fashion and apparel businesses with a vulnerability response page.",
       "id": "Vendor perangkat lunak perusahaan asal Amerika Serikat untuk bisnis mode dan pakaian dengan halaman respons kerentanan."
-    }
-  },
-  {
-    "id": "us-airmap",
-    "name": "Airmap",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.airmap.com/responsible-disclosure-policy/",
-    "policy_url": "https://www.airmap.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security@airmap.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "airmap.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US drone airspace software company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak ruang udara drone asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -3395,8 +3323,8 @@
     "name": "AMD",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.amd.com/en/corporate/product-security-incident-response-team",
-    "policy_url": "https://www.amd.com/en/corporate/product-security-incident-response-team",
+    "official_url": "https://www.amd.com/en/resources/product-security.html",
+    "policy_url": "https://www.amd.com/en/resources/product-security.html",
     "contact_url": "https://www.amd.com/en/corporate/contact-product-security",
     "contact_email": null,
     "securitytxt_url": null,
@@ -3460,42 +3388,6 @@
     "notes": {
       "en": "US federal agency that maintains military cemeteries and memorials abroad.",
       "id": "Badan federal AS yang mengelola pemakaman dan monumen militer di luar negeri."
-    }
-  },
-  {
-    "id": "us-american-express",
-    "name": "American Express",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.americanexpress.com/us/security-center/cybersecurity.html",
-    "policy_url": "https://www.americanexpress.com/us/security-center/cybersecurity.html",
-    "contact_url": null,
-    "contact_email": "responsible.disclosure@aexp.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "americanexpress.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US financial services company with a responsible disclosure contact and security center.",
-      "id": "Perusahaan jasa keuangan Amerika Serikat dengan kontak pengungkapan bertanggung jawab dan pusat keamanan."
     }
   },
   {
@@ -3607,78 +3499,6 @@
     }
   },
   {
-    "id": "us-appcelerator",
-    "name": "Appcelerator",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.appcelerator.com/responsible-disclosure-of-security-vulnerabilities/",
-    "policy_url": "https://www.appcelerator.com/responsible-disclosure-of-security-vulnerabilities/",
-    "contact_url": null,
-    "contact_email": "appc.support@axway.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "appcelerator.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US mobile development platform headquartered in San Jose, California (now part of Axway), with a responsible disclosure page.",
-      "id": "Platform pengembangan mobile asal AS yang berkantor pusat di San Jose, California (kini bagian dari Axway), dengan halaman pengungkapan bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-appoptics",
-    "name": "Appoptics",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.appoptics.com/security",
-    "policy_url": "https://www.appoptics.com/security",
-    "contact_url": null,
-    "contact_email": "psirt@solarwinds.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "appoptics.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US monitoring SaaS (SolarWinds) headquartered in Austin, Texas, with a security page.",
-      "id": "SaaS pemantauan asal AS (SolarWinds) yang berkantor pusat di Austin, Texas, dengan halaman keamanan."
-    }
-  },
-  {
     "id": "us-aptible",
     "name": "Aptible",
     "country_code": "US",
@@ -3787,48 +3607,12 @@
     }
   },
   {
-    "id": "us-at-t",
-    "name": "AT&T",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://bugbounty.att.com/",
-    "policy_url": "https://bugbounty.att.com/",
-    "contact_url": "https://bugbounty.att.com/bugform.php",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bugbounty.att.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US telecommunications carrier with a dedicated bug bounty portal.",
-      "id": "Operator telekomunikasi asal Amerika Serikat dengan portal bug bounty khusus."
-    }
-  },
-  {
     "id": "us-audere",
     "name": "Audere",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://auderenow.org/security",
-    "policy_url": "https://auderenow.org/security",
+    "official_url": "https://www.auderenow.org/audere-security",
+    "policy_url": "https://www.auderenow.org/audere-security",
     "contact_url": null,
     "contact_email": "security@auderenow.org",
     "securitytxt_url": null,
@@ -3936,8 +3720,8 @@
     "name": "Avanade",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.avanade.com/en/about-avanade/approach/trust-center/responsible-disclosure",
-    "policy_url": "https://www.avanade.com/en/about-avanade/approach/trust-center/responsible-disclosure",
+    "official_url": "https://www.avanade.com/en/about/trust-center/vulnerability-disclosure",
+    "policy_url": "https://www.avanade.com/en/about/trust-center/vulnerability-disclosure",
     "contact_url": null,
     "contact_email": "Res.Disclosure@Avanade.com",
     "securitytxt_url": null,
@@ -4112,42 +3896,6 @@
     }
   },
   {
-    "id": "us-bank-of-america",
-    "name": "Bank of America",
-    "country_code": "US",
-    "category": "passive_channel",
-    "official_url": "https://www.bankofamerica.com/security-center/report-suspicious-communications/",
-    "policy_url": "https://www.bankofamerica.com/security-center/report-suspicious-communications/",
-    "contact_url": null,
-    "contact_email": "security@bankofamerica.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bankofamerica.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US bank headquartered in Charlotte, North Carolina; the linked page is a suspicious communications report form.",
-      "id": "Bank AS yang berkantor pusat di Charlotte, North Carolina; halaman tertaut adalah formulir pelaporan komunikasi mencurigakan."
-    }
-  },
-  {
     "id": "us-basecamp",
     "name": "Basecamp",
     "country_code": "US",
@@ -4296,8 +4044,8 @@
     "name": "Beanstalk",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://support.beanstalkapp.com/article/890-responsible-disclosure-policy",
-    "policy_url": "https://support.beanstalkapp.com/article/890-responsible-disclosure-policy",
+    "official_url": "https://wildbit.wufoo.com/forms/wildbit-security-response/",
+    "policy_url": "https://wildbit.wufoo.com/forms/wildbit-security-response/",
     "contact_url": "https://wildbit.wufoo.com/forms/wildbit-security-response/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -4797,8 +4545,8 @@
     }
   },
   {
-    "id": "us-bloomscape-com",
-    "name": "bloomscape.com",
+    "id": "us-bloomscape",
+    "name": "Bloomscape",
     "country_code": "US",
     "category": "company",
     "official_url": "https://bloomscape.com/.well-known/security-policy.html",
@@ -4981,8 +4729,8 @@
     "name": "Bose",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://global.bose.com/en_us/product_security_vulnerability_response.html",
-    "policy_url": "https://global.bose.com/en_us/product_security_vulnerability_response.html",
+    "official_url": "https://www.bose.com/legal/product-security-vulnerability-response",
+    "policy_url": "https://www.bose.com/legal/product-security-vulnerability-response",
     "contact_url": null,
     "contact_email": "privacyandsecurity@bose.com",
     "securitytxt_url": null,
@@ -5050,7 +4798,7 @@
   },
   {
     "id": "us-card-com",
-    "name": "card.com",
+    "name": "CARD.com",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.card.com/responsible-disclosure-policy",
@@ -5270,8 +5018,8 @@
     "name": "CERT/CC",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://vuls.cert.org/confluence/display/Wiki/Vulnerability+Disclosure+Policy",
-    "policy_url": "https://vuls.cert.org/confluence/display/Wiki/Vulnerability+Disclosure+Policy",
+    "official_url": "https://www.kb.cert.org/vuls/report/",
+    "policy_url": "https://www.kb.cert.org/vuls/report/",
     "contact_url": "https://www.kb.cert.org/vuls/report/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -5446,42 +5194,6 @@
     }
   },
   {
-    "id": "us-clause",
-    "name": "Clause",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://clause.io/security",
-    "policy_url": "https://clause.io/security",
-    "contact_url": null,
-    "contact_email": "security@clause.io",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "clause.io"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Clause is a New York-based contract automation platform with a dedicated security disclosure page.",
-      "id": "Clause adalah platform otomasi kontrak yang berbasis di New York dengan halaman pengungkapan keamanan."
-    }
-  },
-  {
     "id": "us-clean-email",
     "name": "Clean Email",
     "country_code": "US",
@@ -5554,48 +5266,12 @@
     }
   },
   {
-    "id": "us-cnn-store",
-    "name": "CNN Store",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://cnn.zendesk.com/hc/en-us/articles/115005570566-Responsible-Disclosure-of-Security-Vulnerabilities-",
-    "policy_url": "https://cnn.zendesk.com/hc/en-us/articles/115005570566-Responsible-Disclosure-of-Security-Vulnerabilities-",
-    "contact_url": "https://cnn.zendesk.com/hc/en-us/requests/new",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cnn.zendesk.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "CNN Store belongs to the US media company CNN, whose responsible disclosure article is hosted on Zendesk.",
-      "id": "CNN Store adalah bagian dari perusahaan media AS CNN, dan artikel pengungkapan tanggung jawabnya dihosting di Zendesk."
-    }
-  },
-  {
     "id": "us-cnote",
     "name": "CNote",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.mycnote.com/vulnerability-disclosure-program/",
-    "policy_url": "https://www.mycnote.com/vulnerability-disclosure-program/",
+    "official_url": "https://www.mycnote.com/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.mycnote.com/vulnerability-disclosure-policy/",
     "contact_url": null,
     "contact_email": "security@mycnote.com",
     "securitytxt_url": null,
@@ -5659,42 +5335,6 @@
     "notes": {
       "en": "US cybersecurity services firm publishing a dedicated vulnerability disclosure policy.",
       "id": "Perusahaan layanan keamanan siber asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "us-codeweavers-com",
-    "name": "codeweavers.com",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.codeweavers.com/support/wiki/website/security",
-    "policy_url": "https://www.codeweavers.com/support/wiki/website/security",
-    "contact_url": null,
-    "contact_email": "webmaster@codeweavers.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "codeweavers.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "CodeWeavers is a small US software company based in Minnesota with a website security page.",
-      "id": "CodeWeavers adalah perusahaan perangkat lunak kecil asal Amerika Serikat yang berbasis di Minnesota dengan halaman keamanan situs web."
     }
   },
   {
@@ -6026,8 +5666,8 @@
     "name": "Cox.com",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.cox.com/aboutus/policies/cox-security-responsible-disclosure-policy.html",
-    "policy_url": "https://www.cox.com/aboutus/policies/cox-security-responsible-disclosure-policy.html",
+    "official_url": "https://www.cox.com/.well-known/security.txt",
+    "policy_url": "https://www.cox.com/.well-known/security.txt",
     "contact_url": null,
     "contact_email": "securebug@cox.com",
     "securitytxt_url": null,
@@ -6062,8 +5702,8 @@
     "name": "Cruise",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.getcruise.com/security",
-    "policy_url": "https://www.getcruise.com/security",
+    "official_url": "https://www.gm.com/cybersecurity",
+    "policy_url": "https://www.gm.com/cybersecurity",
     "contact_url": null,
     "contact_email": "disclosure@getcruise.com",
     "securitytxt_url": null,
@@ -6094,8 +5734,8 @@
     }
   },
   {
-    "id": "us-defcon-org",
-    "name": "defcon.org",
+    "id": "us-def-con",
+    "name": "DEF CON",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.defcon.org/html/links/dc-policy.html",
@@ -6166,8 +5806,8 @@
     }
   },
   {
-    "id": "us-defiant-com",
-    "name": "defiant.com",
+    "id": "us-defiant",
+    "name": "Defiant",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.defiant.com/security/",
@@ -6311,8 +5951,8 @@
     }
   },
   {
-    "id": "us-dennisbabkin-com",
-    "name": "dennisbabkin.com",
+    "id": "us-dennis-babkin",
+    "name": "Dennis Babkin",
     "country_code": "US",
     "category": "company",
     "official_url": "https://dennisbabkin.com/security/",
@@ -6351,8 +5991,8 @@
     "name": "Dentrix",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.dentrix.com/support/data-security/bug-bounty-program",
-    "policy_url": "https://www.dentrix.com/support/data-security/bug-bounty-program",
+    "official_url": "https://www.dentrix.com/security.txt",
+    "policy_url": "https://www.dentrix.com/security.txt",
     "contact_url": "https://www.dentrix.com/support/data-security/bug-bounty-program",
     "contact_email": null,
     "securitytxt_url": null,
@@ -6387,8 +6027,8 @@
     "name": "Department of Commerce",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.doc.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.doc.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.commerce.gov/vulnerability-disclosure-policy",
+    "policy_url": "https://www.commerce.gov/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -6423,8 +6063,8 @@
     "name": "Department of Education",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.ed.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.ed.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.ed.gov/about/ed-overview/required-notices/vulnerability-disclosure-policy",
+    "policy_url": "https://www.ed.gov/about/ed-overview/required-notices/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "OCIO_VDP@ed.gov",
     "securitytxt_url": null,
@@ -6747,8 +6387,8 @@
     "name": "Department of Transportation",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.dot.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.dot.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.transportation.gov/vulnerability-disclosure-policy",
+    "policy_url": "https://www.transportation.gov/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "DOT-VDP@dot.gov",
     "securitytxt_url": null,
@@ -6783,8 +6423,8 @@
     "name": "Department of Veterans Affairs",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.va.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.va.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.va.gov/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.va.gov/vulnerability-disclosure-policy/",
     "contact_url": null,
     "contact_email": "Vulnerability_Disclosure_Mailbox@va.gov",
     "securitytxt_url": null,
@@ -6815,8 +6455,8 @@
     }
   },
   {
-    "id": "us-director-tjhsst-edu",
-    "name": "director.tjhsst.edu",
+    "id": "us-tjhsst",
+    "name": "TJHSST",
     "country_code": "US",
     "category": "subnational_government",
     "official_url": "https://tjhsst.edu/security/policy.txt",
@@ -6848,42 +6488,6 @@
     "notes": {
       "en": "Thomas Jefferson High School for Science and Technology is a public magnet school in Virginia with a security policy.",
       "id": "Thomas Jefferson High School for Science and Technology adalah sekolah magnet negeri di Virginia dengan kebijakan keamanan."
-    }
-  },
-  {
-    "id": "us-dominion-voting-systems",
-    "name": "Dominion Voting Systems",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.dominionvoting.com/coordinated-vulnerability-disclosure-policy/",
-    "policy_url": "https://www.dominionvoting.com/coordinated-vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security@dominionvoting.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "dominionvoting.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dominion Voting Systems is a US election technology company with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Dominion Voting Systems adalah perusahaan teknologi pemilu Amerika Serikat dengan kebijakan pengungkapan kerentanan terkoordinasi dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
     }
   },
   {
@@ -6995,8 +6599,8 @@
     }
   },
   {
-    "id": "us-ed-voicethread-com",
-    "name": "ed.voicethread.com",
+    "id": "us-voicethread",
+    "name": "VoiceThread",
     "country_code": "US",
     "category": "company",
     "official_url": "https://voicethread.com/howto/category/security-faq/",
@@ -7031,8 +6635,8 @@
     }
   },
   {
-    "id": "us-edas-info",
-    "name": "edas.info",
+    "id": "us-edas",
+    "name": "EDAS",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.edas.info/doc/disclosure.html",
@@ -7107,8 +6711,8 @@
     "name": "Edwards",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.edwards.com/devices/support/product-security",
-    "policy_url": "https://www.edwards.com/devices/support/product-security",
+    "official_url": "https://www.edwards.com/healthcare-professionals/products-services/support/product-security",
+    "policy_url": "https://www.edwards.com/healthcare-professionals/products-services/support/product-security",
     "contact_url": null,
     "contact_email": "product_security@edwards.com",
     "securitytxt_url": null,
@@ -7215,8 +6819,8 @@
     "name": "electroneek.com",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://electroneek.com/disclosure-policy/",
-    "policy_url": "https://electroneek.com/disclosure-policy/",
+    "official_url": "https://electroneek.com/security/",
+    "policy_url": "https://electroneek.com/security/",
     "contact_url": null,
     "contact_email": "care@electroneek.com",
     "securitytxt_url": null,
@@ -7395,8 +6999,8 @@
     "name": "Environmental Protection Agency",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.epa.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.epa.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.epa.gov/privacy/vulnerability-disclosure-policy",
+    "policy_url": "https://www.epa.gov/privacy/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "VSMT@EPA.GOV",
     "securitytxt_url": null,
@@ -7467,8 +7071,8 @@
     "name": "exabeam.com",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.exabeam.com/.well-known/security.txt",
-    "policy_url": "https://www.exabeam.com/.well-known/security.txt",
+    "official_url": "https://www.exabeam.com/responsible-disclosure/",
+    "policy_url": "https://www.exabeam.com/responsible-disclosure/",
     "contact_url": null,
     "contact_email": "vulnerability@exabeam.com",
     "securitytxt_url": null,
@@ -7611,8 +7215,8 @@
     "name": "Farm Credit Administration",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.fca.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.fca.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.fca.gov/required-notices/vulnerability-disclosure-policy",
+    "policy_url": "https://www.fca.gov/required-notices/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "security_vdp@fca.gov",
     "securitytxt_url": null,
@@ -7683,8 +7287,8 @@
     "name": "Farmbot",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://developer.farm.bot/docs/responsible-disclosure-of-security-vulnerabilities",
-    "policy_url": "https://developer.farm.bot/docs/responsible-disclosure-of-security-vulnerabilities",
+    "official_url": "https://developer.farm.bot/v11/Other-Resources/responsible-disclosure-of-security-vulnerabilities.html",
+    "policy_url": "https://developer.farm.bot/v11/Other-Resources/responsible-disclosure-of-security-vulnerabilities.html",
     "contact_url": null,
     "contact_email": "security@farm.bot",
     "securitytxt_url": null,
@@ -8039,8 +7643,8 @@
     }
   },
   {
-    "id": "us-finnie-org",
-    "name": "finnie.org",
+    "id": "us-ryan-finnie",
+    "name": "Ryan Finnie",
     "country_code": "US",
     "category": "open_source",
     "official_url": "https://www.finnie.org/vuln/",
@@ -8111,8 +7715,8 @@
     }
   },
   {
-    "id": "us-forcepoint-com",
-    "name": "forcepoint.com",
+    "id": "us-forcepoint",
+    "name": "Forcepoint",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.forcepoint.com/company/innovation/product-security-report-issue",
@@ -8147,8 +7751,8 @@
     }
   },
   {
-    "id": "us-forums-studentdoctor-net",
-    "name": "forums.studentdoctor.net",
+    "id": "us-student-doctor-network",
+    "name": "Student Doctor Network",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.studentdoctor.net/security-policy/",
@@ -8183,8 +7787,8 @@
     }
   },
   {
-    "id": "us-fotoforensics-com",
-    "name": "fotoforensics.com",
+    "id": "us-fotoforensics",
+    "name": "FotoForensics",
     "country_code": "US",
     "category": "company",
     "official_url": "http://fotoforensics.com/faq.php?show=Security",
@@ -8435,42 +8039,6 @@
     }
   },
   {
-    "id": "us-general-services-administration",
-    "name": "General Services Administration",
-    "country_code": "US",
-    "category": "national_government",
-    "official_url": "https://www.gsa.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.gsa.gov/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "gsa-vulnerability@gsa.gov",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "gsa.gov"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US General Services Administration vulnerability disclosure policy.",
-      "id": "Kebijakan pengungkapan kerentanan Administrasi Layanan Umum AS."
-    }
-  },
-  {
     "id": "us-gigamon",
     "name": "Gigamon",
     "country_code": "US",
@@ -8507,84 +8075,12 @@
     }
   },
   {
-    "id": "us-golden-section-technology",
-    "name": "Golden Section Technology",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.gstdev.com/responsive-disclosure",
-    "policy_url": "https://www.gstdev.com/responsive-disclosure",
-    "contact_url": null,
-    "contact_email": "security@gstdev.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "gstdev.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Houston-based technology consulting firm with a responsive disclosure page.",
-      "id": "Perusahaan konsultan teknologi di Houston, Amerika Serikat, dengan halaman pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "us-harmony",
-    "name": "Harmony",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "http://get.harmonyapp.com/security/",
-    "policy_url": "http://get.harmonyapp.com/security/",
-    "contact_url": null,
-    "contact_email": "security@collectiveidea.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "get.harmonyapp.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US software company behind the Harmony app, with a dedicated security page.",
-      "id": "Perusahaan perangkat lunak asal Amerika Serikat di balik aplikasi Harmony dengan halaman keamanan."
-    }
-  },
-  {
     "id": "us-hart-intercivic",
     "name": "Hart InterCivic",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.hartintercivic.com/wp-content/uploads/HartVulnerabilityDisclosurePolicy_82020.pdf",
-    "policy_url": "https://www.hartintercivic.com/wp-content/uploads/HartVulnerabilityDisclosurePolicy_82020.pdf",
+    "official_url": "https://www.hartintercivic.com/wp-content/uploads/2021/01/HartVulnerabilityDisclosurePolicy_82020.pdf",
+    "policy_url": "https://www.hartintercivic.com/wp-content/uploads/2021/01/HartVulnerabilityDisclosurePolicy_82020.pdf",
     "contact_url": null,
     "contact_email": "security@hartic.com",
     "securitytxt_url": null,
@@ -8651,8 +8147,8 @@
     }
   },
   {
-    "id": "us-hcahealthcare-com",
-    "name": "hcahealthcare.com",
+    "id": "us-hca-healthcare",
+    "name": "HCA Healthcare",
     "country_code": "US",
     "category": "company",
     "official_url": "https://hcahealthcare.com/legal/index.dot#responsible-disclosure",
@@ -8687,44 +8183,8 @@
     }
   },
   {
-    "id": "us-hdms",
-    "name": "HDMS",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www1.hdms.com/responsible-vulnerability-disclosure-policy/",
-    "policy_url": "https://www1.hdms.com/responsible-vulnerability-disclosure-policy/",
-    "contact_url": "https://www1.hdms.com/responsible-vulnerability-disclosure-policy/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "www1.hdms.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Chicago-based healthcare data analytics company with a responsible vulnerability disclosure policy.",
-      "id": "Perusahaan analitik data kesehatan asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "us-hewlett-packard",
-    "name": "Hewlett Packard",
+    "id": "us-hewlett-packard-enterprise",
+    "name": "Hewlett Packard Enterprise",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.hpe.com/us/en/services/security-vulnerability.html",
@@ -8792,78 +8252,6 @@
     "notes": {
       "en": "US identity and access management company with a security center page.",
       "id": "Perusahaan identitas dan akses asal Amerika Serikat dengan halaman pusat keamanan."
-    }
-  },
-  {
-    "id": "us-hiddenlayer",
-    "name": "HiddenLayer",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://hiddenlayer.com/vulnerability-disclosure-policy/",
-    "policy_url": "https://hiddenlayer.com/vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "disclosure@hiddenlayer.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hiddenlayer.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US AI security company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan keamanan AI asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "us-hillrom",
-    "name": "Hillrom",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.hillrom.com/en/responsible-disclosures/",
-    "policy_url": "https://www.hillrom.com/en/responsible-disclosures/",
-    "contact_url": null,
-    "contact_email": "productsecurity@hillrom.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hillrom.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US medical device manufacturer with a responsible disclosure page.",
-      "id": "Produsen perangkat medis asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -9011,78 +8399,6 @@
     }
   },
   {
-    "id": "us-inflectra",
-    "name": "Inflectra",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.inflectra.com/company/responsible-disclosure.aspx",
-    "policy_url": "https://www.inflectra.com/company/responsible-disclosure.aspx",
-    "contact_url": null,
-    "contact_email": "support@inflectra.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "inflectra.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US-based software testing tools vendor with a responsible disclosure page.",
-      "id": "Vendor alat pengujian perangkat lunak yang berbasis di AS dengan halaman pengungkapan bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-infoplus-commerce",
-    "name": "Infoplus Commerce",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.infopluscommerce.com/legal/responsible-disclosure-policy",
-    "policy_url": "https://www.infopluscommerce.com/legal/responsible-disclosure-policy",
-    "contact_url": "https://support.infopluscommerce.com/support/tickets/new",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "infopluscommerce.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US-based ecommerce fulfillment software provider with a responsible disclosure policy.",
-      "id": "Penyedia perangkat lunak pemenuhan ecommerce yang berbasis di AS dengan kebijakan pengungkapan bertanggung jawab."
-    }
-  },
-  {
     "id": "us-innovative-emergency-management",
     "name": "Innovative Emergency Management",
     "country_code": "US",
@@ -9195,8 +8511,8 @@
     "name": "IpSwitch",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.ipswitch.com/vulnerability-disclosure-policy",
-    "policy_url": "https://www.ipswitch.com/vulnerability-disclosure-policy",
+    "official_url": "https://www.progress.com/trust-center/vulnerability-reporting-policy.",
+    "policy_url": "https://www.progress.com/trust-center/vulnerability-reporting-policy.",
     "contact_url": null,
     "contact_email": "security@ipswitch.com",
     "securitytxt_url": null,
@@ -9224,78 +8540,6 @@
     "notes": {
       "en": "IpSwitch is a US enterprise software vendor that publishes a vulnerability disclosure policy.",
       "id": "IpSwitch adalah vendor perangkat lunak perusahaan asal Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "us-iris-automation",
-    "name": "Iris Automation",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.irisonboard.com/responsible-disclosure/",
-    "policy_url": "https://www.irisonboard.com/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@irisonboard.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "irisonboard.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Iris Automation is a US drone safety company with a responsible disclosure page.",
-      "id": "Iris Automation adalah perusahaan keselamatan drone asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-ironcore-labs",
-    "name": "IronCore Labs",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://ironcorelabs.com/trust-center/responsible-disclosure-program",
-    "policy_url": "https://ironcorelabs.com/trust-center/responsible-disclosure-program",
-    "contact_url": "https://docs.google.com/a/ironcorelabs.com/forms/d/e/1FAIpQLSdYRImlBTxBv70H73ytOpjg9Te-CXv5PYxK7RxE1TwWgJwuTg/viewform",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ironcorelabs.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "IronCore Labs is a US encryption software company with a responsible disclosure program. Listed in diodb as partial safe harbor (unverified).",
-      "id": "IronCore Labs adalah perusahaan perangkat lunak enkripsi asal Amerika Serikat dengan program pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   },
   {
@@ -9335,8 +8579,8 @@
     }
   },
   {
-    "id": "us-jcpenny",
-    "name": "JCPenny",
+    "id": "us-jcpenney",
+    "name": "JCPenney",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.jcpenney.com/m/responsible-disclosure-program",
@@ -9404,79 +8648,6 @@
     "notes": {
       "en": "Jefferson Bank is a US community bank with a responsible disclosure page.",
       "id": "Jefferson Bank adalah bank komunitas asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-jerrdan-com",
-    "name": "jerrdan.com",
-    "country_code": "US",
-    "category": "passive_channel",
-    "official_url": "http://jlg.com/.well-known/security.txt",
-    "policy_url": "http://jlg.com/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": "sirt@oshkoshcorp.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "jlg.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "JLG's security.txt provides a passive disclosure channel for Jerr-Dan, an Oshkosh-owned equipment brand based in the United States.",
-      "id": "security.txt JLG menyediakan saluran pengungkapan pasif untuk Jerr-Dan, merek peralatan milik Oshkosh yang berbasis di Amerika Serikat."
-    }
-  },
-  {
-    "id": "us-jet-com",
-    "name": "jet.com",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
-    "policy_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
-    "contact_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
-    "contact_email": null,
-    "securitytxt_url": "https://jet.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "corporate.walmart.com"
-    ],
-    "channels": [
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Jet.com is covered by Walmart's responsible disclosure policy in the United States. Listed in diodb as full safe harbor (unverified).",
-      "id": "Jet.com tercakup dalam kebijakan pengungkapan bertanggung jawab Walmart di Amerika Serikat. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   },
   {
@@ -9696,42 +8867,6 @@
     }
   },
   {
-    "id": "us-mcneiluscompanies-com",
-    "name": "mcneiluscompanies.com",
-    "country_code": "US",
-    "category": "passive_channel",
-    "official_url": "https://www.oshkoshcorp.com/contact/Contacts~CyberSecurity.html",
-    "policy_url": "https://www.oshkoshcorp.com/contact/Contacts~CyberSecurity.html",
-    "contact_url": null,
-    "contact_email": "sirt@oshkoshcorp.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "oshkoshcorp.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Oshkosh's cybersecurity contact page provides a passive disclosure channel for McNeilus, a US-based Oshkosh brand.",
-      "id": "Halaman kontak keamanan siber Oshkosh menyediakan saluran pengungkapan pasif untuk McNeilus, merek Oshkosh yang berbasis di Amerika Serikat."
-    }
-  },
-  {
     "id": "us-medisao",
     "name": "MedISAO",
     "country_code": "US",
@@ -9772,8 +8907,8 @@
     "name": "Meet Fabric",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://meetfabric.com/legal/security-policy",
-    "policy_url": "https://meetfabric.com/legal/security-policy",
+    "official_url": "https://www.gerberlife.com/privacy-legal/fabric-security-policy",
+    "policy_url": "https://www.gerberlife.com/privacy-legal/fabric-security-policy",
     "contact_url": null,
     "contact_email": "security@meetfabric.com",
     "securitytxt_url": null,
@@ -9876,48 +9011,12 @@
     }
   },
   {
-    "id": "us-microstrategy",
-    "name": "MicroStrategy",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.microstrategy.com/us/bug-bounty-program",
-    "policy_url": "https://www.microstrategy.com/us/bug-bounty-program",
-    "contact_url": "https://share.microstrategy.com/filedrop/vulnerabilityreporting",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "microstrategy.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "MicroStrategy runs a bug bounty program for its analytics and business intelligence products.",
-      "id": "MicroStrategy menjalankan program bug bounty untuk produk analitik dan intelijen bisnisnya."
-    }
-  },
-  {
     "id": "us-millennium-challenge-corporation",
     "name": "Millennium Challenge Corporation",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.mcc.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.mcc.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.mcc.gov/resources/doc/vulnerability-disclosure-policy/.",
+    "policy_url": "https://www.mcc.gov/resources/doc/vulnerability-disclosure-policy/.",
     "contact_url": null,
     "contact_email": "vulnerabilitydisclosure@mcc.gov",
     "securitytxt_url": null,
@@ -9952,8 +9051,8 @@
     "name": "Mimosa",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://mimosa.co/legal/vulnerability",
-    "policy_url": "https://mimosa.co/legal/vulnerability",
+    "official_url": "https://mimosa.co/legal/security",
+    "policy_url": "https://mimosa.co/legal/security",
     "contact_url": null,
     "contact_email": "sirt@mimosa.co",
     "securitytxt_url": null,
@@ -9984,44 +9083,8 @@
     }
   },
   {
-    "id": "us-mindstrong-com",
-    "name": "mindstrong.com",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.mindstronghealth.com/security-policy.html",
-    "policy_url": "https://www.mindstronghealth.com/security-policy.html",
-    "contact_url": null,
-    "contact_email": "security@mindstronghealth.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mindstronghealth.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US digital mental health company with a dedicated security policy page.",
-      "id": "Perusahaan kesehatan mental digital asal AS dengan halaman kebijakan keamanan khusus."
-    }
-  },
-  {
-    "id": "us-mlaify-io",
-    "name": "mlaify.io",
+    "id": "us-mlaify",
+    "name": "MLAify",
     "country_code": "US",
     "category": "company",
     "official_url": "https://mlaify.io/security",
@@ -10097,8 +9160,8 @@
     "name": "Motorola",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.motorola.com/us/legal/security-vulnerability",
-    "policy_url": "https://www.motorola.com/us/legal/security-vulnerability",
+    "official_url": "https://en-us.support.motorola.com/app/answers/detail/a_id/176855/~/vulnerability-disclosure-policy",
+    "policy_url": "https://en-us.support.motorola.com/app/answers/detail/a_id/176855/~/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": "security@motorola.com",
     "securitytxt_url": null,
@@ -10129,8 +9192,8 @@
     }
   },
   {
-    "id": "us-nachi-org",
-    "name": "nachi.org",
+    "id": "us-internachi",
+    "name": "InterNACHI",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.nachi.org/bug-bounty",
@@ -10162,42 +9225,6 @@
     "notes": {
       "en": "US home inspector association running a bug bounty program on its own website.",
       "id": "Asosiasi inspektur rumah asal AS yang menjalankan program bug bounty di situsnya sendiri."
-    }
-  },
-  {
-    "id": "us-national-aeronautics-and-space-administration",
-    "name": "National Aeronautics and Space Administration",
-    "country_code": "US",
-    "category": "national_government",
-    "official_url": "https://www.nasa.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.nasa.gov/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nasa.gov"
-    ],
-    "channels": [
-      "other"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "NASA, the US space agency, publishes a vulnerability disclosure policy for nasa.gov.",
-      "id": "NASA, badan antariksa Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk nasa.gov."
     }
   },
   {
@@ -10241,8 +9268,8 @@
     "name": "National Capital Planning Commission",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.ncpc.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.ncpc.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.ncpc.gov/policies/vdp/.",
+    "policy_url": "https://www.ncpc.gov/policies/vdp/.",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -10270,42 +9297,6 @@
     "notes": {
       "en": "The US National Capital Planning Commission publishes a vulnerability disclosure policy for ncpc.gov.",
       "id": "Komisi Perencanaan Ibu Kota Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk ncpc.gov."
-    }
-  },
-  {
-    "id": "us-national-credit-union-administration",
-    "name": "National Credit Union Administration",
-    "country_code": "US",
-    "category": "national_government",
-    "official_url": "https://www.ncua.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.ncua.gov/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ncua.gov"
-    ],
-    "channels": [
-      "other"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The National Credit Union Administration, a US federal regulator, publishes a vulnerability disclosure policy for ncua.gov. Listed in diodb as full safe harbor (unverified).",
-      "id": "Administrasi Credit Union Nasional, regulator federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk ncua.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   },
   {
@@ -10457,8 +9448,8 @@
     "name": "NDS Systems",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.cyncsoftware.com/responsible-disclosure-policy.php",
-    "policy_url": "https://www.cyncsoftware.com/responsible-disclosure-policy.php",
+    "official_url": "https://www.cyncsoftware.com/responsible-disclosure-policy",
+    "policy_url": "https://www.cyncsoftware.com/responsible-disclosure-policy",
     "contact_url": null,
     "contact_email": "responsibledisclosure@cyncsoftware.com",
     "securitytxt_url": null,
@@ -10489,48 +9480,12 @@
     }
   },
   {
-    "id": "us-needabreak",
-    "name": "Needabreak",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://needabreak.com/responsible-disclosure-policy/",
-    "policy_url": "https://needabreak.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "responsibledisclosure@choicehotels.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "needabreak.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Needabreak, operated by Choice Hotels, publishes a responsible disclosure policy for security researchers.",
-      "id": "Needabreak, yang dioperasikan oleh Choice Hotels, menerbitkan kebijakan pengungkapan yang bertanggung jawab bagi peneliti keamanan."
-    }
-  },
-  {
     "id": "us-netapp",
     "name": "Netapp",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://security.netapp.com/contact/",
-    "policy_url": "https://security.netapp.com/contact/",
+    "official_url": "https://security.netapp.com/policy/",
+    "policy_url": "https://security.netapp.com/policy/",
     "contact_url": null,
     "contact_email": "security-alert@netapp.com",
     "securitytxt_url": null,
@@ -10561,8 +9516,8 @@
     }
   },
   {
-    "id": "us-netgate-com",
-    "name": "netgate.com",
+    "id": "us-netgate",
+    "name": "Netgate",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.netgate.com/security/index.html",
@@ -10597,84 +9552,12 @@
     }
   },
   {
-    "id": "us-new-leaf",
-    "name": "New Leaf",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.newleaf.com/responsible-disclosure-policy/",
-    "policy_url": "https://www.newleaf.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "itsecurity@newseasonsmarket.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "newleaf.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "New Leaf Community Markets publishes a responsible disclosure policy for reporting security issues.",
-      "id": "New Leaf Community Markets menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk pelaporan masalah keamanan."
-    }
-  },
-  {
-    "id": "us-new-seasons-market",
-    "name": "New Seasons Market",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.newseasonsmarket.com/responsible-disclosure-policy/",
-    "policy_url": "https://www.newseasonsmarket.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "itsecurity@newseasonsmarket.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "newseasonsmarket.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US regional grocery chain with a responsible disclosure policy for security researchers.",
-      "id": "Jaringan toko kelontong regional di Amerika Serikat yang memiliki kebijakan pengungkapan bertanggung jawab bagi peneliti keamanan."
-    }
-  },
-  {
     "id": "us-new-york-times-company",
     "name": "New York Times Company",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://help.nytimes.com/hc/en-us/articles/360051392052-Vulnerability-Disclosure-Policy",
-    "policy_url": "https://help.nytimes.com/hc/en-us/articles/360051392052-Vulnerability-Disclosure-Policy",
+    "official_url": "https://nytimes.responsibledisclosure.com/hc/en-us",
+    "policy_url": "https://nytimes.responsibledisclosure.com/hc/en-us",
     "contact_url": "https://help.nytimes.com/hc/en-us/articles/360051392052-Vulnerability-Disclosure-Policy",
     "contact_email": null,
     "securitytxt_url": null,
@@ -10709,8 +9592,8 @@
     "name": "Nexcess",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.nexcess.net/policies/nexcess-bug-bounty/",
-    "policy_url": "https://www.nexcess.net/policies/nexcess-bug-bounty/",
+    "official_url": "https://www.nexcess.com/policies/bug-bounty-program/.",
+    "policy_url": "https://www.nexcess.com/policies/bug-bounty-program/.",
     "contact_url": null,
     "contact_email": "bugbounty@liquidweb.com",
     "securitytxt_url": null,
@@ -10777,42 +9660,6 @@
     }
   },
   {
-    "id": "us-nitro",
-    "name": "Nitro",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.gonitro.com/nps/security/updates#vulnerability-bug-bounty-policy",
-    "policy_url": "https://www.gonitro.com/nps/security/updates#vulnerability-bug-bounty-policy",
-    "contact_url": null,
-    "contact_email": "security@gonitro.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "gonitro.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US document productivity software company with a vulnerability bug bounty policy.",
-      "id": "Perusahaan perangkat lunak produktivitas dokumen asal Amerika Serikat dengan kebijakan bug bounty kerentanan."
-    }
-  },
-  {
     "id": "us-northwestern-mutual",
     "name": "Northwestern Mutual",
     "country_code": "US",
@@ -10846,42 +9693,6 @@
     "notes": {
       "en": "US financial services and insurance company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "Perusahaan jasa keuangan dan asuransi Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab. Terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-nowsecure",
-    "name": "Nowsecure",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.nowsecure.com/company/responsible-disclosure-policy/",
-    "policy_url": "https://www.nowsecure.com/company/responsible-disclosure-policy/",
-    "contact_url": "https://www.nowsecure.com/contact/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nowsecure.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US mobile security company with a responsible disclosure policy.",
-      "id": "Perusahaan keamanan seluler Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab."
     }
   },
   {
@@ -10954,42 +9765,6 @@
     "notes": {
       "en": "The US Nuclear Waste Technical Review Board publishes a vulnerability disclosure policy for nwtrb.gov. Listed in diodb as full safe harbor (unverified).",
       "id": "Dewan Peninjau Teknis Limbah Nuklir Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nwtrb.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-nutshell",
-    "name": "Nutshell",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.nutshell.com/security/",
-    "policy_url": "https://www.nutshell.com/security/",
-    "contact_url": null,
-    "contact_email": "security@nutshell.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nutshell.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US CRM software company with a security page and a vulnerability contact.",
-      "id": "Perusahaan perangkat lunak CRM Amerika Serikat dengan halaman keamanan dan kontak kerentanan."
     }
   },
   {
@@ -11173,42 +9948,6 @@
     }
   },
   {
-    "id": "us-omnipod",
-    "name": "Omnipod",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.myomnipod.com/Coordinated-Disclosure-Process",
-    "policy_url": "https://www.myomnipod.com/Coordinated-Disclosure-Process",
-    "contact_url": "https://www.myomnipod.com/Coordinated-Disclosure-Process",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "myomnipod.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US-based insulin pump maker Insulet operating the Omnipod coordinated disclosure program.",
-      "id": "Perusahaan pompa insulin Insulet yang berbasis di Amerika Serikat dan mengelola program pengungkapan terkoordinasi Omnipod."
-    }
-  },
-  {
     "id": "us-optum",
     "name": "Optum",
     "country_code": "US",
@@ -11317,48 +10056,12 @@
     }
   },
   {
-    "id": "us-palantir",
-    "name": "Palantir",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.palantir.com/responsible-disclosure/",
-    "policy_url": "https://www.palantir.com/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "cirt@palantir.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "palantir.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Palantir, a US data analytics company headquartered in Denver, runs this responsible disclosure program with a bounty.",
-      "id": "Palantir, perusahaan analitik data AS yang berbasis di Denver, menjalankan program pengungkapan bertanggung jawab ini dengan hadiah."
-    }
-  },
-  {
     "id": "us-palo-alto-networks",
     "name": "Palo Alto Networks",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://securityadvisories.paloaltonetworks.com/Report",
-    "policy_url": "https://securityadvisories.paloaltonetworks.com/Report",
+    "official_url": "https://www.paloaltonetworks.com/security-disclosure",
+    "policy_url": "https://www.paloaltonetworks.com/security-disclosure",
     "contact_url": "https://paloaltoneworks.responsibledisclosure.com/hc/en-us/requests/new",
     "contact_email": "psirt@paloaltonetworks.com",
     "securitytxt_url": null,
@@ -11394,8 +10097,8 @@
     "name": "parkhub.com",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://parkhub.com/policy.txt",
-    "policy_url": "https://parkhub.com/policy.txt",
+    "official_url": "https://uploads.justpark.com/documents/vulnerability-disclosure-policy.pdf",
+    "policy_url": "https://uploads.justpark.com/documents/vulnerability-disclosure-policy.pdf",
     "contact_url": null,
     "contact_email": "devops@parkhub.com",
     "securitytxt_url": null,
@@ -11426,44 +10129,8 @@
     }
   },
   {
-    "id": "us-particle",
-    "name": "Particle",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.particle.io/legal/responsible-disclosure/",
-    "policy_url": "https://www.particle.io/legal/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@particle.io",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "particle.io"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Particle, a US IoT platform company headquartered in San Francisco, publishes this responsible disclosure policy.",
-      "id": "Particle, perusahaan platform IoT AS yang berbasis di San Francisco, menerbitkan kebijakan pengungkapan bertanggung jawab ini."
-    }
-  },
-  {
-    "id": "us-patrocinium-com",
-    "name": "patrocinium.com",
+    "id": "us-patrocinium",
+    "name": "Patrocinium",
     "country_code": "US",
     "category": "company",
     "official_url": "https://security.patrocinium.com/",
@@ -11498,48 +10165,12 @@
     }
   },
   {
-    "id": "us-patron-technology",
-    "name": "Patron Technology",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.patrontechnology.com/security-vulnerability-program",
-    "policy_url": "https://www.patrontechnology.com/security-vulnerability-program",
-    "contact_url": null,
-    "contact_email": "security@patrontechnology.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "patrontechnology.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Patron Technology is a US event-technology company publishing a security vulnerability program.",
-      "id": "Patron Technology adalah perusahaan teknologi acara asal Amerika Serikat yang menerbitkan program kerentanan keamanan."
-    }
-  },
-  {
     "id": "us-peace-corps",
     "name": "Peace Corps",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.peacecorps.gov/vulnerability-disclosure-policy/",
-    "policy_url": "https://www.peacecorps.gov/vulnerability-disclosure-policy/",
+    "official_url": "https://www.peacecorps.gov/about-the-agency/policies-and-publications/vulnerability-disclosure-policy/.",
+    "policy_url": "https://www.peacecorps.gov/about-the-agency/policies-and-publications/vulnerability-disclosure-policy/.",
     "contact_url": null,
     "contact_email": "soc2@peacecorps.gov",
     "securitytxt_url": null,
@@ -11567,42 +10198,6 @@
     "notes": {
       "en": "The Peace Corps, a US federal agency, publishes a vulnerability disclosure policy for peacecorps.gov. Listed in diodb as full safe harbor (unverified).",
       "id": "Peace Corps, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk peacecorps.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-pellustro",
-    "name": "Pellustro",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://pellustro.com/responsible-disclosure-policy/",
-    "policy_url": "https://pellustro.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security.pellustro@element-22.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pellustro.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Pellustro appears to be a US software company with a responsible disclosure policy.",
-      "id": "Pellustro tampaknya perusahaan perangkat lunak asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -11639,42 +10234,6 @@
     "notes": {
       "en": "The Pension Benefit Guaranty Corporation, a US federal corporation, publishes a vulnerability disclosure policy for pbgc.gov. Listed in diodb as full safe harbor (unverified).",
       "id": "Pension Benefit Guaranty Corporation, korporasi federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk pbgc.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-phdata",
-    "name": "phData",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.phdata.io/bug-bounty-program/",
-    "policy_url": "https://www.phdata.io/bug-bounty-program/",
-    "contact_url": null,
-    "contact_email": "security@phdata.io",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "phdata.io"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US data and AI consultancy publishing a bug bounty program page.",
-      "id": "Konsultan data dan AI asal Amerika Serikat yang menerbitkan halaman program bug bounty."
     }
   },
   {
@@ -11786,42 +10345,6 @@
     }
   },
   {
-    "id": "us-ptc",
-    "name": "PTC",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.ptc.com/en/documents/security/coordinated-vulnerability-disclosure",
-    "policy_url": "https://www.ptc.com/en/documents/security/coordinated-vulnerability-disclosure",
-    "contact_url": null,
-    "contact_email": "cvd@ptc.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ptc.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "PTC, a US industrial software company headquartered in Boston, publishes this coordinated vulnerability disclosure policy.",
-      "id": "PTC, perusahaan perangkat lunak industri AS yang berbasis di Boston, menerbitkan kebijakan pengungkapan kerentanan terkoordinasi ini."
-    }
-  },
-  {
     "id": "us-qualcomm",
     "name": "Qualcomm",
     "country_code": "US",
@@ -11858,42 +10381,6 @@
     "notes": {
       "en": "US semiconductor company with a product security bug reporting page.",
       "id": "Perusahaan semikonduktor asal Amerika Serikat dengan halaman pelaporan bug keamanan produk."
-    }
-  },
-  {
-    "id": "us-quest",
-    "name": "Quest",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://support.quest.com/contact-us/report-security-vulnerability",
-    "policy_url": "https://support.quest.com/contact-us/report-security-vulnerability",
-    "contact_url": "https://support.quest.com/contact-us/report-security-vulnerability",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "support.quest.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US enterprise software vendor with a security vulnerability reporting page.",
-      "id": "Vendor perangkat lunak enterprise asal Amerika Serikat dengan halaman pelaporan kerentanan keamanan."
     }
   },
   {
@@ -12113,44 +10600,8 @@
     }
   },
   {
-    "id": "us-secondstreet",
-    "name": "SecondStreet",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.secondstreet.com/product-security-responsible-disclosure-policy",
-    "policy_url": "https://www.secondstreet.com/product-security-responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "vulnerability@secondstreet.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "secondstreet.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US-based marketing software company with a dedicated responsible disclosure policy.",
-      "id": "Perusahaan perangkat lunak pemasaran asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-security-berkeley-edu",
-    "name": "security.berkeley.edu",
+    "id": "us-uc-berkeley",
+    "name": "UC Berkeley",
     "country_code": "US",
     "category": "university",
     "official_url": "https://security.berkeley.edu/quick-links/report-security-vulnerability",
@@ -12190,8 +10641,8 @@
     "name": "Security Innovation",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.securityinnovation.com/about/security/",
-    "policy_url": "https://www.securityinnovation.com/about/security/",
+    "official_url": "https://hackerone.com/security_innovation",
+    "policy_url": "https://hackerone.com/security_innovation",
     "contact_url": null,
     "contact_email": "security@securityinnovation.com",
     "securitytxt_url": null,
@@ -12255,42 +10706,6 @@
     "notes": {
       "en": "The US Selective Service System publishes a vulnerability disclosure policy for sss.gov. Listed in diodb as full safe harbor (unverified).",
       "id": "Sistem Dinas Selektif Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk sss.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-sense",
-    "name": "Sense",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://sense.com/vulnerability.html",
-    "policy_url": "https://sense.com/vulnerability.html",
-    "contact_url": null,
-    "contact_email": "vulnerability@sense.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "sense.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US energy analytics company headquartered in Cambridge, Massachusetts. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan analitik energi asal Amerika Serikat yang berkantor pusat di Cambridge, Massachusetts. Tercatat di diodb sebagai safe harbor sebagian (belum terverifikasi)."
     }
   },
   {
@@ -12366,42 +10781,6 @@
     }
   },
   {
-    "id": "us-simple",
-    "name": "Simple",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.simple.com/policies/security",
-    "policy_url": "https://www.simple.com/policies/security",
-    "contact_url": null,
-    "contact_email": "security@simple.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "simple.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US online bank headquartered in Portland, Oregon, with a security disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Bank online Amerika Serikat yang berkantor pusat di Portland, Oregon, dengan kebijakan pengungkapan keamanan; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
     "id": "us-skylight-digital",
     "name": "Skylight Digital",
     "country_code": "US",
@@ -12442,8 +10821,8 @@
     "name": "Small Business Administration",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.sba.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.sba.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/.",
+    "policy_url": "https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/.",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -12471,42 +10850,6 @@
     "notes": {
       "en": "US Small Business Administration vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Kebijakan pengungkapan kerentanan Small Business Administration AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "us-smiths-medical",
-    "name": "Smiths Medical",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.smiths-medical.com/company-information/smiths-medical-coordinated-disclosure-statement",
-    "policy_url": "https://www.smiths-medical.com/company-information/smiths-medical-coordinated-disclosure-statement",
-    "contact_url": null,
-    "contact_email": "cybersecurityincidents@smiths-medical.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "smiths-medical.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Medical device manufacturer with a coordinated disclosure statement for security researchers.",
-      "id": "Produsen perangkat medis Amerika Serikat dengan pernyataan pengungkapan terkoordinasi bagi peneliti keamanan."
     }
   },
   {
@@ -12546,44 +10889,8 @@
     }
   },
   {
-    "id": "us-sourcible",
-    "name": "Sourcible",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.sourcible.com/vdp",
-    "policy_url": "https://www.sourcible.com/vdp",
-    "contact_url": null,
-    "contact_email": "support@sourcible.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "sourcible.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US-based B2B SaaS vendor with a dedicated VDP page.",
-      "id": "Vendor SaaS B2B asal Amerika Serikat dengan halaman VDP khusus."
-    }
-  },
-  {
-    "id": "us-southwest-com",
-    "name": "southwest.com",
+    "id": "us-southwest-airlines",
+    "name": "Southwest Airlines",
     "country_code": "US",
     "category": "company",
     "official_url": "https://www.southwest.com/security-researchers.txt",
@@ -12615,42 +10922,6 @@
     "notes": {
       "en": "US airline publishing a security researchers policy file.",
       "id": "Maskapai penerbangan Amerika Serikat dengan berkas kebijakan peneliti keamanan."
-    }
-  },
-  {
-    "id": "us-sphero",
-    "name": "Sphero",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://support.sphero.com/article/5drs94lhk5-vulnerability-disclosure-program",
-    "policy_url": "https://support.sphero.com/article/5drs94lhk5-vulnerability-disclosure-program",
-    "contact_url": null,
-    "contact_email": "security@sphero.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "support.sphero.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US robotics company with a dedicated vulnerability disclosure article.",
-      "id": "Perusahaan robotika asal Amerika Serikat dengan artikel pengungkapan kerentanan khusus."
     }
   },
   {
@@ -12730,8 +11001,8 @@
     "name": "Stanley Black & Decker",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.stanleyblackanddecker.com/security",
-    "policy_url": "https://www.stanleyblackanddecker.com/security",
+    "official_url": "https://www.stanleyblackanddecker.com/about/contact/vulnerability-disclosure-policy.",
+    "policy_url": "https://www.stanleyblackanddecker.com/about/contact/vulnerability-disclosure-policy.",
     "contact_url": "https://www.stanleyblackanddecker.com/security",
     "contact_email": null,
     "securitytxt_url": null,
@@ -12795,42 +11066,6 @@
     "notes": {
       "en": "US insurance company publishing a vulnerability disclosure policy on its security page.",
       "id": "Perusahaan asuransi Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan di halaman keamanannya."
-    }
-  },
-  {
-    "id": "us-strala",
-    "name": "Strala",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.strala.com/responsible-disclosure",
-    "policy_url": "https://www.strala.com/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@strala.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "strala.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US claims-handling company with a responsible disclosure page.",
-      "id": "Perusahaan penanganan klaim asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -12948,8 +11183,8 @@
     "name": "TD Ameritrade",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.tdameritrade.com/security/security-vulnerability.page",
-    "policy_url": "https://www.tdameritrade.com/security/security-vulnerability.page",
+    "official_url": "https://www.schwab.com/schwabsafe/report-a-vulnerability",
+    "policy_url": "https://www.schwab.com/schwabsafe/report-a-vulnerability",
     "contact_url": null,
     "contact_email": "sirt@tdameritrade.com",
     "securitytxt_url": null,
@@ -12977,42 +11212,6 @@
     "notes": {
       "en": "US brokerage with a security vulnerability reporting page.",
       "id": "Perusahaan pialang Amerika Serikat dengan halaman pelaporan kerentanan keamanan."
-    }
-  },
-  {
-    "id": "us-techsmith",
-    "name": "TechSmith",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.techsmith.com/security.html",
-    "policy_url": "https://www.techsmith.com/security.html",
-    "contact_url": "https://www.techsmith.com/security.html",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "techsmith.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US software company behind Snagit and Camtasia with a security page for vulnerability reports.",
-      "id": "Perusahaan perangkat lunak AS di balik Snagit dan Camtasia dengan halaman keamanan untuk laporan kerentanan."
     }
   },
   {
@@ -13056,8 +11255,8 @@
     "name": "Thinkful",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.thinkful.com/responsible-disclosure/",
-    "policy_url": "https://www.thinkful.com/responsible-disclosure/",
+    "official_url": "https://hackerone.com/chegg",
+    "policy_url": "https://hackerone.com/chegg",
     "contact_url": null,
     "contact_email": "responsible-disclosure@thinkful.com",
     "securitytxt_url": null,
@@ -13232,8 +11431,8 @@
     }
   },
   {
-    "id": "us-ubiquiti-aside-program-to-the-current-at-hackerone",
-    "name": "Ubiquiti - Aside program to the current at HackerOne",
+    "id": "us-ubiquiti",
+    "name": "Ubiquiti",
     "country_code": "US",
     "category": "company",
     "official_url": "https://ui.com/security/",
@@ -13272,8 +11471,8 @@
     "name": "Unisyn Voting Solutions",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://unisynvoting.com/wp-content/uploads/2020/08/Unisyn-Vulnerability-Disclosure_Policy_V-1.0_8.14.2020.pdf",
-    "policy_url": "https://unisynvoting.com/wp-content/uploads/2020/08/Unisyn-Vulnerability-Disclosure_Policy_V-1.0_8.14.2020.pdf",
+    "official_url": "https://www.unisynvoting.com/_files/ugd/e8d308_92bf5f1edf6e48f4b8963cbd086723a0.pdf",
+    "policy_url": "https://www.unisynvoting.com/_files/ugd/e8d308_92bf5f1edf6e48f4b8963cbd086723a0.pdf",
     "contact_url": null,
     "contact_email": "security@unisynvoting.com",
     "securitytxt_url": null,
@@ -13308,8 +11507,8 @@
     "name": "United States Access Board",
     "country_code": "US",
     "category": "national_government",
-    "official_url": "https://www.access-board.gov/vulnerability-disclosure-policy",
-    "policy_url": "https://www.access-board.gov/vulnerability-disclosure-policy",
+    "official_url": "https://www.access-board.gov/about/vulnerability-disclosure-policy/.",
+    "policy_url": "https://www.access-board.gov/about/vulnerability-disclosure-policy/.",
     "contact_url": null,
     "contact_email": "itsupport@access-board.gov",
     "securitytxt_url": null,
@@ -13484,42 +11683,6 @@
     }
   },
   {
-    "id": "us-vice",
-    "name": "VICE",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.vice.com/en_us/page/vice-responsible-disclosure-policy",
-    "policy_url": "https://www.vice.com/en_us/page/vice-responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "infosec@vice.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "vice.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US media company with a responsible disclosure policy.",
-      "id": "Perusahaan media AS dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
     "id": "us-wagwalking",
     "name": "Wagwalking",
     "country_code": "US",
@@ -13553,42 +11716,6 @@
     "notes": {
       "en": "US pet services marketplace with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Marketplace layanan hewan peliharaan asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "us-wearsafe",
-    "name": "Wearsafe",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://wearsafe.com/wearsafe-vulnerability-disclosure-policy/",
-    "policy_url": "https://wearsafe.com/wearsafe-vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security@wearsafe.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "wearsafe.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "US personal safety wearable company with a vulnerability disclosure policy.",
-      "id": "Perusahaan perangkat keselamatan pribadi asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
     }
   },
   {
@@ -13632,8 +11759,8 @@
     "name": "Western Digital",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.westerndigital.com/support/productsecurity",
-    "policy_url": "https://www.westerndigital.com/support/productsecurity",
+    "official_url": "https://www.westerndigital.com/support/product-security/vulnerability-disclosure-policy.",
+    "policy_url": "https://www.westerndigital.com/support/product-security/vulnerability-disclosure-policy.",
     "contact_url": null,
     "contact_email": "PSIRT@wdc.com",
     "securitytxt_url": null,
@@ -13700,48 +11827,12 @@
     }
   },
   {
-    "id": "us-zaplabs",
-    "name": "Zaplabs",
-    "country_code": "US",
-    "category": "company",
-    "official_url": "https://www.zaplabs.com/docs/Security%20Vulnerability%20Disclosure%20Program.pdf",
-    "policy_url": "https://www.zaplabs.com/docs/Security%20Vulnerability%20Disclosure%20Program.pdf",
-    "contact_url": null,
-    "contact_email": "information.security@realogy.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "zaplabs.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Zaplabs is a US real estate technology company that publishes a security vulnerability disclosure program.",
-      "id": "Zaplabs adalah perusahaan teknologi properti Amerika Serikat yang menerbitkan program pengungkapan kerentanan keamanan."
-    }
-  },
-  {
     "id": "us-zelle",
     "name": "Zelle",
     "country_code": "US",
     "category": "company",
-    "official_url": "https://www.zellepay.com/responsible-disclosure-program",
-    "policy_url": "https://www.zellepay.com/responsible-disclosure-program",
+    "official_url": "https://www.zelle.com/security",
+    "policy_url": "https://www.zelle.com/security",
     "contact_url": null,
     "contact_email": "bugbounty@earlywarning.com",
     "securitytxt_url": null,

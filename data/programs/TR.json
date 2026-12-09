@@ -444,41 +444,5 @@
       "en": "municipal asset contact",
       "id": "kontak aset pemkot"
     }
-  },
-  {
-    "id": "tr-letgo",
-    "name": "Letgo",
-    "country_code": "TR",
-    "category": "company",
-    "official_url": "https://we.letgo.com/responsible-disclosure-policy",
-    "policy_url": "https://we.letgo.com/responsible-disclosure-policy",
-    "contact_url": "https://we.letgo.com/responsible-disclosure-policy",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "we.letgo.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Turkish second-hand marketplace headquartered in Istanbul.",
-      "id": "Marketplace barang bekas asal Turki yang berkantor pusat di Istanbul."
-    }
   }
 ]

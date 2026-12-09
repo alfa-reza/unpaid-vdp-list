@@ -442,42 +442,6 @@
     }
   },
   {
-    "id": "ch-abb",
-    "name": "ABB",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://www.abb.com/cybersecurity",
-    "policy_url": "https://www.abb.com/cybersecurity",
-    "contact_url": null,
-    "contact_email": "cybersecurity@ch.abb.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "abb.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swiss industrial technology group with a cybersecurity page and vulnerability reporting contact.",
-      "id": "Grup teknologi industri asal Swiss dengan halaman keamanan siber untuk laporan kerentanan."
-    }
-  },
-  {
     "id": "ch-authress",
     "name": "Authress",
     "country_code": "CH",
@@ -587,120 +551,12 @@
     }
   },
   {
-    "id": "ch-logitech",
-    "name": "Logitech",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html",
-    "policy_url": "https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html",
-    "contact_url": "https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "logitech.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Logitech is a Swiss hardware company with a security vulnerability reporting page.",
-      "id": "Logitech adalah perusahaan perangkat keras asal Swiss dengan halaman pelaporan kerentanan keamanan."
-    }
-  },
-  {
-    "id": "ch-novocure",
-    "name": "Novocure",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://www.novocure.com/novocure-vulnerability-disclosure-process/",
-    "policy_url": "https://www.novocure.com/novocure-vulnerability-disclosure-process/",
-    "contact_url": null,
-    "contact_email": "security@novocure.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "novocure.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swiss-headquartered oncology medical device company with a vulnerability disclosure process.",
-      "id": "Perusahaan perangkat medis onkologi yang berkantor pusat di Swiss dengan proses pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "ch-shift-crypto",
-    "name": "Shift Crypto",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://shiftcrypto.ch/policies/bug-bounty-policy/",
-    "policy_url": "https://shiftcrypto.ch/policies/bug-bounty-policy/",
-    "contact_url": null,
-    "contact_email": "security@shiftcrypto.ch",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "shiftcrypto.ch"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swiss Bitcoin hardware wallet maker with a published bug bounty policy.",
-      "id": "Produsen dompet perangkat keras Bitcoin asal Swiss dengan kebijakan bug bounty yang dipublikasikan."
-    }
-  },
-  {
     "id": "ch-swiss-national-cyber-security-center-ncsc-ch",
     "name": "Swiss National Cyber Security Center (NCSC.ch)",
     "country_code": "CH",
     "category": "national_government",
-    "official_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
-    "policy_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
+    "official_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability.",
+    "policy_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability.",
     "contact_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
     "contact_email": "vulnerability@ncsc.ch",
     "securitytxt_url": null,
@@ -772,8 +628,8 @@
     "name": "switch.ch",
     "country_code": "CH",
     "category": "company",
-    "official_url": "https://www.switch.ch/security/.galleries/files/SWITCH-CERT.txt",
-    "policy_url": "https://www.switch.ch/security/.galleries/files/SWITCH-CERT.txt",
+    "official_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
+    "policy_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
     "contact_url": "https://www.switch.ch/security/contact/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -801,42 +657,6 @@
     "notes": {
       "en": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact.",
       "id": "Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT."
-    }
-  },
-  {
-    "id": "ch-wisekey",
-    "name": "Wisekey",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://www.wisekey.com/vulnerabilities/",
-    "policy_url": "https://www.wisekey.com/vulnerabilities/",
-    "contact_url": null,
-    "contact_email": "vulnerabilities@wisekey.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "wisekey.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swiss IoT security company with a vulnerability reporting page.",
-      "id": "Perusahaan keamanan IoT asal Swiss dengan halaman pelaporan kerentanan."
     }
   }
 ]

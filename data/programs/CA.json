@@ -616,152 +616,8 @@
     }
   },
   {
-    "id": "ca-apparmor",
-    "name": "Apparmor",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.apparmor.com/About/Security/Disclosure/",
-    "policy_url": "https://www.apparmor.com/About/Security/Disclosure/",
-    "contact_url": null,
-    "contact_email": "support@apparmor.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "apparmor.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian mobile safety app developer headquartered in Toronto with a security disclosure page.",
-      "id": "Pengembang aplikasi keselamatan mobile asal Kanada yang berkantor pusat di Toronto dengan halaman pengungkapan keamanan."
-    }
-  },
-  {
-    "id": "ca-autoklose",
-    "name": "Autoklose",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://autoklose.com/vulnerability-disclosure-program/",
-    "policy_url": "https://autoklose.com/vulnerability-disclosure-program/",
-    "contact_url": null,
-    "contact_email": "security@autoklose.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "autoklose.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian email automation SaaS headquartered in Toronto with a vulnerability disclosure program.",
-      "id": "SaaS otomasi email asal Kanada yang berkantor pusat di Toronto dengan program pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "ca-auvik",
-    "name": "Auvik",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.auvik.com/disclosure-policy.html",
-    "policy_url": "https://www.auvik.com/disclosure-policy.html",
-    "contact_url": null,
-    "contact_email": "incident@auvik.com",
-    "securitytxt_url": null,
-    "pgp_key_url": "https://www.auvik.com/pgp-key.txt",
-    "hall_of_fame_url": null,
-    "domains": [
-      "auvik.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian network monitoring SaaS headquartered in Waterloo, Ontario, with a disclosure policy.",
-      "id": "SaaS pemantauan jaringan asal Kanada yang berkantor pusat di Waterloo, Ontario, dengan kebijakan pengungkapan."
-    }
-  },
-  {
-    "id": "ca-blackberry",
-    "name": "Blackberry",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response",
-    "policy_url": "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response",
-    "contact_url": "https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "blackberry.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian cybersecurity software company headquartered in Waterloo, Ontario.",
-      "id": "Perusahaan perangkat lunak keamanan siber Kanada yang berkantor pusat di Waterloo, Ontario."
-    }
-  },
-  {
-    "id": "ca-chitchats-com",
-    "name": "chitchats.com",
+    "id": "ca-chit-chats",
+    "name": "Chit Chats",
     "country_code": "CA",
     "category": "company",
     "official_url": "https://admin.reinvent.com/security/security.policy.txt",
@@ -796,44 +652,8 @@
     }
   },
   {
-    "id": "ca-conferencebadge-com",
-    "name": "conferencebadge.com",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.conferencebadge.com/security",
-    "policy_url": "https://www.conferencebadge.com/security",
-    "contact_url": null,
-    "contact_email": "security@conferencebadge.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "conferencebadge.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "ConferenceBadge is a Canadian event badge software company headquartered in Quebec.",
-      "id": "ConferenceBadge adalah perusahaan perangkat lunak badge acara asal Kanada yang berkantor pusat di Quebec."
-    }
-  },
-  {
-    "id": "ca-dmoj-ca",
-    "name": "dmoj.ca",
+    "id": "ca-dmoj",
+    "name": "DMOJ",
     "country_code": "CA",
     "category": "open_source",
     "official_url": "https://dmoj.ca/security/",
@@ -865,78 +685,6 @@
     "notes": {
       "en": "Canadian open-source competitive programming judge with a dedicated security policy page.",
       "id": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
-    }
-  },
-  {
-    "id": "ca-realpython-com",
-    "name": "realpython.com",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://realpython.com/security/",
-    "policy_url": "https://realpython.com/security/",
-    "contact_url": null,
-    "contact_email": "info+security@realpython.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "realpython.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canada-based online Python education platform with a dedicated security page.",
-      "id": "Platform pendidikan Python daring yang berbasis di Kanada dengan halaman keamanan khusus."
-    }
-  },
-  {
-    "id": "ca-ricoh",
-    "name": "Ricoh",
-    "country_code": "CA",
-    "category": "company",
-    "official_url": "https://www.ricoh.ca/en/about-us/vulnerability-disclosure-policy",
-    "policy_url": "https://www.ricoh.ca/en/about-us/vulnerability-disclosure-policy",
-    "contact_url": "https://www.ricoh.ca/en/support-and-download/contact-us",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ricoh.ca"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Ricoh Canada, part of the Ricoh imaging and IT services group, publishes a vulnerability disclosure policy for ricoh.ca. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Ricoh Kanada, bagian dari grup Ricoh di bidang pencitraan dan layanan TI, menerbitkan kebijakan pengungkapan kerentanan untuk ricoh.ca. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   },
   {
@@ -1012,8 +760,8 @@
     }
   },
   {
-    "id": "ca-tealyra-co-uk",
-    "name": "tealyra.co.uk",
+    "id": "ca-tealyra",
+    "name": "Tealyra",
     "country_code": "CA",
     "category": "company",
     "official_url": "https://www.tealyra.com/.well-known/policy.txt",

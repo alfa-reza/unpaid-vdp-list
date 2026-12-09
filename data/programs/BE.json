@@ -652,48 +652,12 @@
     }
   },
   {
-    "id": "be-barco",
-    "name": "Barco",
-    "country_code": "BE",
-    "category": "company",
-    "official_url": "https://www.barco.com/en/about-barco/legal/responsible-disclosure",
-    "policy_url": "https://www.barco.com/en/about-barco/legal/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "psirt@barco.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "barco.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Belgian display and visualization technology company headquartered in Kortrijk; listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan teknologi layar dan visualisasi Belgia yang berkantor pusat di Kortrijk; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
     "id": "be-council-of-european-national-top-level-domain-regi",
     "name": "Council of European National Top-Level Domain Registries",
     "country_code": "BE",
     "category": "company",
-    "official_url": "https://www.centr.org/responsible-disclosure-policy.html",
-    "policy_url": "https://www.centr.org/responsible-disclosure-policy.html",
+    "official_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html.",
+    "policy_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html.",
     "contact_url": null,
     "contact_email": "security@centr.org",
     "securitytxt_url": null,
@@ -728,8 +692,8 @@
     "name": "Delaware Consulting",
     "country_code": "BE",
     "category": "company",
-    "official_url": "https://www.delawareconsulting.com/en-us/about-us/responsible-disclosure",
-    "policy_url": "https://www.delawareconsulting.com/en-us/about-us/responsible-disclosure",
+    "official_url": "https://www.delawareconsulting.com/en-us/responsible-disclosure",
+    "policy_url": "https://www.delawareconsulting.com/en-us/responsible-disclosure",
     "contact_url": null,
     "contact_email": "delaware.itsecurity@delaware.pro",
     "securitytxt_url": null,
@@ -764,8 +728,8 @@
     "name": "Hex-Rays",
     "country_code": "BE",
     "category": "company",
-    "official_url": "https://www.hex-rays.com/bugbounty/",
-    "policy_url": "https://www.hex-rays.com/bugbounty/",
+    "official_url": "https://hex-rays.com/bug-bounty",
+    "policy_url": "https://hex-rays.com/bug-bounty",
     "contact_url": null,
     "contact_email": "bugbounty@hex-rays.com",
     "securitytxt_url": null,
@@ -793,42 +757,6 @@
     "notes": {
       "en": "Belgian software company known for IDA Pro, with a bug bounty page.",
       "id": "Perusahaan perangkat lunak asal Belgia yang dikenal karena IDA Pro dengan halaman bug bounty."
-    }
-  },
-  {
-    "id": "be-summa",
-    "name": "Summa",
-    "country_code": "BE",
-    "category": "company",
-    "official_url": "https://www.summa.eu/nl/responsible-disclosure",
-    "policy_url": "https://www.summa.eu/nl/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@summa.eu",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "summa.eu"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Belgian cutting systems manufacturer with a responsible disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Produsen sistem pemotongan asal Belgia dengan halaman pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
     }
   },
   {

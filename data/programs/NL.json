@@ -3509,8 +3509,8 @@
     "name": "Ahold Delhaize",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.aholddelhaize.com/en/security/",
-    "policy_url": "https://www.aholddelhaize.com/en/security/",
+    "official_url": "https://aholddelhaize.com/security/",
+    "policy_url": "https://aholddelhaize.com/security/",
     "contact_url": null,
     "contact_email": "ad.itsecurity.group@aholddelhaize.com",
     "securitytxt_url": null,
@@ -3545,8 +3545,8 @@
     "name": "Air Miles",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.airmiles.nl/responsible-disclosure",
-    "policy_url": "https://www.airmiles.nl/responsible-disclosure",
+    "official_url": "https://product.airmiles.nl/nl/responsible-disclosure/",
+    "policy_url": "https://product.airmiles.nl/nl/responsible-disclosure/",
     "contact_url": null,
     "contact_email": "security.privacy@airmiles.nl",
     "securitytxt_url": null,
@@ -3577,48 +3577,12 @@
     }
   },
   {
-    "id": "nl-alcyon",
-    "name": "Alcyon",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.alcyon.nl/responsible-disclosure/",
-    "policy_url": "https://www.alcyon.nl/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@alcyon.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "alcyon.nl"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "swag"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch company with a responsible disclosure page.",
-      "id": "Perusahaan Belanda dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
     "id": "nl-asn-bank",
     "name": "ASN Bank",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.devolksbank.nl/over-ons/kwetsbaarheden-melden",
-    "policy_url": "https://www.devolksbank.nl/over-ons/kwetsbaarheden-melden",
+    "official_url": "https://www.asnbank.nl/asn-app-en-asn-online-bankieren/veilig-bankieren/meld-kwetsbaarheden.html",
+    "policy_url": "https://www.asnbank.nl/asn-app-en-asn-online-bankieren/veilig-bankieren/meld-kwetsbaarheden.html",
     "contact_url": null,
     "contact_email": "responsible-disclosure@devolksbank.nl",
     "securitytxt_url": null,
@@ -3649,84 +3613,12 @@
     }
   },
   {
-    "id": "nl-assuring-medical-apps",
-    "name": "Assuring Medical Apps",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://digitalhealthcompliance.com/disclosure-en/",
-    "policy_url": "https://digitalhealthcompliance.com/disclosure-en/",
-    "contact_url": "https://digitalhealthcompliance.com/contact-2/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "digitalhealthcompliance.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Digital health compliance service from Deloitte Netherlands with a disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Layanan kepatuhan kesehatan digital dari Deloitte Belanda dengan halaman pengungkapan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "nl-ayden",
-    "name": "Ayden",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.adyen.help/hc/en-us/articles/115001187330-How-do-I-report-a-possible-security-issue-to-Adyen",
-    "policy_url": "https://www.adyen.help/hc/en-us/articles/115001187330-How-do-I-report-a-possible-security-issue-to-Adyen",
-    "contact_url": "https://support.adyen.com/hc/en-us/requests/new",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "adyen.help"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch payments company Adyen, headquartered in Amsterdam, with a support article on reporting security issues.",
-      "id": "Perusahaan pembayaran Belanda Adyen yang berkantor pusat di Amsterdam dengan artikel bantuan tentang pelaporan masalah keamanan."
-    }
-  },
-  {
     "id": "nl-bitsoffreedom",
     "name": "Bitsoffreedom",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure-en/",
-    "policy_url": "https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure-en/",
+    "official_url": "https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/",
     "contact_url": null,
     "contact_email": "security@bof.nl",
     "securitytxt_url": null,
@@ -3761,8 +3653,8 @@
     "name": "bol.com",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.bol.com/nl/m/algemeen/kwetsbaarheid-melden/subject/64209061/index.html",
-    "policy_url": "https://www.bol.com/nl/m/algemeen/kwetsbaarheid-melden/subject/64209061/index.html",
+    "official_url": "https://www.bol.com/nl/nl/klantenservice/info/bltf133d1a3ec1b165d/meld-een-kwetsbaarheid",
+    "policy_url": "https://www.bol.com/nl/nl/klantenservice/info/bltf133d1a3ec1b165d/meld-een-kwetsbaarheid",
     "contact_url": null,
     "contact_email": "rd@bol.com",
     "securitytxt_url": null,
@@ -3793,8 +3685,8 @@
     }
   },
   {
-    "id": "nl-canon-europe-com",
-    "name": "canon-europe.com",
+    "id": "nl-canon-europe",
+    "name": "Canon Europe",
     "country_code": "NL",
     "category": "company",
     "official_url": "https://canon.a.bigcontent.io/v1/static/canon_vdp_program-policy",
@@ -3826,78 +3718,6 @@
     "notes": {
       "en": "Canon Europe is the EMEA arm of Canon and operates from Amstelveen in the Netherlands, where it publishes this VDP policy.",
       "id": "Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan."
-    }
-  },
-  {
-    "id": "nl-climbingtree",
-    "name": "ClimbingTree",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.climbingtree.nl/responsibledisclosure.php?language=en",
-    "policy_url": "https://www.climbingtree.nl/responsibledisclosure.php?language=en",
-    "contact_url": null,
-    "contact_email": "hello@climbingtree.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "climbingtree.nl"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch company with a responsible disclosure page.",
-      "id": "Perusahaan Belanda dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "nl-clocktimizer",
-    "name": "Clocktimizer",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.clocktimizer.com/about/responsible-disclosure/",
-    "policy_url": "https://www.clocktimizer.com/about/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "support@clocktimizer.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "clocktimizer.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Clocktimizer is an Amsterdam-based legal operations software vendor publishing a responsible disclosure page.",
-      "id": "Clocktimizer adalah vendor perangkat lunak operasional hukum yang berbasis di Amsterdam, Belanda."
     }
   },
   {
@@ -3941,8 +3761,8 @@
     "name": "Conclusion",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.conclusion.nl/kleine-lettertjes/responsible-disclosure",
-    "policy_url": "https://www.conclusion.nl/kleine-lettertjes/responsible-disclosure",
+    "official_url": "https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report",
+    "policy_url": "https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report",
     "contact_url": null,
     "contact_email": "cvd@conclusion.nl",
     "securitytxt_url": null,
@@ -3970,42 +3790,6 @@
     "notes": {
       "en": "Dutch IT consultancy with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konsultan TI Belanda dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "nl-cyber-sprint",
-    "name": "Cyber Sprint",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.cybersprint.com/responsible-disclosure/",
-    "policy_url": "https://www.cybersprint.com/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "soc@cybersprint.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cybersprint.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Netherlands-based cybersecurity company with a responsible disclosure page.",
-      "id": "Perusahaan keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -4049,8 +3833,8 @@
     "name": "Decos",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.decos.com/en/security",
-    "policy_url": "https://www.decos.com/en/security",
+    "official_url": "https://info.decos.com/en/security",
+    "policy_url": "https://info.decos.com/en/security",
     "contact_url": null,
     "contact_email": "security@decos.com",
     "securitytxt_url": null,
@@ -4085,8 +3869,8 @@
     "name": "DeNederlandscheBank",
     "country_code": "NL",
     "category": "national_government",
-    "official_url": "https://www.dnb.nl/en/responsible-disclosure/index.jsp",
-    "policy_url": "https://www.dnb.nl/en/responsible-disclosure/index.jsp",
+    "official_url": "https://www.dnb.nl/en/privacy-and-security/report-vulnerability/",
+    "policy_url": "https://www.dnb.nl/en/privacy-and-security/report-vulnerability/",
     "contact_url": null,
     "contact_email": "cvd@dnb.nl",
     "securitytxt_url": null,
@@ -4186,42 +3970,6 @@
     "notes": {
       "en": "Forcyd is an Amsterdam-based legal technology and cyber forensics consultancy with a responsible disclosure page.",
       "id": "Forcyd adalah konsultan teknologi hukum dan forensik siber yang berbasis di Amsterdam dengan halaman pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "nl-forhosting",
-    "name": "Forhosting",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.forhosting.pro/responsibledisclosure",
-    "policy_url": "https://www.forhosting.pro/responsibledisclosure",
-    "contact_url": null,
-    "contact_email": "security@forhosting.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "forhosting.pro"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Forhosting is a Dutch hosting provider with a responsible disclosure page.",
-      "id": "Forhosting adalah penyedia hosting Belanda dengan halaman pengungkapan kerentanan."
     }
   },
   {
@@ -4405,8 +4153,8 @@
     }
   },
   {
-    "id": "nl-hiltermannlease-nl",
-    "name": "hiltermannlease.nl",
+    "id": "nl-hiltermann-lease",
+    "name": "Hiltermann Lease",
     "country_code": "NL",
     "category": "company",
     "official_url": "https://www.xpos.nl/security.html",
@@ -4445,8 +4193,8 @@
     "name": "Hoasted",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.hoasted.com/vulnerability-disclosure-policy/",
-    "policy_url": "https://www.hoasted.com/vulnerability-disclosure-policy/",
+    "official_url": "https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/",
     "contact_url": null,
     "contact_email": "security@hostingsecure.com",
     "securitytxt_url": null,
@@ -4481,8 +4229,8 @@
     "name": "Holland Controls",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.holland-controls.com/responsible-disclosure",
-    "policy_url": "https://www.holland-controls.com/responsible-disclosure",
+    "official_url": "https://holland-controls.com/responsible-disclosure/",
+    "policy_url": "https://holland-controls.com/responsible-disclosure/",
     "contact_url": null,
     "contact_email": "security@holland-controls.com",
     "securitytxt_url": null,
@@ -4549,42 +4297,6 @@
     }
   },
   {
-    "id": "nl-ilumy",
-    "name": "Ilumy",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://ilumy.com/cases/responsible-disclosure",
-    "policy_url": "https://ilumy.com/cases/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "contact@ilumy.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ilumy.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Amsterdam-based digital prototyping agency with a dedicated responsible disclosure page.",
-      "id": "Agensi prototipe digital yang berbasis di Amsterdam dengan halaman pengungkapan bertanggung jawab."
-    }
-  },
-  {
     "id": "nl-independer",
     "name": "Independer",
     "country_code": "NL",
@@ -4625,8 +4337,8 @@
     "name": "Ing",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.ing.com/ING.com-Security.htm",
-    "policy_url": "https://www.ing.com/ING.com-Security.htm",
+    "official_url": "https://ing.com/pages/security",
+    "policy_url": "https://ing.com/pages/security",
     "contact_url": null,
     "contact_email": "responsible-disclosure@ing.com",
     "securitytxt_url": null,
@@ -4657,48 +4369,12 @@
     }
   },
   {
-    "id": "nl-ing-nl",
-    "name": "ING NL",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.ing.nl/de-ing/veilig-bankieren/fraude-melden/meldpunt-kwetsbaarheden/index.html",
-    "policy_url": "https://www.ing.nl/de-ing/veilig-bankieren/fraude-melden/meldpunt-kwetsbaarheden/index.html",
-    "contact_url": null,
-    "contact_email": "responsible-disclosure@ing.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ing.nl"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch bank ING's vulnerability reporting page.",
-      "id": "Halaman pelaporan kerentanan bank Belanda ING."
-    }
-  },
-  {
     "id": "nl-keeping-nl",
     "name": "keeping.nl",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://305.nl/en/terms-and-conditions/security/",
-    "policy_url": "https://305.nl/en/terms-and-conditions/security/",
+    "official_url": "https://keeping.nl/en/security",
+    "policy_url": "https://keeping.nl/en/security",
     "contact_url": null,
     "contact_email": "security@305.nl",
     "securitytxt_url": null,
@@ -4769,8 +4445,8 @@
     "name": "KNB NL",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.knb.nl/english/responsible-disclosure",
-    "policy_url": "https://www.knb.nl/english/responsible-disclosure",
+    "official_url": "https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons",
+    "policy_url": "https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons",
     "contact_url": null,
     "contact_email": "responsible-disclosure@knb.nl",
     "securitytxt_url": null,
@@ -4840,12 +4516,12 @@
     "id": "nl-mediawijzer-net",
     "name": "Mediawijzer.net",
     "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.mediaukkiedagen.nl/responsibledisclosure-en/",
-    "policy_url": "https://www.mediaukkiedagen.nl/responsibledisclosure-en/",
+    "category": "passive_channel",
+    "official_url": "https://www.mediawijzer.net/",
+    "policy_url": "https://www.mediawijzer.net/",
     "contact_url": null,
     "contact_email": "info@mediawijzer.net",
-    "securitytxt_url": null,
+    "securitytxt_url": "https://www.mediawijzer.net/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
@@ -4870,42 +4546,6 @@
     "notes": {
       "en": "Mediawijzer.net is a Dutch media literacy organization that publishes a responsible disclosure policy for its Media Ukkie Dagen site.",
       "id": "Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen."
-    }
-  },
-  {
-    "id": "nl-mvorisicochecker",
-    "name": "Mvorisicochecker",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.mvorisicochecker.nl/de/node/1807",
-    "policy_url": "https://www.mvorisicochecker.nl/de/node/1807",
-    "contact_url": null,
-    "contact_email": "contact@mvonederland.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mvorisicochecker.nl"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "MVO Nederland, a Dutch sustainable business organization, publishes a disclosure policy for its MVO Risico Checker tool. Listed in diodb as partial safe harbor (unverified).",
-      "id": "MVO Nederland, organisasi bisnis berkelanjutan Belanda, menerbitkan kebijakan pengungkapan untuk alat MVO Risiko Checker. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   },
   {
@@ -4985,8 +4625,8 @@
     "name": "NXP",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.nxp.com/support/support/report-product-security-vulnerabilities:PSIRT",
-    "policy_url": "https://www.nxp.com/support/support/report-product-security-vulnerabilities:PSIRT",
+    "official_url": "https://www.nxp.com/support/support/product-security-vulnerability:PSIRT",
+    "policy_url": "https://www.nxp.com/support/support/product-security-vulnerability:PSIRT",
     "contact_url": null,
     "contact_email": "psirt@nxp.com",
     "securitytxt_url": null,
@@ -5050,78 +4690,6 @@
     "notes": {
       "en": "Dutch cybersecurity firm ON2IT publishes this responsible disclosure policy without a bounty.",
       "id": "Perusahaan keamanan siber Belanda ON2IT menerbitkan kebijakan pengungkapan bertanggung jawab ini tanpa hadiah."
-    }
-  },
-  {
-    "id": "nl-online-seminar",
-    "name": "Online Seminar",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.onlineseminar.com/security/",
-    "policy_url": "https://www.onlineseminar.com/security/",
-    "contact_url": null,
-    "contact_email": "security@onlineseminar.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "onlineseminar.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Netherlands-based online seminar and webinar platform. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Platform seminar dan webinar daring yang berbasis di Belanda."
-    }
-  },
-  {
-    "id": "nl-pc-extreme",
-    "name": "PC Extreme",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.pcextreme.com/policies/responsible-disclosure",
-    "policy_url": "https://www.pcextreme.com/policies/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@pcextreme.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pcextreme.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Netherlands-based cloud hosting provider with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Penyedia hosting cloud yang berbasis di Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
     }
   },
   {
@@ -5201,8 +4769,8 @@
     "name": "Pon Cat",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.pon-cat.com/en/responsible-disclosure",
-    "policy_url": "https://www.pon-cat.com/en/responsible-disclosure",
+    "official_url": "https://www.pon-cat.com/en-nl/responsible-disclosure",
+    "policy_url": "https://www.pon-cat.com/en-nl/responsible-disclosure",
     "contact_url": null,
     "contact_email": "rd@pon.com",
     "securitytxt_url": null,
@@ -5237,8 +4805,8 @@
     "name": "Pon Holdings",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://a-tcontrols.com/responsible-disclosure/",
-    "policy_url": "https://a-tcontrols.com/responsible-disclosure/",
+    "official_url": "https://pon.com/en/responsible-disclosures/",
+    "policy_url": "https://pon.com/en/responsible-disclosures/",
     "contact_url": null,
     "contact_email": "rd@pon.com",
     "securitytxt_url": null,
@@ -5269,48 +4837,12 @@
     }
   },
   {
-    "id": "nl-ripe-ncc",
-    "name": "Ripe NCC",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.ripe.net/support/contact/responsible-disclosure-policy",
-    "policy_url": "https://www.ripe.net/support/contact/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "security@ripe.net",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ripe.net"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Netherlands-based regional internet registry with a responsible disclosure policy.",
-      "id": "Registri internet regional yang berbasis di Belanda dengan kebijakan pengungkapan bertanggung jawab."
-    }
-  },
-  {
     "id": "nl-robeco",
     "name": "Robeco",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.robeco.com/en/responsible-disclosure.html",
-    "policy_url": "https://www.robeco.com/en/responsible-disclosure.html",
+    "official_url": "https://www.robeco.com/en-int/responsible-disclosure",
+    "policy_url": "https://www.robeco.com/en-int/responsible-disclosure",
     "contact_url": "https://www.robeco.com/en/responsible-disclosure.html",
     "contact_email": null,
     "securitytxt_url": null,
@@ -5345,8 +4877,8 @@
     "name": "Secura",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.secura.com/ResponsibleDisclosure",
-    "policy_url": "https://www.secura.com/ResponsibleDisclosure",
+    "official_url": "https://cybersecurity.bureauveritas.com/hall-of-fame",
+    "policy_url": "https://cybersecurity.bureauveritas.com/hall-of-fame",
     "contact_url": null,
     "contact_email": "rd@secura.com",
     "securitytxt_url": null,
@@ -5410,114 +4942,6 @@
     "notes": {
       "en": "Dutch lighting company headquartered in the Netherlands with a product security page.",
       "id": "Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk."
-    }
-  },
-  {
-    "id": "nl-sns-bank",
-    "name": "SNS Bank",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.devolksbank.nl/veiligheid.html",
-    "policy_url": "https://www.devolksbank.nl/veiligheid.html",
-    "contact_url": null,
-    "contact_email": "responsible-disclosure@devolksbank.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "devolksbank.nl"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "SNS Bank, part of the Dutch De Volksbank, publishes a security and responsible disclosure page for devolksbank.nl.",
-      "id": "SNS Bank, bagian dari De Volksbank Belanda, menerbitkan halaman keamanan dan pengungkapan yang bertanggung jawab untuk devolksbank.nl."
-    }
-  },
-  {
-    "id": "nl-solvinity",
-    "name": "Solvinity",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.solvinity.com/responsible-disclosure",
-    "policy_url": "https://www.solvinity.com/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@solvinity.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "solvinity.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch managed hosting and IT services provider with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Penyedia layanan hosting terkelola dan TI asal Belanda dengan halaman pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "nl-splendid-data",
-    "name": "Splendid Data",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://www.splendiddata.com/responsible-disclosure-policy/",
-    "policy_url": "https://www.splendiddata.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security-alert@splendiddata.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "splendiddata.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Netherlands-based PostgreSQL migration specialist with a responsible disclosure policy.",
-      "id": "Spesialis migrasi PostgreSQL asal Belanda dengan kebijakan pengungkapan bertanggung jawab."
     }
   },
   {
@@ -5590,42 +5014,6 @@
     "notes": {
       "en": "Dutch security cluster organization in The Hague with a responsible disclosure page.",
       "id": "Organisasi klaster keamanan Belanda di Den Haag dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "nl-ticketcounter",
-    "name": "Ticketcounter",
-    "country_code": "NL",
-    "category": "company",
-    "official_url": "https://ticketcounter.eu/security/",
-    "policy_url": "https://ticketcounter.eu/security/",
-    "contact_url": null,
-    "contact_email": "dev@ticketcounter.nl",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ticketcounter.eu"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Dutch ticketing and visitor management company headquartered in Rotterdam with a security disclosure page.",
-      "id": "Perusahaan tiket dan manajemen pengunjung Belanda yang berkantor pusat di Rotterdam dengan halaman pengungkapan keamanan."
     }
   },
   {
@@ -5705,8 +5093,8 @@
     "name": "VanMoof",
     "country_code": "NL",
     "category": "company",
-    "official_url": "https://www.vanmoof.com/en/responsible-disclosure-policy",
-    "policy_url": "https://www.vanmoof.com/en/responsible-disclosure-policy",
+    "official_url": "https://www.vanmoof.com/en-NL/responsible-disclosure-policy",
+    "policy_url": "https://www.vanmoof.com/en-NL/responsible-disclosure-policy",
     "contact_url": null,
     "contact_email": "security@vanmoof.com",
     "securitytxt_url": null,
@@ -5845,8 +5233,8 @@
     }
   },
   {
-    "id": "nl-webmethod-nl",
-    "name": "webmethod.nl",
+    "id": "nl-webmethod",
+    "name": "Webmethod",
     "country_code": "NL",
     "category": "company",
     "official_url": "https://www.webmethod.nl/juridisch/responsible-disclosure",
@@ -5950,6 +5338,78 @@
     "notes": {
       "en": "Z-Cert is a Dutch healthcare CERT foundation that publishes a responsible disclosure policy.",
       "id": "Z-Cert adalah yayasan CERT layanan kesehatan Belanda yang menerbitkan kebijakan responsible disclosure."
+    }
+  },
+  {
+    "id": "nl-ihc",
+    "name": "IHC",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.royalihc.com/en/responsible-disclosure-policy",
+    "policy_url": "https://www.royalihc.com/en/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "ITSecurity@royalihc.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "royalihc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IHC is an Abu Dhabi investment holding company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nl-bunq",
+    "name": "Bunq",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.bunq.com/documents/responsible-disclosure-policy",
+    "policy_url": "https://www.bunq.com/documents/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@bunq.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bunq.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HQ: Netherlands. Bunq is a European digital neobank operating across multiple countries; listed in diodb as partial safe harbor (unverified).",
+      "id": "Bunq (HQ Belanda) adalah neobank digital Eropa yang beroperasi di beberapa negara; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   }
 ]

@@ -113,12 +113,12 @@
     }
   },
   {
-    "id": "is-eveonline-com",
-    "name": "eveonline.com",
+    "id": "is-eve-online",
+    "name": "EVE Online",
     "country_code": "IS",
     "category": "company",
-    "official_url": "https://www.eveonline.com/article/responsible-disclosure-reporting-security-issues",
-    "policy_url": "https://www.eveonline.com/article/responsible-disclosure-reporting-security-issues",
+    "official_url": "https://vdp.fenris.com",
+    "policy_url": "https://vdp.fenris.com",
     "contact_url": null,
     "contact_email": "security@ccpgames.com",
     "securitytxt_url": null,

@@ -1011,42 +1011,6 @@
     }
   },
   {
-    "id": "au-ayers-rock-resort",
-    "name": "Ayers Rock Resort",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.ayersrockresort.com.au/terms-and-conditions/security",
-    "policy_url": "https://www.ayersrockresort.com.au/terms-and-conditions/security",
-    "contact_url": null,
-    "contact_email": "vulnerability@voyages.com.au",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ayersrockresort.com.au"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian resort operator with a security terms page and a vulnerability reporting contact. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Operator resor Australia dengan halaman ketentuan keamanan dan kontak pelaporan kerentanan."
-    }
-  },
-  {
     "id": "au-banksa",
     "name": "BankSA",
     "country_code": "AU",
@@ -1080,150 +1044,6 @@
     "notes": {
       "en": "Australian bank (Westpac group) with a responsible disclosure page.",
       "id": "Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "au-binder",
-    "name": "Binder",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://binder.works/responsible-disclosure-program/",
-    "policy_url": "https://binder.works/responsible-disclosure-program/",
-    "contact_url": null,
-    "contact_email": "security@binder.works",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "binder.works"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian childcare management platform headquartered in Newstead, Queensland; listed in diodb as partial safe harbor (unverified).",
-      "id": "Platform manajemen penitipan anak Australia yang berkantor pusat di Newstead, Queensland; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "au-buildxact",
-    "name": "Buildxact",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.buildxact.com.au/responsible-disclosure/",
-    "policy_url": "https://www.buildxact.com.au/responsible-disclosure/",
-    "contact_url": "https://www.buildxact.com.au/responsible-disclosure/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "buildxact.com.au"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian construction software company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak konstruksi Australia dengan halaman pengungkapan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "au-clenergy",
-    "name": "Clenergy",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://clenergy.com/de/cyber-security-policy/?lang=en",
-    "policy_url": "https://clenergy.com/de/cyber-security-policy/?lang=en",
-    "contact_url": null,
-    "contact_email": "HWBugBounty@Clenergy.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "clenergy.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Clenergy is an Australian solar mounting and energy equipment manufacturer headquartered in Melbourne.",
-      "id": "Clenergy adalah produsen perangkat solar mounting asal Australia yang berbasis di Melbourne."
-    }
-  },
-  {
-    "id": "au-eggy",
-    "name": "Eggy",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://eggy.com.au/vulnerability-disclosure/",
-    "policy_url": "https://eggy.com.au/vulnerability-disclosure/",
-    "contact_url": null,
-    "contact_email": "security@eggy.com.au",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "eggy.com.au"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian company Eggy's vulnerability disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Halaman pengungkapan kerentanan perusahaan Australia Eggy. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   },
   {
@@ -1263,8 +1083,8 @@
     }
   },
   {
-    "id": "au-flatmates-com-au",
-    "name": "flatmates.com.au",
+    "id": "au-flatmates",
+    "name": "Flatmates",
     "country_code": "AU",
     "category": "company",
     "official_url": "https://www.rea-group.com/security",
@@ -1335,42 +1155,6 @@
     }
   },
   {
-    "id": "au-hr-partner",
-    "name": "HR Partner",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.hrpartner.io/security.html",
-    "policy_url": "https://www.hrpartner.io/security.html",
-    "contact_url": null,
-    "contact_email": "support@hrpartner.io",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hrpartner.io"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian HR software company with a security policy page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak SDM asal Australia dengan halaman kebijakan keamanan."
-    }
-  },
-  {
     "id": "au-myob",
     "name": "Myob",
     "country_code": "AU",
@@ -1407,44 +1191,8 @@
     }
   },
   {
-    "id": "au-owna",
-    "name": "OWNA",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.owna.com.au/security-policy.html",
-    "policy_url": "https://www.owna.com.au/security-policy.html",
-    "contact_url": null,
-    "contact_email": "support@owna.com.au",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "owna.com.au"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "OWNA, an Australian company, publishes a security policy that includes vulnerability reporting guidance for owna.com.au.",
-      "id": "OWNA, perusahaan Australia, menerbitkan kebijakan keamanan yang mencakup panduan pelaporan kerentanan untuk owna.com.au."
-    }
-  },
-  {
-    "id": "au-ozlotteries-com",
-    "name": "ozlotteries.com",
+    "id": "au-oz-lotteries",
+    "name": "Oz Lotteries",
     "country_code": "AU",
     "category": "company",
     "official_url": "https://jumbointeractive.com/security-reporting",
@@ -1476,78 +1224,6 @@
     "notes": {
       "en": "Australian digital lottery operator Jumbo Interactive with a security reporting page.",
       "id": "Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan."
-    }
-  },
-  {
-    "id": "au-paychoice",
-    "name": "Paychoice",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.paychoice.com.au/security/#security-researchers",
-    "policy_url": "https://www.paychoice.com.au/security/#security-researchers",
-    "contact_url": null,
-    "contact_email": "security@paychoice.com.au",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "paychoice.com.au"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Paychoice, an Australian payments company, publishes security researcher guidance on its security page.",
-      "id": "Paychoice, perusahaan pembayaran Australia, menerbitkan panduan peneliti keamanan di halaman keamanannya."
-    }
-  },
-  {
-    "id": "au-sense-of-security",
-    "name": "Sense of Security",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://www.senseofsecurity.com.au/resources/vulnerability-disclosure-policy/",
-    "policy_url": "https://www.senseofsecurity.com.au/resources/vulnerability-disclosure-policy/",
-    "contact_url": "https://www.senseofsecurity.com.au/contact",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "senseofsecurity.com.au"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Sense of Security, an Australian security consultancy, publishes a vulnerability disclosure policy for its own services.",
-      "id": "Sense of Security, konsultan keamanan Australia, menerbitkan kebijakan pengungkapan kerentanan untuk layanannya sendiri."
     }
   },
   {
@@ -1584,42 +1260,6 @@
     "notes": {
       "en": "Australian bank St. George runs a responsible disclosure program through its security centre.",
       "id": "Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya."
-    }
-  },
-  {
-    "id": "au-stackla",
-    "name": "Stackla",
-    "country_code": "AU",
-    "category": "company",
-    "official_url": "https://support.stackla.com/hc/en-us/articles/115005937887-Reporting-a-possible-security-vulnerability-to-Stackla",
-    "policy_url": "https://support.stackla.com/hc/en-us/articles/115005937887-Reporting-a-possible-security-vulnerability-to-Stackla",
-    "contact_url": null,
-    "contact_email": "security@stackla.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "support.stackla.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Australian-founded UGC marketing platform with a vulnerability reporting article.",
-      "id": "Platform pemasaran UGC yang didirikan di Australia dengan artikel pelaporan kerentanan."
     }
   },
   {
