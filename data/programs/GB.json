@@ -4236,7 +4236,10 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": "Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration; e.g. Critical £500 (read 2026-12-09).",
+    "reward_details": {
+      "en": "Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration: Critical £500, High £250, Medium £100 (read 2026-12-09).",
+      "id": "Hadiah dibayar untuk laporan pertama kerentanan in-scope yang terkonfirmasi dengan demonstrasi yang bekerja: Critical £500, High £250, Medium £100 (dibaca 2026-12-09)."
+    },
     "languages": [
       "EN"
     ],
