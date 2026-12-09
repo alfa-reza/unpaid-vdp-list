@@ -2283,5 +2283,198 @@
       "en": "Public bug bounty page for coinswitch.co and the CoinSwitch Android and iOS apps. Reports are submitted through a Google Form, and there is no Hall of Fame.",
       "id": "Halaman bug bounty publik untuk coinswitch.co serta aplikasi Android dan iOS CoinSwitch. Laporan dikirim lewat Google Form, dan tidak ada Hall of Fame."
     }
+  },
+  {
+    "id": "in-payu",
+    "name": "PayU",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://payu.in/responsible-disclosure-policy",
+    "policy_url": "https://payu.in/responsible-disclosure-policy",
+    "contact_url": "https://payu.in/responsible-disclosure-policy",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payu.in",
+      "payumoney.com",
+      "payubiz.com",
+      "blazecard.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If legal action is initiated by a third party against you and you have complied with our Policy, PayU will take steps to make it known that your actions were conducted in compliance with this Policy.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Reporters can earn Reward Points as determined by PayU in its sole discretion; PayU may also publicly recognize researchers on its own web properties and other media.",
+      "id": "Pelapor dapat mendapat Reward Points yang ditentukan PayU dengan diskresinya; PayU juga dapat mengakui peneliti secara publik di properti webnya dan media lain."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted Responsible Disclosure Program by PayU Payments Private Limited. Submissions go through the form at the bottom of the policy page. Scope covers a long list of PayU India domains including *.payu.in, *.payumoney.com and *.payubiz.com. Public disclosure is not allowed before the fix and written approval, and the program is governed by Indian law.",
+      "id": "Program Responsible Disclosure milik PayU Payments Private Limited yang di-host sendiri. Pengiriman lewat formulir di bagian bawah halaman kebijakan. Cakupan mencakup banyak domain PayU India termasuk *.payu.in, *.payumoney.com, dan *.payubiz.com. Pengungkapan publik tidak diizinkan sebelum perbaikan dan izin tertulis, dan program diatur hukum India."
+    }
+  },
+  {
+    "id": "in-cred",
+    "name": "CRED",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://cred.club/security",
+    "policy_url": "https://cred.club/security",
+    "contact_url": null,
+    "contact_email": "security@cred.club",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cred.club"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure section on the CRED security page. Reports go by email to security@cred.club with detailed reproduction steps, and researchers are asked not to disclose publicly while the issue is investigated. No safe harbor, reward or Hall of Fame is stated.",
+      "id": "Bagian responsible disclosure di halaman keamanan CRED. Laporan dikirim lewat email ke security@cred.club dengan langkah reproduksi detail, dan peneliti diminta tidak mengungkap secara publik selama isu diselidiki. Tidak ada safe harbor, hadiah, atau Hall of Fame yang disebutkan."
+    }
+  },
+  {
+    "id": "in-dsci",
+    "name": "Data Security Council of India (DSCI)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.dsci.in/content/vulnerability-disclosure-program",
+    "policy_url": "https://www.dsci.in/content/vulnerability-disclosure-program",
+    "contact_url": "https://www.dsci.in/content/vulnerability-disclosure-program",
+    "contact_email": "vulnerability@dsci.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dsci.in"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take any legal action against researchers who make a good-faith effort to report security vulnerabilities to us.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability Disclosure Program of the NASSCOM Data Security Council of India (DSCI), self-hosted on dsci.in. Scope is only the DSCI web application; reports go through the submit form at the bottom of the page and queries can be sent to vulnerability@dsci.in. Public disclosure is not allowed until the vulnerability is addressed.",
+      "id": "Vulnerability Disclosure Program milik NASSCOM Data Security Council of India (DSCI), di-host sendiri di dsci.in. Cakupan hanya aplikasi web DSCI; laporan lewat formulir submit di bagian bawah halaman dan pertanyaan dapat dikirim ke vulnerability@dsci.in. Pengungkapan publik tidak diizinkan sampai kerentanan ditangani."
+    }
+  },
+  {
+    "id": "in-wework-india",
+    "name": "WeWork India",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://wework.co.in/policies/responsible-disclosure-policy/",
+    "policy_url": "https://wework.co.in/policies/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "cybersecurity@wework.co.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://wework.co.in/responsible-disclosure-policy/hall-of-fame/",
+    "domains": [
+      "wework.co.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "WeWork India does not operate a public bug bounty program and offers no monetary rewards; recognition is through the Hall of Fame.",
+      "id": "WeWork India tidak menjalankan bug bounty publik dan tidak menawarkan hadiah uang; pengakuan melalui Hall of Fame."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy on the WeWork India website. Critical, high and medium findings are eligible; findings from automated scanners, third-party sites, broken link hijacking and denial-of-service testing are excluded. Reports go by email and all communication must stay confidential.",
+      "id": "Kebijakan responsible disclosure di situs WeWork India. Temuan critical, high, dan medium memenuhi syarat; temuan dari scanner otomatis, situs pihak ketiga, broken link hijacking, dan pengujian denial-of-service dikecualikan. Laporan lewat email dan semua komunikasi harus tetap rahasia."
+    }
+  },
+  {
+    "id": "in-cars24",
+    "name": "CARS24",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.cars24.com/security",
+    "policy_url": "https://www.cars24.com/security",
+    "contact_url": null,
+    "contact_email": "cyber-security@cars24.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cars24.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Cars24 supports ethical research and will not take legal action against researchers who comply with the program's rules; it will not pursue any claims against you for vulnerabilities reported in good faith.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "P1 critical reports get the Hall of Fame plus an email of recommendation; lower severities get the Hall of Fame or an acknowledgement. No monetary bounty.",
+      "id": "Laporan critical P1 mendapat Hall of Fame ditambah email rekomendasi; severity lebih rendah mendapat Hall of Fame atau ucapan terima kasih. Tidak ada bounty uang."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy on the CARS24 security page, scored with CVSS and triage within 10-15 business days. Self-XSS, low-impact issues such as missing security headers, phishing and related social engineering are out of scope, and reports must not be shared with third parties.",
+      "id": "Kebijakan pengungkapan kerentanan di halaman keamanan CARS24, dinilai dengan CVSS dan triase dalam 10-15 hari kerja. Self-XSS, isu berdampak rendah seperti header keamanan hilang, phishing, dan social engineering terkait di luar cakupan, dan laporan tidak boleh dibagikan ke pihak ketiga."
+    }
   }
 ]
