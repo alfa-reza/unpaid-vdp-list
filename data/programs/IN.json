@@ -1926,51 +1926,6 @@
     }
   },
   {
-    "id": "in-browserstack",
-    "name": "BrowserStack",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.browserstack.com/vulnerability-disclosure-program",
-    "policy_url": "https://www.browserstack.com/vulnerability-disclosure-program",
-    "contact_url": "https://hackerone.com/browserstack",
-    "contact_email": "security@browserstack.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "browserstack.com",
-      "percy.io"
-    ],
-    "channels": [
-      "email",
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "BrowserStack will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this Policy.",
-    "recognition": [
-      "leaderboard"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Rewards follow BrowserStack's HackerOne rewards structure.",
-      "id": "Hadiah mengikuti struktur hadiah HackerOne milik BrowserStack."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "invite_only",
-      "en": "A HackerOne invitation is required; request it by email first.",
-      "id": "Perlu undangan HackerOne; ajukan dulu lewat email."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure programme with a safe harbour section and anonymous submission option. Researchers email security@browserstack.com for a HackerOne invite and then report on the program page. In scope: www/live/app-live/automate/app-automate/api.browserstack.com, api-cloud, the local binary and percy.io assets.",
-      "id": "Program pengungkapan kerentanan dengan bagian safe harbour dan opsi laporan anonim. Peneliti mengirim email ke security@browserstack.com untuk undangan HackerOne lalu melapor di halaman program. Cakupan: www/live/app-live/automate/app-automate/api.browserstack.com, api-cloud, binary lokal, dan aset percy.io."
-    }
-  },
-  {
     "id": "in-mpl",
     "name": "MPL (Mobile Premier League)",
     "country_code": "IN",
@@ -2244,86 +2199,6 @@
     "notes": {
       "en": "Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.",
       "id": "Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour."
-    }
-  },
-  {
-    "id": "in-meesho",
-    "name": "Meesho",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://hackerone.com/meesho_bbp",
-    "policy_url": "https://hackerone.com/meesho_bbp",
-    "contact_url": null,
-    "contact_email": "security@meesho.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "meesho.com",
-      "valmo.in"
-    ],
-    "channels": [
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you follow this policy and test in good faith, Meesho considers your research to be authorized and will not pursue legal action for activities performed within scope.",
-    "recognition": [
-      "leaderboard"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Web and platform rewards run from $100 to $2000 by severity, mobile from $100 to $2500; about $21,750 has been paid since launch.",
-      "id": "Hadiah web dan platform berkisar $100 hingga $2000 per severity, mobile $100 hingga $2500; sekitar $21.750 telah dibayarkan sejak peluncuran."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty programme hosted on HackerOne and launched in February 2026, covering Meesho, Valmo and supply apps across web, platform and mobile assets. Reports go through HackerOne with security@meesho.com as a contact address.",
-      "id": "Program bug bounty di HackerOne yang diluncurkan Februari 2026, mencakup aplikasi Meesho, Valmo, dan supply pada aset web, platform, dan mobile. Laporan lewat HackerOne dengan security@meesho.com sebagai alamat kontak."
-    }
-  },
-  {
-    "id": "in-urban-company",
-    "name": "Urban Company",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://hackerone.com/urbancompany",
-    "policy_url": "https://hackerone.com/urbancompany",
-    "contact_url": null,
-    "contact_email": "security@urbancompany.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "urbancompany.com",
-      "urbanclap.com"
-    ],
-    "channels": [
-      "hackerone"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "leaderboard"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Tier 1 rewards $50-4000 and tier 2 rewards $50-1000 depending on severity.",
-      "id": "Hadiah Tier 1 $50-4000 dan Tier 2 $50-1000 tergantung severity."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Public bug bounty programme on HackerOne started in June 2021, with the policy republished on 7 December 2026 and effective from 8 December 2026. Twelve assets are in scope. The public page carries no safe harbour statement.",
-      "id": "Program bug bounty publik di HackerOne yang dimulai Juni 2021, dengan kebijakan diterbitkan ulang 7 Desember 2026 dan berlaku sejak 8 Desember 2026. Dua belas aset masuk cakupan. Halaman publiknya tidak memuat pernyataan safe harbour."
     }
   },
   {
