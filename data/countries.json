@@ -18,12 +18,6 @@
     "name_id": "Andorra"
   },
   {
-    "country_code": "AO",
-    "slug": "Angola",
-    "name_en": "Angola",
-    "name_id": "Angola"
-  },
-  {
     "country_code": "AG",
     "slug": "Antigua-and-Barbuda",
     "name_en": "Antigua and Barbuda",
@@ -82,12 +76,6 @@
     "slug": "Barbados",
     "name_en": "Barbados",
     "name_id": "Barbados"
-  },
-  {
-    "country_code": "BY",
-    "slug": "Belarus",
-    "name_en": "Belarus",
-    "name_id": "Belarus"
   },
   {
     "country_code": "BE",
@@ -192,16 +180,16 @@
     "name_id": "Chili"
   },
   {
-    "country_code": "CN",
-    "slug": "China",
-    "name_en": "China",
-    "name_id": "Tiongkok"
-  },
-  {
     "country_code": "CO",
     "slug": "Colombia",
     "name_en": "Colombia",
     "name_id": "Kolombia"
+  },
+  {
+    "country_code": "CG",
+    "slug": "Congo",
+    "name_en": "Republic of the Congo",
+    "name_id": "Kongo"
   },
   {
     "country_code": "CR",
@@ -210,16 +198,16 @@
     "name_id": "Kosta Rika"
   },
   {
+    "country_code": "CI",
+    "slug": "Cote-d-Ivoire",
+    "name_en": "Côte d'Ivoire",
+    "name_id": "Pantai Gading"
+  },
+  {
     "country_code": "HR",
     "slug": "Croatia",
     "name_en": "Croatia",
     "name_id": "Kroasia"
-  },
-  {
-    "country_code": "CU",
-    "slug": "Cuba",
-    "name_en": "Cuba",
-    "name_id": "Kuba"
   },
   {
     "country_code": "CW",
@@ -238,12 +226,6 @@
     "slug": "Czech-Republic",
     "name_en": "Czech Republic",
     "name_id": "Ceko"
-  },
-  {
-    "country_code": "CI",
-    "slug": "Cote-d-Ivoire",
-    "name_en": "Côte d'Ivoire",
-    "name_id": "Pantai Gading"
   },
   {
     "country_code": "CD",
@@ -358,12 +340,6 @@
     "slug": "Grenada",
     "name_en": "Grenada",
     "name_id": "Grenada"
-  },
-  {
-    "country_code": "GT",
-    "slug": "Guatemala",
-    "name_en": "Guatemala",
-    "name_id": "Guatemala"
   },
   {
     "country_code": "GN",
@@ -744,12 +720,6 @@
     "name_id": "Qatar"
   },
   {
-    "country_code": "CG",
-    "slug": "Congo",
-    "name_en": "Republic of the Congo",
-    "name_id": "Kongo"
-  },
-  {
     "country_code": "RO",
     "slug": "Romania",
     "name_en": "Romania",
@@ -808,12 +778,6 @@
     "slug": "Singapore",
     "name_en": "Singapore",
     "name_id": "Singapura"
-  },
-  {
-    "country_code": "SK",
-    "slug": "Slovakia",
-    "name_en": "Slovakia",
-    "name_id": "Slowakia"
   },
   {
     "country_code": "SI",

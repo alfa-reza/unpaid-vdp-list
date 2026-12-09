@@ -593,7 +593,7 @@
       "form"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "criminal-law warning",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -656,8 +656,8 @@
     "name": "Council of European National Top-Level Domain Registries",
     "country_code": "BE",
     "category": "company",
-    "official_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html.",
-    "policy_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html.",
+    "official_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html",
+    "policy_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html",
     "contact_url": null,
     "contact_email": "security@centr.org",
     "securitytxt_url": null,
