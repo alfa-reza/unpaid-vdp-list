@@ -466,50 +466,6 @@
     }
   },
   {
-    "id": "sa-salla",
-    "name": "Salla",
-    "country_code": "SA",
-    "category": "company",
-    "official_url": "https://salla.dev/.well-known/security.txt",
-    "policy_url": "https://salla.com/en/privacy-policy/",
-    "contact_url": null,
-    "contact_email": "security@salla.sa",
-    "securitytxt_url": "https://salla.dev/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "salla.sa",
-      "salla.dev"
-    ],
-    "channels": [
-      "email",
-      "security_txt",
-      "intigriti"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "AR"
-    ],
-    "restriction": {
-      "type": "invite_only",
-      "en": "The security.txt says researchers need an Intigriti account, or must email security@salla.sa to request an invitation.",
-      "id": "security.txt menyatakan peneliti memerlukan akun Intigriti, atau harus mengirim email ke security@salla.sa untuk meminta undangan."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Salla publishes an RFC 9116 security.txt at salla.dev. Reports go to security@salla.sa or through Intigriti; an Intigriti account is needed, or researchers can email for an invitation. The file's Policy field points only to the general privacy policy, and it states no safe-harbor, reward or recognition terms.",
-      "id": "Salla menerbitkan security.txt RFC 9116 di salla.dev. Laporan dikirim ke security@salla.sa atau melalui Intigriti; diperlukan akun Intigriti, atau peneliti dapat mengirim email untuk meminta undangan. Kolom Policy pada file tersebut hanya mengarah ke kebijakan privasi umum, dan tidak menyatakan ketentuan safe harbor, hadiah, atau pengakuan."
-    }
-  },
-  {
     "id": "sa-saudi-arabia-amanahs-via-nca-haseen",
     "name": "Saudi Arabia; amanahs via NCA Haseen",
     "country_code": "SA",
