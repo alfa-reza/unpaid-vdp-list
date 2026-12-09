@@ -3916,83 +3916,6 @@
     }
   },
   {
-    "id": "gb-barclays",
-    "name": "Barclays",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://barclays.responsibledisclosure.com/hc/en-us",
-    "policy_url": "https://barclays.responsibledisclosure.com/hc/en-us",
-    "contact_url": "https://barclays.responsibledisclosure.com",
-    "contact_email": "internetsecurity@barclays.com",
-    "securitytxt_url": "https://barclays.co.uk/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "barclays.co.uk",
-      "barclays.com"
-    ],
-    "channels": [
-      "portal",
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Application security issues go through the official Synack-powered ResponsibleDisclosure portal (verified live 2026-12-09); corporate security.txt also lists internetsecurity@barclays.com. Terms ask researchers not to request compensation.",
-      "id": "Masalah keamanan aplikasi ditangani lewat portal ResponsibleDisclosure bertenaga Synack yang resmi (terverifikasi live 2026-12-09); security.txt korporat juga mencantumkan internetsecurity@barclays.com. Ketentuan meminta peneliti tidak meminta kompensasi."
-    }
-  },
-  {
-    "id": "gb-monzo",
-    "name": "Monzo",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://app.intigriti.com/company/programs/monzobank/monzopublicbugbountyprogram/detail",
-    "policy_url": "https://app.intigriti.com/company/programs/monzobank/monzopublicbugbountyprogram/detail",
-    "contact_url": null,
-    "contact_email": "security@monzo.com",
-    "securitytxt_url": "https://monzo.com/.well-known/security.txt",
-    "pgp_key_url": "https://monzo.com/.well-known/monzo-publickey.asc",
-    "hall_of_fame_url": null,
-    "domains": [
-      "monzo.com"
-    ],
-    "channels": [
-      "intigriti",
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Program brief states safe harbour for researchers is applied (verified on the public Intigriti brief, 2026-12-09).",
-    "recognition": [
-      "leaderboard"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": {
-      "en": "Monzo runs a public bug bounty on Intigriti; brief is public without login and pays per severity tier from GBP 50 up to GBP 12,500 (e.g. Critical Tier 1 GBP 8,250). Security.txt also lists security@monzo.com and a PGP key.",
-      "id": "Monzo menjalankan bug bounty publik di Intigriti; brief terbuka tanpa login dan membayar per tingkat severity dari GBP 50 hingga GBP 12.500 (mis. Kritis Tier 1 GBP 8.250). Security.txt juga mencantumkan security@monzo.com dan kunci PGP."
-    }
-  },
-  {
     "id": "gb-bt-group",
     "name": "BT Group (incl. EE)",
     "country_code": "GB",
@@ -4066,191 +3989,6 @@
     "notes": {
       "en": "Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt).",
       "id": "Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)."
-    }
-  },
-  {
-    "id": "gb-john-lewis-partnership",
-    "name": "John Lewis Partnership",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://hackerone.com/john_lewis",
-    "policy_url": "https://hackerone.com/john_lewis",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://www.johnlewis.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "johnlewis.com"
-    ],
-    "channels": [
-      "hackerone",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Policy states \"Any activities conducted in a manner consistent with this policy will be considered authorised conduct and we will not initiate legal action against you\" (page read 2026-12-09).",
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The John Lewis security.txt points to the HackerOne external program page, which documents an authorised-conduct, no-legal-action policy and asks researchers to use the Contact Security Team link; no bounty payments are mentioned.",
-      "id": "Security.txt John Lewis mengarah ke halaman program eksternal di HackerOne, yang memuat kebijakan aktivitas resmi tanpa tindakan hukum dan meminta peneliti memakai tautan Contact Security Team; tidak ada pembayaran bounty yang disebutkan."
-    }
-  },
-  {
-    "id": "gb-natwest-group",
-    "name": "NatWest Group",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://bugcrowd.com/natwest-vdp",
-    "policy_url": "https://bugcrowd.com/natwest-vdp",
-    "contact_url": null,
-    "contact_email": "vdp@natwest.com",
-    "securitytxt_url": "https://www.natwestgroup.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://bugcrowd.com/natwest-vdp",
-    "domains": [
-      "natwestgroup.com",
-      "natwest.com"
-    ],
-    "channels": [
-      "bugcrowd",
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Public Bugcrowd brief shows the Safe harbor badge (brief readable without login, 2026-12-09).",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "NatWest Group's security.txt directs submissions, policy, scope and hall of fame to its public Bugcrowd VDP; the brief states no monetary reward will be provided. Corporate vdp@natwest.com is listed as contact.",
-      "id": "Security.txt NatWest Group mengarahkan pengiriman, kebijakan, scope, dan hall of fame ke VDP publiknya di Bugcrowd; brief menyatakan tidak ada reward monetier. vdp@natwest.com tercantum sebagai kontak korporat."
-    }
-  },
-  {
-    "id": "gb-sky",
-    "name": "Sky UK",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://www.sky.com/help/articles/responsible-disclosure",
-    "policy_url": "https://www.sky.com/help/articles/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "sky.com"
-    ],
-    "channels": [
-      "bugcrowd",
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Public Sky UK/ROI Bugcrowd brief shows the Safe harbor badge (brief readable without login, 2026-12-09).",
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Sky's responsible disclosure help article routes reports to its Bugcrowd program; the public Sky UK/ROI brief is paid (example reward chart P1 USD 500-1000, average payout about USD 833 over the last three months).",
-      "id": "Artikel help responsible disclosure Sky mengarahkan laporan ke program Bugcrowd-nya; brief publik Sky UK/ROI berbayar (contoh tabel reward P1 USD 500-1000, rata-rata pembayaran sekitar USD 833 dalam tiga bulan terakhir)."
-    }
-  },
-  {
-    "id": "gb-easyjet",
-    "name": "easyJet",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://easyjet.responsibledisclosure.com/hc/en-us",
-    "policy_url": "https://easyjet.responsibledisclosure.com/hc/en-us",
-    "contact_url": "https://easyjet.responsibledisclosure.com/hc/en-us",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "easyjet.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Application security reports go through easyJet's official Synack-powered ResponsibleDisclosure portal (verified live 2026-12-09); researchers are asked not to request compensation.",
-      "id": "Laporan keamanan aplikasi masuk lewat portal ResponsibleDisclosure bertenaga Synack milik easyJet (terverifikasi live 2026-12-09); peneliti diminta tidak meminta kompensasi."
-    }
-  },
-  {
-    "id": "gb-tesco",
-    "name": "Tesco",
-    "country_code": "GB",
-    "category": "company",
-    "official_url": "https://hackerone.com/tesco",
-    "policy_url": "https://hackerone.com/tesco",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "tesco.com"
-    ],
-    "channels": [
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Official Tesco PLC VDP on HackerOne lists Gold Standard Safe Harbor (page read 2026-12-09).",
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Official Tesco PLC VDP managed on HackerOne with public scope and SLAs; safe harbor granted, no bounty payments mentioned. Tesco Insurance runs a separate email-based programme.",
-      "id": "VDP resmi Tesco PLC yang dikelola di HackerOne dengan scope dan SLA publik; safe harbor diberikan, tidak ada pembayaran bounty yang disebutkan. Tesco Insurance menjalankan program terpisah berbasis email."
     }
   },
   {
@@ -4362,6 +4100,188 @@
     "notes": {
       "en": "Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.",
       "id": "Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui."
+    }
+  },
+  {
+    "id": "gb-university-of-warwick",
+    "name": "University of Warwick",
+    "country_code": "GB",
+    "category": "university",
+    "official_url": "https://warwick.ac.uk/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "CSIIRT@warwick.ac.uk",
+    "securitytxt_url": "https://warwick.ac.uk/.well-known/security.txt",
+    "pgp_key_url": "https://warwick.ac.uk/itss/war-csiirt.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "warwick.ac.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.",
+      "id": "University of Warwick menerbitkan security.txt (kedaluwarsa 2027-02-28) yang mengarahkan laporan ke tim WAR-CSIIRT via email, dengan kunci PGP yang dipublikasikan. Tidak ditemukan halaman kebijakan disclosure terpisah saat verifikasi."
+    }
+  },
+  {
+    "id": "gb-gamechanger360",
+    "name": "GameChanger360",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://gamechanger360.co.uk/legal/vulnerability-disclosure",
+    "policy_url": "https://gamechanger360.co.uk/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@gamechanger360.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gamechanger360.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "\"a commitment that good-faith research within this policy is authorised and will not be met with legal action\" (read 2026-12-09).",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered.",
+      "id": "Perusahaan govtech Inggris dengan kebijakan disclosure self-hosted yang rinci untuk situsnya; pertanyaan scope dapat dikirim ke security@gamechanger360.co.uk sebelum pengujian. Tidak menawarkan reward moneter."
+    }
+  },
+  {
+    "id": "gb-iot-technologies",
+    "name": "IoT Technologies",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://iottechnologies.co.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://iottechnologies.co.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@iottechnologies.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iottechnologies.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "\"We will not take legal action against researchers acting in good faith under this policy.\" (read 2026-12-09).",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts.",
+      "id": "Perusahaan keamanan IoT Inggris; laporan via email dengan pengiriman terenkripsi tersedia atas permintaan. Menyatakan eksplisit tidak menjalankan bug bounty dan tidak membayar reward, biaya, atau hadiah."
+    }
+  },
+  {
+    "id": "gb-quarterwise",
+    "name": "Quarterwise",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://quarterwise.co.uk/security/disclosure",
+    "policy_url": "https://quarterwise.co.uk/security/disclosure",
+    "contact_url": "https://quarterwise.co.uk/security/report",
+    "contact_email": "security@quarterwise.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "quarterwise.co.uk"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "\"we will treat your research as authorised. We will not pursue or support legal action against you for it\" (read 2026-12-09).",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": "Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration; e.g. Critical £500 (read 2026-12-09).",
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity.",
+      "id": "Fintech Inggris untuk alat pajak terkait HMRC dengan kebijakan self-hosted: laporan via form security report atau email; kredit mengikuti preferensi peneliti dan reward dibayar berdasarkan severity."
+    }
+  },
+  {
+    "id": "gb-swiftrms",
+    "name": "swiftRMS",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://swiftrms.co.uk/security-policy",
+    "policy_url": "https://swiftrms.co.uk/security-policy",
+    "contact_url": null,
+    "contact_email": "security@swiftrms.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swiftrms.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "\"We will not pursue or support legal action against you for good-faith research that follows this policy.\" (read 2026-12-09).",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty.",
+      "id": "Penyedia SaaS Inggris untuk manajemen perumahan; laporan via email, kredit publik atas permintaan, tanpa bug bounty berbayar."
     }
   }
 ]
