@@ -1662,7 +1662,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "The Scottish Government affirms that it will not seek prosecution of any security researcher who reports any security vulnerability on an Scottish Government service or system, where the researcher has acted in good faith and in accordance with this disclosure policy.",
     "recognition": [
       "none"
     ],

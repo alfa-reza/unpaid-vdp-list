@@ -95,7 +95,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Latvijas Banka untertakes to perform no legal actions against honest cyber security researchers and persons who:",
     "recognition": [
       "thanks"
     ],
@@ -133,7 +133,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.",
     "recognition": [
       "letter"
     ],
@@ -142,7 +142,11 @@
     "languages": [
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules",
+      "id": "Partisipasi memerlukan registrasi terlebih dahulu di platform CVD CERT.LV dan kepatuhan pada aturan program"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {

@@ -134,7 +134,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you did follow the instructions as mentioned here above, we will not take any legal action against you in regard to the report,",
     "recognition": [
       "thanks"
     ],
@@ -321,7 +321,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous ne poursuivons pas une recherche menée de bonne foi dans ces règles.",
     "recognition": [
       "none"
     ],
@@ -434,7 +434,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous n'engagerons aucune action en justice contre vous à propos du signalement dès lors que vous respectez nos conditions.",
     "recognition": [
       "thanks"
     ],
@@ -509,7 +509,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who discover and report vulnerabilities in good faith, provided they adhere to the guidelines on this page.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -546,7 +546,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Ne pas engager d'actions légales contre les chercheurs en sécurité qui signalent des vulnérabilités en suivant cette politique",
     "recognition": [
       "none"
     ],
@@ -588,7 +588,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not initiate legal action against you solely for activity that fully complies with its terms.",
     "recognition": [
       "thanks"
     ],
@@ -626,7 +626,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Aucune action légale ne sera engagée contre un chercheur agissant de bonne foi dans le cadre d'une divulgation responsable.",
     "recognition": [
       "none"
     ],

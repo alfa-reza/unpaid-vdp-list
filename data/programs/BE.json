@@ -19,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen.",
     "recognition": [
       "none"
     ],
@@ -131,7 +131,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in respect of the report.",
     "recognition": [
       "none"
     ],
@@ -245,7 +245,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "N’intenter aucune action en justice contre vous ;",
     "recognition": [
       "none"
     ],

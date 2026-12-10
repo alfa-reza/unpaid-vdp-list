@@ -19,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not initiate legal action against people attempting to find vulnerabilities within our systems who adhere to this policy.",
     "recognition": [
       "none"
     ],

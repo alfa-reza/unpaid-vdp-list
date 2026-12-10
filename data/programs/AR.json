@@ -204,7 +204,7 @@
       "security_txt"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "No iniciamos acciones legales contra quien investigue siguiendo esta política.",
     "recognition": [
       "letter"
     ],
@@ -389,7 +389,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage security research and responsible disclosure of security-related vulnerabilities, hereby InvGate states that will not pursue civil or criminal action nor send notice to law enforcement forces for accidental or good faith violations of InvGate's Responsible Vulnerability Disclosure Program's Terms and Conditions (\"the RVDP policy\").",
     "recognition": [
       "thanks"
     ],

@@ -134,7 +134,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow this policy in good faith, we will treat your research as authorised by Enkelt Overblik. We will not bring a civil claim against you for that research, and we will not ask the police or a prosecutor to pursue you for it.",
     "recognition": [
       "thanks"
     ],
@@ -285,7 +285,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not pursue or support any legal action related to your research",
     "recognition": [
       "hall_of_fame"
     ],

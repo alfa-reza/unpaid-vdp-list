@@ -245,7 +245,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Verisure ei ryhdy oikeustoimiin ilmoittajia vastaan, jotka vilpittömässä mielessä havaitsevat ja paljastavat tietoturvahaavoittuvuudet tämän käytännön mukaisesti.",
     "recognition": [
       "none"
     ],

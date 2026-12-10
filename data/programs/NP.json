@@ -19,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your research, we will not initiate or recommend any legal action against you.",
     "recognition": [
       "hall_of_fame",
       "leaderboard"
@@ -209,7 +209,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue or support legal action against you for security research carried out in good faith that follows this policy. We consider such research to be authorised, and we will not treat it as a breach of our Acceptable Use Policy or Terms of Use.",
     "recognition": [
       "none"
     ],

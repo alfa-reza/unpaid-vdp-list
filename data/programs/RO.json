@@ -19,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Given that the security researcher will comply with the following set of terms, Banca Transilvania will acknowledge that the vulnerability identification has been conducted in good faith and will not pursue any legal action.",
     "recognition": [
       "none"
     ],
@@ -132,7 +132,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Safe harbor: we will not pursue legal action against researchers who act in good faith, follow this policy, and avoid privacy violations or service disruption.",
     "recognition": [
       "thanks"
     ],
@@ -169,7 +169,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Pentru o semnalare făcută cu bună-credință și cu respectarea acestor condiții nu vom iniția demersuri împotriva dumneavoastră.",
     "recognition": [
       "thanks"
     ],

@@ -306,7 +306,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow these rules in good faith, we will not pursue legal action against you for your research.",
     "recognition": [
       "thanks"
     ],
@@ -427,7 +427,7 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "cve",

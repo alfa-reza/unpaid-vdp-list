@@ -19,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We interpret activities by participants that comply with the policy as authorized access under the Swiss Penal Code. This includes Swiss Penal Code paragraphs 143, 143bis and 144bis.",
     "recognition": [
       "thanks"
     ],
@@ -94,7 +94,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Wenn eine Schwachstelle in Bezug auf die Systeme des Kantons innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird das KAIO keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten.",
     "recognition": [
       "none"
     ],

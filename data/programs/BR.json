@@ -19,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you report a vulnerability in good faith and in accordance with this policy, Afya will not pursue legal action against you for that activity, and we will work to understand and remediate the issue promptly.",
     "recognition": [
       "thanks"
     ],
@@ -572,7 +572,7 @@
       "security_txt"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Comprometemo-nos a não tomar medidas legais contra pesquisadores que, de boa-fé:",
     "recognition": [
       "thanks"
     ],
@@ -609,7 +609,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "No tomaremos acciones legales contra quien investigue y reporte de buena fe, siguiendo estas reglas.",
     "recognition": [
       "none"
     ],
@@ -757,8 +757,8 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Pesquisadores que cumprirem esta política e atuarem de boa-fé não serão tratados como responsáveis por acesso indevido decorrente exclusivamente dos testes autorizados por esta política.",
     "recognition": [
       "thanks"
     ],

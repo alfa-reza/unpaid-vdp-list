@@ -244,7 +244,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and D2L will not recommend or pursue legal action related to your research.",
     "recognition": [
       "none"
     ],

@@ -95,7 +95,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "For responsible disclosure submitted in accordance with and respecting our Responsible Disclosure Policy, related to systems that are configured by or operated by Kahoot, we will not take legal action against you.",
     "recognition": [
       "none"
     ],

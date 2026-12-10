@@ -19,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Additionally, we will not initiate legal action against you as long as you adhere, in good-faith, to responsible disclosure practices, including the processes and principles described herein.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -135,7 +135,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action for responsible disclosure. We consider such research as authorized access under the law.",
     "recognition": [
       "hall_of_fame",
       "letter",

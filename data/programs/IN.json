@@ -279,7 +279,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not pursue legal action for good faith research that is in compliance to this Policy.",
     "recognition": [
       "thanks"
     ],
@@ -354,7 +354,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Provided you comply with this Responsible Disclosure Policy, Layers Education will not initiate legal action against you for good-faith security research.",
     "recognition": [
       "none"
     ],
@@ -504,7 +504,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -578,7 +578,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -615,7 +615,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Saproh will not initiate or pursue civil or criminal action against researchers who discover and report security vulnerabilities in good faith and in full compliance with this Policy.",
     "recognition": [
       "none"
     ],
@@ -727,7 +727,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -839,7 +839,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below).",
     "recognition": [
       "hall_of_fame"
     ],

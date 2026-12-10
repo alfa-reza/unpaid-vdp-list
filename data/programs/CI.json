@@ -94,7 +94,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Vous êtes autorisé à tester sur la sandbox publique et les domaines getinopay.com / api.getinopay.com / app.getinopay.com, sans extraire de données réelles ni perturber le service.",
     "recognition": [
       "hall_of_fame"
     ],

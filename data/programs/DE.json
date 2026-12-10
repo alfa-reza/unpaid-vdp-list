@@ -244,7 +244,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you act within this Policy and in good faith, Elevatry will not take civil action against you or file a criminal complaint on that account.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -321,7 +321,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not to take legal action against individuals who act in accordance with these rules and in good faith.",
     "recognition": [
       "hall_of_fame",
       "letter"
@@ -434,7 +434,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "not to pursue criminal charges against you as long as you have complied with the Policy and Principles. This does not apply if recognizable criminal intentions have been or are being pursued.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -511,7 +511,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Wenn Sie diese Grundregeln einhalten, wird die Polizei nicht eingeschaltet. Bei erkennbaren kriminellen Absichten erfolgt jedoch eine Meldung an die Strafverfolgungsbehörden.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -660,7 +660,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Sofern das Handeln von Sicherheitsforschenden den vorgenannten Vorgaben entspricht, erfolgt keine Einbindung von Strafverfolgungsbehörden. Dies gilt nicht, wenn erkennbar kriminelle Absichten verfolgt werden.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -886,7 +886,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take legal action against you, nor will we ask the investigating authorities to take action against you.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1112,7 +1112,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Sofern das Handeln von Sicherheitsforschenden den vorgenannten Vorgaben entspricht, erfolgt keine Einbindung von Strafverfolgungsbehörden.",
     "recognition": [
       "letter"
     ],

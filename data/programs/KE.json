@@ -167,7 +167,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take action against anyone who reports in good faith and follows these guidelines.",
     "recognition": [
       "thanks"
     ],
@@ -391,7 +391,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Workpay will not pursue legal action against researchers who:",
     "recognition": [
       "hall_of_fame"
     ],

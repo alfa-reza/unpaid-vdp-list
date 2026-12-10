@@ -211,8 +211,8 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "A participant in the Apple Security Bounty program will not be deemed to be in breach of applicable Apple license provisions which provide that a user of Apple software may not copy, decompile, reverse engineer, disassemble, attempt to derive the source code of, decrypt, modify, or create derivative works of such Apple software, for in-scope actions performed by that participant where all of the following are met:",
     "recognition": [
       "cve",
       "hall_of_fame",
@@ -374,7 +374,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue or support legal action against you for security research and vulnerability reporting conducted in good faith and in accordance with this policy. Specifically, we consider such activity to be authorized, and we will not treat it as a violation of our acceptable-use terms.",
     "recognition": [
       "thanks"
     ],
@@ -790,7 +790,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "The EBU will not seek prosecution of any security researcher who reports in good faith and in accordance with this policy",
     "recognition": [
       "hall_of_fame"
     ],
@@ -937,7 +937,7 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "cve",
@@ -980,7 +980,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you act in good faith, comply with this policy, and avoid privacy violations, service disruption, data exfiltration, and unauthorised access beyond what is strictly necessary to verify a vulnerability, we will not pursue legal action in respect of your responsible research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1128,7 +1128,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow this policy, we will not pursue or support legal action against you for your research, and we will say so if anyone else asks.",
     "recognition": [
       "thanks"
     ],
@@ -1275,7 +1275,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Lenovo will not pursue legal actions as a result of such testing provided a good faith effort is made to follow the Coordinated Vulnerability Disclosure process and testing complies with all applicable laws.",
     "recognition": [
       "none"
     ],
@@ -1463,7 +1463,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage research and responsible disclosure of security vulnerabilities, we will not pursue civil or criminal action, or send notice to law enforcement for accidental or good faith violations of Microsoft Bug Bounty Terms and Conditions (\"the policy\").",
     "recognition": [
       "cve",
       "hall_of_fame",
@@ -1505,7 +1505,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider this research to be: Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy;",
     "recognition": [
       "cve"
     ],
@@ -1583,7 +1583,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have complied with the above conditions and have not committed any other breaches of the legal framework, we will not take legal action against you,",
     "recognition": [
       "none"
     ],
@@ -1620,7 +1620,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Good-faith researchers who follow these guidelines are fully protected. We will never pursue legal action against compliant research.",
     "recognition": [
       "cve",
       "hall_of_fame"
@@ -1695,7 +1695,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not pursue or support any legal action related to your research;",
     "recognition": [
       "thanks"
     ],
@@ -1769,7 +1769,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "One Acre Fund considers Good Faith Security Research - as defined in this policy - to be authorized activity. We will not initiate, recommend, or support legal action (civil or criminal) against researchers who comply with this policy and act in good faith, including under applicable computer misuse, cybercrime, or unauthorized access laws in relevant jurisdictions.",
     "recognition": [
       "unknown"
     ],
@@ -1993,7 +1993,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you conduct security research in good faith, within this policy, and exclusively on assets explicitly listed as in scope or confirmed by us in writing, we consider that research authorized. Protectstar will not initiate or support legal action for such research to the extent the claims are within our control.",
     "recognition": [
       "cve",
       "hall_of_fame"
@@ -2485,7 +2485,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow the instructions below, we will not take any legal action against you regarding your report.",
     "recognition": [
       "none"
     ],
@@ -2562,7 +2562,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Twin Health supports good-faith security research. If you follow these guidelines, we will not take legal action against you or request law enforcement involvement.",
     "recognition": [
       "thanks"
     ],
@@ -2599,7 +2599,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "No legal action will be pursued against individuals who adhere to this policy and act in good faith",
     "recognition": [
       "hall_of_fame"
     ],
@@ -2747,7 +2747,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage responsible reporting, we will not take legal action against you or ask law enforcement to investigate if you comply with the following Responsible Disclosure Guidelines:",
     "recognition": [
       "none"
     ],
@@ -2756,7 +2756,11 @@
     "languages": [
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first",
+      "id": "Jangan mencari kerentanan di ushahidi.com atau properti Ushahidi lainnya; uji salinan yang Anda instal sendiri atau atur akses server staging dengan Ushahidi terlebih dahulu"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
@@ -2858,7 +2862,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Testing activities conducted in accordance with this Program are protected by a Safe Harbor, meaning that we will not initiate legal action against you.",
     "recognition": [
       "none"
     ],

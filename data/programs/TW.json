@@ -56,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "AUO Display Plus will not bring civil or criminal action against them.",
     "recognition": [
       "cve",
       "hall_of_fame"
@@ -169,7 +169,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage responsible vulnerability disclosure, the company promises that it will not take any legal action against the reporting party or cybersecurity researchers as long as they comply with the Product Cybersecurity Vulnerability Reporting Policy.",
     "recognition": [
       "thanks"
     ],

@@ -132,7 +132,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action.",
     "recognition": [
       "none"
     ],
@@ -364,7 +364,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you report a bug in accordance with our policy, we will not take any legal action against you.",
     "recognition": [
       "hall_of_fame"
     ],

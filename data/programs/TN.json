@@ -56,7 +56,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "En soumettant de manière responsable vos résultats à Idaraty conformément à ces directives, Idaraty accepte de ne pas engager de poursuites judiciaires contre vous. Idaraty se réserve tous les droits légaux en cas de non-respect de ces directives.",
     "recognition": [
       "none"
     ],
@@ -132,7 +132,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers acting in good faith under this policy.",
     "recognition": [
       "thanks"
     ],
@@ -168,7 +168,7 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"

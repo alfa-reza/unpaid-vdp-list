@@ -170,7 +170,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take legal action against security researchers who act in good faith and in compliance with this policy.",
     "recognition": [
       "thanks"
     ],

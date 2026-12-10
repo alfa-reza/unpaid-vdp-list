@@ -130,7 +130,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We won’t take legal action if:",
     "recognition": [
       "hall_of_fame"
     ],
@@ -167,7 +167,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage responsible disclosure, we will not take legal action against security researchers in relation to the discovery and reporting of a potential security vulnerability. This is provided that all such potential security vulnerabilities are discovered and reported strictly in accordance with this Responsible Disclosure Program.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -465,7 +465,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Heidi Health will not pursue civil or criminal action, and will not refer matters to law enforcement, against any individual who:",
     "recognition": [
       "none"
     ],

@@ -57,7 +57,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -468,7 +468,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -505,7 +505,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "discretionary"
     ],
@@ -542,7 +542,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -579,7 +579,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "none"
     ],

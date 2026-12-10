@@ -906,7 +906,7 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "certificate",
@@ -2557,7 +2557,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Pemprov Kaltara tidak akan menempuh jalur hukum terhadap hunter yang beritikad baik dan mematuhi kebijakan ini.",
     "recognition": [
       "certificate"
     ],
@@ -2566,7 +2566,11 @@
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Safe harbor applies only to hunters registered on the Bug Hunter Kaltara platform who comply with its terms",
+      "id": "Safe harbor hanya berlaku bagi hunter yang terdaftar di platform Bug Hunter Kaltara dan mematuhi ketentuannya"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
@@ -3061,7 +3065,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue or recommend legal action against reporters who discover and report vulnerabilities in accordance with this policy.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -3727,7 +3731,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Perusahaan tidak akan menempuh tindakan hukum atau perdata terhadap Researcher. Aktivitas Researcher dianggap sebagai aktivitas yang sah dan diizinkan.",
     "recognition": [
       "none"
     ],
@@ -4139,7 +4143,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "SumedangKab-CSIRT menjamin perlindungan hukum bagi peneliti yang mematuhi prinsip Responsible Disclosure:",
     "recognition": [
       "certificate",
       "hall_of_fame"
@@ -5563,7 +5567,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Researchers who follow the rules above will not face legal action from us and will not have their account terminated.",
     "recognition": [
       "letter",
       "thanks"

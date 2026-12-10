@@ -45,7 +45,7 @@
     "category": "national_government",
     "program_type": "active",
     "official_url": "http://www.cncs.gov.pt/docs/1782487642.pdf",
-    "policy_url": "http://www.cncs.gov.pt/docs/1782487642.pdf",
+    "policy_url": "https://www.cncs.gov.pt/docs/1782487642.pdf",
     "contact_url": null,
     "contact_email": "cert@cert.pt",
     "securitytxt_url": null,
@@ -57,7 +57,7 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"
