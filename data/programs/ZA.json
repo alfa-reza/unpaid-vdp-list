@@ -423,45 +423,6 @@
     }
   },
   {
-    "id": "za-makro-massmart-vdp",
-    "name": "Makro South Africa / Massmart Vulnerability Disclosure",
-    "country_code": "ZA",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.makro.co.za/",
-    "policy_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://www.makro.co.za/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "makro.co.za",
-      "massmart.co.za",
-      "corporate.walmart.com"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Makro South Africa (Massmart, subsidiary of Walmart) has a security.txt at makro.co.za/.well-known/security.txt pointing to Walmart corporate responsible disclosure policy (corporate.walmart.com/article/responsible-disclosure-policy) and local Massmart policy page (massmart.co.za/policy-and-guidelines/). Massmart policy page returns 404. Walmart corporate page is third-party corporate parent page. No safe harbor confirmed on the local Makro/Massmart pages accessible. Inclusion based on verified local security.txt with working contact link.",
-      "id": "Makro South Africa (Massmart, subsidiary of Walmart) has a security.txt at makro.co.za/.well-known/security.txt pointing to Walmart corporate responsible disclosure policy (corporate.walmart.com/article/responsible-disclosure-policy) and local Massmart policy page (massmart.co.za/policy-and-guidelines/). Massmart policy page returns 404. Walmart corporate page is third-party corporate parent page. No safe harbor confirmed on the local Makro/Massmart pages accessible. Inclusion based on verified local security.txt with working contact link."
-    }
-  },
-  {
     "id": "za-multichoice-responsible-disclosure-policy",
     "name": "MultiChoice Responsible Disclosure Policy",
     "country_code": "ZA",
