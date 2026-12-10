@@ -33,10 +33,13 @@ The 12 passive-notes entries and the 99 unknown-channel actives were audited
 on their official pages: 9 reclassified passive (JakartaProv-CSIRT, Drenthe,
 Muenster, UT Austin, UNJ, NAM-CSIRT, Schiphol, Arrival, BookStack), real
 channels recorded for the rest, Radboud/TU/e/NH Secretary of State gained
-explicit evidence. Cohort A remainder (78) audited in a second pass; cohort B
-(825, mostly unread diodb entries) remains for a future pass - no mass
-downgrade. One entry removed: pk-nadra-program (no official NADRA program
-page or intake exists).
+explicit evidence. Cohort A remainder (78) audited in a second pass: 20 more reclassified
+passive (mostly national CERT coordination channels), DFI Nusantara added
+to do-not-test (terms forbid testing), CTBC Bank Indonesia removed (VDP
+runs on YesWeHack). Cohort B (825, mostly unread diodb entries) remains for
+a future pass - no mass downgrade. Entries removed in this maintenance:
+pk-nadra-program, id-ctbc-bank-indonesia-vdp. Branch totals after
+maintenance: 2,263 programs (1,693 active, 570 passive).
 
 - Cohort A (verified): **89** entries with `program_type=active`,
   `safe_harbor=none`, `reward=none`, `recognition=["none"]`.
