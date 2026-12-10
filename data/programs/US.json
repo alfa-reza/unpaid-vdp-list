@@ -3276,43 +3276,6 @@
     }
   },
   {
-    "id": "us-collier-county-fl-sheriff-vdp",
-    "name": "Collier County Sheriff's Office (Florida)",
-    "country_code": "US",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://www.colliersheriff.org/my-ccso/vulnerability-disclosure-program",
-    "policy_url": "https://www.colliersheriff.org/my-ccso/vulnerability-disclosure-program",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "colliersheriff.org"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you follow these guidelines and act in good faith, we will not initiate legal action against you.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The policy is published on the Sheriff's Office site and submissions are handled through an embedded Bugcrowd form.",
-      "id": "Kebijakan diterbitkan di situs Kantor Sheriff dan pengiriman ditangani melalui formulir Bugcrowd yang tertanam."
-    }
-  },
-  {
     "id": "us-comcast",
     "name": "Comcast",
     "country_code": "US",
@@ -5870,46 +5833,6 @@
     "notes": {
       "en": "Favor runs a security disclosure program for its delivery platform; listed in diodb as full safe harbor (unverified).",
       "id": "Favor menyelenggarakan program pengungkapan keamanan untuk platform pengantarannya."
-    }
-  },
-  {
-    "id": "us-fdic-vdp",
-    "name": "Federal Deposit Insurance Corporation (FDIC)",
-    "country_code": "US",
-    "category": "national_government",
-    "program_type": "active",
-    "official_url": "https://www.fdic.gov/about/fdic-vulnerability-disclosure-policy",
-    "policy_url": "https://www.fdic.gov/about/fdic-vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "reportavulnerability@FDIC.gov",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "fdic.gov",
-      "fdicconnect.gov",
-      "fdicoig.gov",
-      "ofia.gov"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend or pursue legal action related to your research.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Reports go through the Bugcrowd FDIC VDP or the email address; anonymous submissions allowed. Scope covers FDIC-managed internet-accessible systems.",
-      "id": "Laporan dikirim melalui Bugcrowd FDIC VDP atau alamat email; pengiriman anonim diperbolehkan. Cakupan meliputi sistem FDIC yang dapat diakses internet."
     }
   },
   {
@@ -8968,50 +8891,6 @@
     "notes": {
       "en": "Corporate VDP for lotteries with safe harbor.",
       "id": "VDP perusahaan untuk lotere dengan safe harbor."
-    }
-  },
-  {
-    "id": "us-nasa-vdp",
-    "name": "National Aeronautics and Space Administration (NASA)",
-    "country_code": "US",
-    "category": "national_government",
-    "program_type": "active",
-    "official_url": "https://www.nasa.gov/vulnerability-disclosure-policy/",
-    "policy_url": "https://www.nasa.gov/vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "Agency-DL-VAMP-VDP@mail.nasa.gov",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nasa.gov",
-      "usgeo.gov",
-      "globe.gov",
-      "nspires.nasaprs.com",
-      "nsc.nasa.gov"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If a security researcher makes a good faith effort to comply with this policy during security research, NASA will consider that research to be authorized, and will work with them to understand and resolve the issue quickly. In addition, NASA will not recommend or pursue legal action related to the research.",
-    "recognition": [
-      "letter"
-    ],
-    "reward": "none",
-    "reward_details": {
-      "en": "No compensation is available, other than NASA's gratitude; submitting a report waives claims to compensation.",
-      "id": "Tidak ada kompensasi selain apresiasi NASA; pengiriman laporan melepaskan klaim kompensasi."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd is the official reporting channel (nasa-vdp); Letters of Recognition only for validated, fixed P1-P4 reports. Reports must not be shared publicly for 90 days.",
-      "id": "Bugcrowd adalah kanal pelaporan resmi (nasa-vdp); Letter of Recognition hanya untuk laporan P1-P4 yang tervalidasi dan sudah diperbaiki. Laporan tidak boleh dibagikan publik selama 90 hari."
     }
   },
   {
