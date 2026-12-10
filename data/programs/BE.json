@@ -82,7 +82,7 @@
     "program_type": "active",
     "official_url": "https://helpdesk.ugent.be/security/en/cvdp.php",
     "policy_url": "https://helpdesk.ugent.be/security/en/cvdp.php",
-    "contact_url": null,
+    "contact_url": "https://vdp.ugent.be",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -91,7 +91,7 @@
       "helpdesk.ugent.be"
     ],
     "channels": [
-      "unknown"
+      "portal"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

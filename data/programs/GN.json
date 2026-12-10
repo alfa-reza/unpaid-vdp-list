@@ -45,7 +45,7 @@
     "official_url": "https://www.sadikou.com/politique-vulnerabilites",
     "policy_url": "https://www.sadikou.com/politique-vulnerabilites",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "camara.mamy@arpt.gov.gn",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -53,7 +53,7 @@
       "sadikou.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Ne pas engager de poursuites contre les recherches menées de bonne foi et respectant cette politique",

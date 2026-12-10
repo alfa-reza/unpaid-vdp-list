@@ -45,7 +45,7 @@
     "official_url": "https://docs.ghost.org/security",
     "policy_url": "https://docs.ghost.org/security",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@ghost.org",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -53,7 +53,7 @@
       "docs.ghost.org"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

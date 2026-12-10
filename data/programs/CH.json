@@ -233,7 +233,7 @@
     "program_type": "active",
     "official_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
     "policy_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
-    "contact_url": null,
+    "contact_url": "https://app.bugbounty.ch/public/engagement/details/9c2f5e93-58e7-4b9a-aa16-59f3c3a5b",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -242,7 +242,7 @@
       "stadt-zuerich.ch"
     ],
     "channels": [
-      "unknown"
+      "portal"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy.",

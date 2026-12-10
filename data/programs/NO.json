@@ -159,7 +159,7 @@
     "official_url": "https://www.oslo.kommune.no/security-policy/",
     "policy_url": "https://www.oslo.kommune.no/security-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "abuse@oslo.kommune.no",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -167,7 +167,8 @@
       "oslo.kommune.no"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -312,7 +313,7 @@
     "official_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
     "policy_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@uio.no",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -320,7 +321,7 @@
       "uio.no"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

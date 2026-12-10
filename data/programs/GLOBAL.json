@@ -479,7 +479,7 @@
     "official_url": "https://deedster.com/security/",
     "policy_url": "https://deedster.com/security/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@deedster.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -487,7 +487,7 @@
       "deedster.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Deedster extends Safe Harbor to security research conducted in accordance with this policy.",
@@ -630,7 +630,7 @@
     "official_url": "https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md",
     "policy_url": "https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@dolibarr.org",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -638,7 +638,7 @@
       "raw.githubusercontent.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": null,
@@ -778,8 +778,8 @@
     "program_type": "active",
     "official_url": "https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf",
     "policy_url": "https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf",
-    "contact_url": null,
-    "contact_email": null,
+    "contact_url": "https://www.ebu.ch/about/contact-us/vulnerability-disclosure",
+    "contact_email": "vulnerability@ebu.ch",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -787,7 +787,8 @@
       "ebu.ch"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "The EBU will not seek prosecution of any security researcher who reports in good faith and in accordance with this policy",
@@ -816,7 +817,7 @@
     "official_url": "https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en",
     "policy_url": "https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "EC-VULNERABILITY-DISCLOSURE@ec.europa.eu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -824,7 +825,7 @@
       "commission.europa.eu"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "The European Commission will not pursue legal action related to your activities of identifying vulnerabilities on our systems as long as you follow the guidelines in this policy.",
@@ -1006,7 +1007,7 @@
     "official_url": "https://support.healthunlocked.com/article/151-security",
     "policy_url": "https://support.healthunlocked.com/article/151-security",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@healthunlocked.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1014,7 +1015,7 @@
       "support.healthunlocked.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -1338,7 +1339,7 @@
     "official_url": "https://marketmindai.cloud/security/vdp",
     "policy_url": "https://marketmindai.cloud/security/vdp",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@marketmindai.cloud",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1346,7 +1347,7 @@
       "marketmindai.cloud"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not pursue legal action against security researchers who comply with our policy.",
@@ -1609,7 +1610,7 @@
     "official_url": "https://www.nutro.cloud/security-hall-of-fame",
     "policy_url": "https://www.nutro.cloud/security-hall-of-fame",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@7tteam.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1617,7 +1618,7 @@
       "nutro.cloud"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Good-faith researchers who follow these guidelines are fully protected. We will never pursue legal action against compliant research.",
@@ -1945,7 +1946,7 @@
     "official_url": "https://plausible.io",
     "policy_url": "https://plausible.io",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@plausible.io",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1953,7 +1954,7 @@
       "plausible.io"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you (plausible.io/vulnerability-disclosure-program).",
@@ -1982,7 +1983,7 @@
     "official_url": "https://www.protectstar.com/en/security",
     "policy_url": "https://www.protectstar.com/en/security",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@protectstar.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1990,7 +1991,7 @@
       "protectstar.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you conduct security research in good faith, within this policy, and exclusively on assets explicitly listed as in scope or confirmed by us in writing, we consider that research authorized. Protectstar will not initiate or support legal action for such research to the extent the claims are within our control.",
@@ -2095,7 +2096,7 @@
     "official_url": "https://rynoh.com/responsible-disclosure/",
     "policy_url": "https://rynoh.com/responsible-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@rynoh.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2103,7 +2104,7 @@
       "rynoh.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Rynoh will not pursue civil or criminal action against researchers who make a good-faith effort to follow this policy.",
@@ -2474,7 +2475,7 @@
     "official_url": "https://www.tiqets.com/en/responsible-disclosure/",
     "policy_url": "https://www.tiqets.com/en/responsible-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "responsible-disclosure@tiqets.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2482,7 +2483,7 @@
       "tiqets.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you follow the instructions below, we will not take any legal action against you regarding your report.",
@@ -21582,7 +21583,7 @@
     "name": "Arrival",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://arrival.com/legal/security",
     "policy_url": "https://arrival.com/legal/security",
     "contact_url": null,
@@ -21610,8 +21611,8 @@
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
     "notes": {
-      "en": "Arrival links a swag-based product security reporting program from its site footer.",
-      "id": "Arrival menautkan program pelaporan keamanan produk berbasis swag dari footer situsnya."
+      "en": "Passive: the former security page (arrival.com/legal/security) no longer resolves to a disclosure policy (origin errors, then the generic homepage, checked 2026-12-10). No live reporting channel or testing invitation could be verified; do not test.",
+      "id": "Pasif: halaman keamanan lama (arrival.com/legal/security) tidak lagi mengarah ke kebijakan disclosure (error origin, lalu halaman utama generik, dicek 2026-12-10). Tidak ada kanal pelaporan aktif atau undangan pengujian yang dapat diverifikasi; jangan melakukan pengujian."
     }
   },
   {

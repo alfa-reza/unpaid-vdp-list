@@ -342,7 +342,7 @@
     "program_type": "active",
     "official_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
     "policy_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
-    "contact_url": null,
+    "contact_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -351,7 +351,7 @@
       "malaga.eu"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

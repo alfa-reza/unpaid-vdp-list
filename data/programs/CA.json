@@ -196,7 +196,7 @@
     "official_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
     "policy_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@clinicalsupportsystems.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -204,7 +204,7 @@
       "support.cab.md"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Do not pursue or support any legal action related to your research.",

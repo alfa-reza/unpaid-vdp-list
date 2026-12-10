@@ -53,7 +53,7 @@
       "amsterdam.nl"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -158,7 +158,7 @@
     "official_url": "https://apptimate.academy/en/legal/security/download",
     "policy_url": "https://apptimate.academy/en/legal/security/download",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@apptimate.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -166,7 +166,7 @@
       "apptimate.academy"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Apptimate B.V. will not pursue legal action against researchers who act in good faith and comply with this policy.",
@@ -233,7 +233,7 @@
     "official_url": "https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl",
     "policy_url": "https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@beverwijk.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -241,7 +241,7 @@
       "beverwijk.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -531,7 +531,7 @@
     "official_url": "https://www.epe.nl/coordinated-vulnerability-disclosure",
     "policy_url": "https://www.epe.nl/coordinated-vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "gemeente@epe.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -539,7 +539,7 @@
       "epe.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -645,7 +645,7 @@
     "official_url": "https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm",
     "policy_url": "https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "ISP-office@fontys.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -653,7 +653,8 @@
       "fontys.nl"
     ],
     "channels": [
-      "unknown"
+      "form",
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -1546,7 +1547,7 @@
     "official_url": "https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure",
     "policy_url": "https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cvd@belastingdienst.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1554,7 +1555,7 @@
       "belastingdienst.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -1593,7 +1594,7 @@
       "ncsc.nl"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -1661,7 +1662,7 @@
     "official_url": "https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure",
     "policy_url": "https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "informatiebeveiliging@noord-holland.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1669,7 +1670,7 @@
       "noord-holland.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -1772,7 +1773,7 @@
     "official_url": "https://www.ov-chipkaart.nl/en/responsible-disclocure",
     "policy_url": "https://www.ov-chipkaart.nl/en/responsible-disclocure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "responsibledisclosure@translink.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1780,7 +1781,7 @@
       "ov-chipkaart.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you act with integrity, keep to the rules and report the vulnerability to us, you will not be prosecuted.",
@@ -1885,7 +1886,7 @@
     "official_url": "https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement",
     "policy_url": "https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "infosec@portofamsterdam.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1893,7 +1894,8 @@
       "portofamsterdam.com"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
@@ -1922,7 +1924,7 @@
     "program_type": "active",
     "official_url": "https://www.portofrotterdam.com/en/responsible-disclosure",
     "policy_url": "https://www.portofrotterdam.com/en/responsible-disclosure",
-    "contact_url": null,
+    "contact_url": "https://www.portofrotterdam.com/en/form/standard-contact?nid=1446&type=responsible_disclosure",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1931,7 +1933,7 @@
       "portofrotterdam.com"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
@@ -1961,7 +1963,7 @@
     "official_url": "https://www.portbase.com/en/responsible-disclosure/",
     "policy_url": "https://www.portbase.com/en/responsible-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@portbase.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1969,7 +1971,7 @@
       "portbase.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Not take any legal action against you as a result of your report if you have complied with the aforementioned conditions.",
@@ -2072,7 +2074,7 @@
     "official_url": "https://www.rocmn.nl/responsible-disclosure-en",
     "policy_url": "https://www.rocmn.nl/responsible-disclosure-en",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "safe@rocmn.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2080,7 +2082,7 @@
       "rocmn.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2143,11 +2145,11 @@
     "name": "Royal Schiphol Group",
     "country_code": "NL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/",
-    "policy_url": "https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/",
+    "policy_url": "https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "responsible.disclosure@schiphol.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2155,10 +2157,11 @@
       "schiphol.nl"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Indien je bij de melding van een door jouw geconstateerde kwetsbaarheid in een ICT systeem van Schiphol aan bovenstaande voorwaarden voldoet, zal Schiphol geen juridische consequenties verbinden aan deze melding.",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -2172,8 +2175,8 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Hall of Fame (2026: 6 names/9 notifications; entries removed after 2 years; screenshot for your records); ack ≤5 workdays, 90-day fix target; stop researching once a flaw is found",
-      "id": "Hall of Fame (2026: 6 nama/9 notifikasi; entri dihapus setelah 2 tahun; ambil tangkapan layar); ack ≤5 hari kerja, target perbaikan 90 hari; berhenti meneliti begitu menemukan celah"
+      "en": "Passive reporting channel: Schiphol accepts reports of discovered flaws by email but offers no safe harbor; its page warns that looking into its systems may break Dutch or international law and asks reporters not to take further action to demonstrate an issue. Do not test.",
+      "id": "Kanal pelaporan pasif: Schiphol menerima laporan celah yang ditemukan lewat email tetapi tidak menawarkan safe harbor; halamannya memperingatkan bahwa meneliti sistemnya dapat melanggar hukum Belanda atau internasional dan meminta pelapor tidak mengambil tindakan lebih lanjut untuk membuktikan masalah. Jangan melakukan pengujian."
     }
   },
   {
@@ -2185,7 +2188,7 @@
     "official_url": "https://sudwestfryslan.nl/responsible-disclosure/",
     "policy_url": "https://sudwestfryslan.nl/responsible-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "informatiebeveiliging@sudwestfryslan.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2193,7 +2196,7 @@
       "sudwestfryslan.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Wanneer je aan alle bovenstaande voorwaarden voldoet, doen wij geen strafrechtelijke aangifte tegen jou en spannen we ook geen civielrechtelijke zaak tegen je aan.",
@@ -2337,7 +2340,7 @@
     "official_url": "https://www.taxi2airport.com/responsible-disclosure",
     "policy_url": "https://www.taxi2airport.com/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@transferz.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2345,7 +2348,7 @@
       "taxi2airport.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report.",
@@ -2411,7 +2414,7 @@
     "official_url": "https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf",
     "policy_url": "https://www.Tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@tilburguniversity.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2419,7 +2422,7 @@
       "tilburguniversity.edu"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2560,7 +2563,7 @@
     "official_url": "https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure",
     "policy_url": "https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@rug.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2568,7 +2571,7 @@
       "rug.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2671,7 +2674,7 @@
     "official_url": "https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure",
     "policy_url": "https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "responsible.disclosure@uu.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2679,7 +2682,7 @@
       "uu.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not consider any legal steps against those who notified us and who gained unauthorised access to sensitive information if they have complied with the above points.",
@@ -2784,7 +2787,7 @@
     "official_url": "https://www.veere.nl/coordinated-vulnerability-disclosure-veere",
     "policy_url": "https://www.veere.nl/coordinated-vulnerability-disclosure-veere",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "CSIR@veere.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2792,7 +2795,8 @@
       "veere.nl"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2971,7 +2975,7 @@
     "official_url": "https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center",
     "policy_url": "https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "socc@vu.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2979,7 +2983,7 @@
       "vu.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": "Heb je je aan onderstaande voorwaarden gehouden, dan ondernemen wij geen juridische stappen tegen je. Het Openbaar Ministerie heeft echter altijd het recht om zelf te beslissen of het je strafrechtelijk vervolgt.",
@@ -3121,7 +3125,7 @@
     "official_url": "https://www.noorderzijlvest.nl/responsible-disclosure",
     "policy_url": "https://www.noorderzijlvest.nl/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "servicedesk@noorderzijlvest.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -3129,7 +3133,7 @@
       "noorderzijlvest.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Voldoe je aan alle bovenstaande voorwaarden, dan doet het waterschap geen strafrechtelijke aangifte. Ook spant het waterschap geen civielrechtelijke zaak aan.",
@@ -3386,7 +3390,7 @@
     "official_url": "https://www.zuid-holland.nl/algemeen/coordinated-vulnerable-disclosure-english/",
     "policy_url": "https://www.zuid-holland.nl/algemeen/coordinated-vulnerable-disclosure-english/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "informatieveiligheid@pzh.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -3394,7 +3398,7 @@
       "zuid-holland.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -3460,7 +3464,7 @@
     "official_url": "https://www.zuyd.nl/en/responsible-disclosure",
     "policy_url": "https://www.zuyd.nl/en/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "info@zuyd.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -3468,7 +3472,7 @@
       "zuyd.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

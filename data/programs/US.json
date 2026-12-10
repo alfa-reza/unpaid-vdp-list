@@ -499,7 +499,7 @@
       "coursewise.pages.dev"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Good faith research conducted under this policy is authorized.",
@@ -714,7 +714,7 @@
     "official_url": "https://drexel.edu/it/security/services-processes/bug-bounty/",
     "policy_url": "https://drexel.edu/it/security/services-processes/bug-bounty/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "InformationSecurity@drexel.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -722,7 +722,8 @@
       "drexel.edu"
     ],
     "channels": [
-      "unknown"
+      "form",
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -900,7 +901,7 @@
     "official_url": "https://www.givealign.com/security/vdp",
     "policy_url": "https://www.givealign.com/security/vdp",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@givealign.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -908,7 +909,8 @@
       "givealign.com"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not pursue civil action, file a criminal complaint, or report a researcher to law enforcement for good-faith security research that:",
@@ -2026,7 +2028,7 @@
       "shu.edu"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2203,7 +2205,7 @@
     "official_url": "https://www.sproutready.org/trust/vulnerability-disclosure",
     "policy_url": "https://www.sproutready.org/trust/vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "readytosprout@sproutready.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2211,7 +2213,7 @@
       "sproutready.org"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": null,
@@ -2277,7 +2279,7 @@
     "official_url": "https://www.cyber.tamus.edu/vulnerability-disclosure-policy/",
     "policy_url": "https://www.cyber.tamus.edu/vulnerability-disclosure-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "contact@cyber.tamus.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2285,7 +2287,8 @@
       "cyber.tamus.edu"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you make a good faith effort to comply with this program policy during your security research, we will consider your research to be authorized and we will work with you to understand and resolve the issue quickly. Should legal action be initiated by a third party against you for activities that were conducted in accordance with this program policy, we will make this authorization known.",
@@ -2537,7 +2540,7 @@
     "official_url": "https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html",
     "policy_url": "https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security-reports@umc.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2545,7 +2548,8 @@
       "umc.edu"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2574,7 +2578,7 @@
     "official_url": "https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/",
     "policy_url": "https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "securitysupport@illinois.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2582,7 +2586,7 @@
       "techservices.illinois.edu"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2719,11 +2723,11 @@
     "name": "UT Austin",
     "country_code": "US",
     "category": "university",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://security.utexas.edu/hall-of-fame",
     "policy_url": "https://security.utexas.edu/hall-of-fame",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@utexas.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2731,7 +2735,7 @@
       "security.utexas.edu"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,

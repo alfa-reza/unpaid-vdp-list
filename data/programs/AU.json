@@ -156,7 +156,7 @@
     "official_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
     "policy_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@auspost.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -164,7 +164,7 @@
       "auspost.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "To encourage responsible disclosure, we will not take legal action against security researchers in relation to the discovery and reporting of a potential security vulnerability. This is provided that all such potential security vulnerabilities are discovered and reported strictly in accordance with this Responsible Disclosure Program.",
@@ -565,7 +565,7 @@
     "official_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
     "policy_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "enquiries@openbookclinical.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -573,7 +573,7 @@
       "openbookclinical.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you conduct security research in good faith, in accordance with this policy, we will not: Initiate legal action against you under the Copyright Act 1968, Criminal Code Act 1995, or equivalent legislation; File a complaint with law enforcement.",
@@ -676,7 +676,7 @@
     "official_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
     "policy_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@shellenergy.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -684,7 +684,7 @@
       "powershop.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

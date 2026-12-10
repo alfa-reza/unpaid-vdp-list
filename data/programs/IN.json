@@ -268,7 +268,7 @@
     "official_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
     "policy_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "ciso@iisc.ac.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -276,7 +276,7 @@
       "iso.iisc.ac.in"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Not pursue legal action for good faith research that is in compliance to this Policy.",
@@ -305,7 +305,7 @@
     "official_url": "https://www.intucate.com/vdp/",
     "policy_url": "https://www.intucate.com/vdp/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@intucate.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -313,7 +313,7 @@
       "intucate.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
@@ -418,7 +418,7 @@
     "official_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
     "policy_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "support@mscw.ac.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -426,7 +426,7 @@
       "mail.mscw.ac.in"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -493,7 +493,7 @@
     "official_url": "https://nppassociation.org/page/responsible-disclosure",
     "policy_url": "https://nppassociation.org/page/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "admin@nppassociation.org",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -501,7 +501,7 @@
       "nppassociation.org"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research.",
@@ -567,7 +567,7 @@
     "official_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
     "policy_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "infosec@pharmeasy.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -575,7 +575,7 @@
       "pharmeasy.in"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research.",
@@ -679,7 +679,7 @@
     "official_url": "https://teenfounders.in/security",
     "policy_url": "https://teenfounders.in/security",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "hello@teenfounders.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -687,7 +687,7 @@
       "teenfounders.in"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -716,7 +716,7 @@
     "official_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
     "policy_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "infosec@thyrocare.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -724,7 +724,7 @@
       "archive.thyrocare.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research.",
@@ -828,7 +828,7 @@
     "official_url": "https://www.go-yubi.com/responsible-disclosure-policy",
     "policy_url": "https://www.go-yubi.com/responsible-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "disclosure@go-yubi.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -836,7 +836,7 @@
       "go-yubi.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below).",

@@ -235,7 +235,7 @@
     "official_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
     "policy_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vulnerability@brunel.ac.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -243,7 +243,7 @@
       "brunel.ac.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -494,7 +494,7 @@
     "official_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
     "policy_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vulnerability@coventry.gov.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -502,7 +502,7 @@
       "coventry.gov.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -644,7 +644,7 @@
     "official_url": "https://www.ebi.ac.uk/security/",
     "policy_url": "https://www.ebi.ac.uk/security/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "csirt@ebi.ac.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -652,7 +652,7 @@
       "ebi.ac.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": null,
@@ -950,7 +950,7 @@
       "historicenvironment.scot"
     ],
     "channels": [
-      "unknown"
+      "hackerone"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Historic Environment Scotland affirms that it will not seek prosecution of any security researcher who reports any security vulnerability on a Historic Environment Scotland's service or system, where the researcher has acted in good faith and in accordance with this disclosure policy.",
@@ -987,7 +987,7 @@
       "iwm.org.uk"
     ],
     "channels": [
-      "unknown"
+      "hackerone"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
@@ -1129,7 +1129,7 @@
     "official_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
     "policy_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "itsupport@nfu.org.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1137,7 +1137,7 @@
       "nfuonline.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2102,7 +2102,7 @@
     "official_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
     "policy_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "SecOps@chi.ac.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2110,7 +2110,7 @@
       "help.chi.ac.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2139,7 +2139,7 @@
     "official_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
     "policy_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "info-security@sheffield.ac.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2147,7 +2147,7 @@
       "sheffield.ac.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -2176,7 +2176,7 @@
     "official_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
     "policy_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@york.ac.uk",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2184,7 +2184,7 @@
       "york.ac.uk"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Promise not to take legal action against you for accessing (or attempting to access) our systems, as long as this policy is followed and you do not cause foreseeable harm.",

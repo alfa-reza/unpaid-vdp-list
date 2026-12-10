@@ -121,7 +121,7 @@
     "official_url": "https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html",
     "policy_url": "https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@berlinonline.net",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -129,7 +129,8 @@
       "berlin.de"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -310,7 +311,7 @@
     "official_url": "https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure",
     "policy_url": "https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "it-security@fh-muenster.de",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -318,7 +319,7 @@
       "fh-muenster.de"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Not to take legal action against individuals who act in accordance with these rules and in good faith.",
@@ -385,7 +386,7 @@
     "official_url": "https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html",
     "policy_url": "https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "it-sicherheit@hs-fulda.de",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -393,7 +394,7 @@
       "it-sicherheit.hs-fulda.de"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -610,7 +611,7 @@
     "program_type": "active",
     "official_url": "https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html",
     "policy_url": "https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html",
-    "contact_url": null,
+    "contact_url": "https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -619,7 +620,7 @@
       "lhm.muenchen.swm.de"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -875,7 +876,7 @@
     "official_url": "https://itsc.thws.de/en/itsc/white-hat-heroes/",
     "policy_url": "https://itsc.thws.de/en/itsc/white-hat-heroes/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@thws.de",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -883,7 +884,7 @@
       "itsc.thws.de"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not take legal action against you, nor will we ask the investigating authorities to take action against you.",
@@ -1059,11 +1060,11 @@
     "name": "University of Münster",
     "country_code": "DE",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html",
     "policy_url": "https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@uni-muenster.de",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1071,7 +1072,7 @@
       "uni-muenster.de"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

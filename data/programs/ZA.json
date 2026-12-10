@@ -82,7 +82,7 @@
     "official_url": "http://electrum.co.za/policies/vulnerability-disclosure",
     "policy_url": "http://electrum.co.za/policies/vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vulnerability@electrum.co.za",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -90,7 +90,8 @@
       "electrum.co.za"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Electrum will not engage in legal action against security researchers or individuals who:",

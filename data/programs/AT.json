@@ -196,7 +196,7 @@
     "official_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
     "policy_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "responsible-disclosure@scert.at",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -204,7 +204,7 @@
       "sparkasse.at"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "we will not take legal action against you",
@@ -234,7 +234,7 @@
     "official_url": "https://www.ustp.at/en/security-disclosure-policy",
     "policy_url": "https://www.ustp.at/en/security-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security+disclosure@ustp.at",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -242,7 +242,7 @@
       "ustp.at"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

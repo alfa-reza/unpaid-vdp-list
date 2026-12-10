@@ -86,7 +86,7 @@
     "official_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
     "policy_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@dfds.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -94,7 +94,7 @@
       "dfds.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -274,7 +274,7 @@
     "official_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
     "policy_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@saxobank.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -282,7 +282,7 @@
       "home.saxo"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Not pursue or support any legal action related to your research",

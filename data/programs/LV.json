@@ -84,7 +84,7 @@
     "official_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
     "policy_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cyber.web@bank.lv",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -92,7 +92,8 @@
       "bank.lv"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "portal"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Latvijas Banka untertakes to perform no legal actions against honest cyber security researchers and persons who:",

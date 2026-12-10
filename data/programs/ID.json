@@ -5125,7 +5125,7 @@
     "name": "UNJ; Universitas Negeri Jakarta",
     "country_code": "ID",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/",
     "policy_url": "https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/",
     "contact_url": null,
@@ -5137,7 +5137,7 @@
       "pustikom.unj.ac.id"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
