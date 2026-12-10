@@ -416,7 +416,7 @@
     "name": "Drenthe Province",
     "country_code": "NL",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/",
     "policy_url": "https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/",
     "contact_url": null,
@@ -444,8 +444,8 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Official \"Melding vermoeden kwetsbaarheid\" page exists, but its safe-harbor wording appears defective/unclear (read the live page directly before acting); treat as passive-only until clarified. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours.",
-      "id": "⚠️ Halaman resmi \"Melding vermoeden kwetsbaarheid\" ada, tetapi redaksi safe harbor-nya tampak cacat/tidak jelas (baca langsung halaman resminya sebelum bertindak); perlakukan pasif saja sampai diklarifikasi. Tanda apresiasi ditawarkan; nama disebut atas persetujuan; kontak balik ≤48 jam kantor."
+      "en": "Passive reporting channel: the province asks reporters not to search further at the slightest suspicion of a weakness (\"bij het geringste vermoeden niet verder te zoeken\") and to report incidental findings via the general contact form or anonymously via NCSC. Its legal sentence is defective as published (it states legal consequences will in principle attach to a report), so no safe harbor is recorded; do not test. A fitting token of appreciation may be offered.",
+      "id": "Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun (\"bij het geringste vermoeden niet verder te zoeken\") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan."
     }
   },
   {

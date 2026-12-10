@@ -28,7 +28,11 @@
     "languages": [
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities",
+      "id": "Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {

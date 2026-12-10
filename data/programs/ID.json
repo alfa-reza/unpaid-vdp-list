@@ -2310,11 +2310,11 @@
     "name": "JakartaProv-CSIRT",
     "country_code": "ID",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://csirt.jakarta.go.id/profile",
     "policy_url": "https://csirt.jakarta.go.id/profile",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "csirt@jakarta.go.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2322,7 +2322,7 @@
       "csirt.jakarta.go.id"
     ],
     "channels": [
-      "portal"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

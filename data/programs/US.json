@@ -2054,7 +2054,7 @@
     "program_type": "active",
     "official_url": "https://skillmonster.us/security",
     "policy_url": "https://skillmonster.us/security",
-    "contact_url": null,
+    "contact_url": "https://skillmonster.us/contact",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -2063,7 +2063,7 @@
       "skillmonster.us"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

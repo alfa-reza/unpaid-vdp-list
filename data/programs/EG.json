@@ -103,7 +103,11 @@
       "EN",
       "AR"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Policy does not grant permission to probe beyond what is necessary to demonstrate a finding; get written confirmation first",
+      "id": "Kebijakan tidak memberi izin untuk menyelidiki melebihi yang diperlukan untuk menunjukkan temuan; minta konfirmasi tertulis terlebih dahulu"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
