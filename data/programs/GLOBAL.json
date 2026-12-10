@@ -2776,44 +2776,6 @@
     }
   },
   {
-    "id": "global-capital-one-responsible-disclosure",
-    "name": "Capital One",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.capitalone.com/digital/responsible-disclosure/",
-    "policy_url": "https://www.capitalone.com/digital/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "responsibledisclosure@capitalone.com",
-    "securitytxt_url": "https://www.capitalone.com/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "capitalone.com"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "By responsibly submitting your findings to Capital One in accordance with these guidelines Capital One agrees not to pursue legal action against you.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Reports may be submitted through HackerOne or by email. Researchers must halt activity and purge data if they encounter customer or personally identifiable information.",
-      "id": "Laporan dapat dikirim melalui HackerOne atau email. Peneliti harus menghentikan aktivitas dan menghapus data jika menemukan data pelanggan atau data pribadi."
-    }
-  },
-  {
     "id": "global-carbon-black",
     "name": "Carbon Black",
     "country_code": "GLOBAL",
@@ -5989,48 +5951,6 @@
     }
   },
   {
-    "id": "global-engie-vdp",
-    "name": "ENGIE",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://vdp.engie.com/",
-    "policy_url": "https://vdp.engie.com/",
-    "contact_url": "https://vdp.engie.com/",
-    "contact_email": "cert@engie.com",
-    "securitytxt_url": "https://engie.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "engie.com"
-    ],
-    "channels": [
-      "email",
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": {
-      "en": "Reports are made without expectation or requirement of reward or other benefit.",
-      "id": "Laporan dibuat tanpa harapan atau tuntutan imbalan atau manfaat lain."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The policy asks reporters not to exploit the issue, alter or destroy data, or disclose the report to third parties.",
-      "id": "Kebijakan meminta pelapor untuk tidak mengeksploitasi temuan, mengubah atau merusak data, atau mengungkap laporan ke pihak ketiga."
-    }
-  },
-  {
     "id": "global-enjin-io",
     "name": "enjin.io",
     "country_code": "GLOBAL",
@@ -9011,45 +8931,6 @@
     "notes": {
       "en": "HQ: United States. Hunter.io is an email discovery SaaS platform with a security bounty program.",
       "id": "Hunter.io adalah platform SaaS pencarian email dengan program bounty keamanan."
-    }
-  },
-  {
-    "id": "global-ibm-psirt",
-    "name": "IBM PSIRT",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.ibm.com/trust/security-vulnerability-management",
-    "policy_url": "https://www.ibm.com/support/pages/ibm-safe-harbor-policy",
-    "contact_url": null,
-    "contact_email": "psirt@us.ibm.com",
-    "securitytxt_url": "https://www.ibm.com/.well-known/security.txt",
-    "pgp_key_url": "https://www.ibm.com/downloads/documents/us-en/15db45ee46d2037d",
-    "hall_of_fame_url": "https://www.ibm.com/blogs/psirt/ibm-acknowledgement/",
-    "domains": [
-      "ibm.com"
-    ],
-    "channels": [
-      "email",
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "IBM will not recommend or pursue legal action related to your research.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The IBM Safe Harbor Policy applies to good-faith research. Reports are accepted via HackerOne, email and an anonymous form; physical testing and social engineering are not authorised.",
-      "id": "Kebijakan Safe Harbor IBM berlaku untuk riset niat baik. Laporan diterima melalui HackerOne, email dan formulir anonim; pengujian fisik dan rekayasa sosial tidak diizinkan."
     }
   },
   {
@@ -15413,45 +15294,6 @@
     }
   },
   {
-    "id": "global-petronas-vdp",
-    "name": "PETRONAS",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://vdp.petronas.com",
-    "policy_url": "https://vdp.petronas.com",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://petronas.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "petronas.com"
-    ],
-    "channels": [
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "PETRONAS will treat your testing as authorized under this Policy and will not pursue legal action for good-faith, accidental violations directly related to the research.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "MS"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Internet-facing assets are in scope. No denial of service, no pivoting, stop when asked, and no reward is offered under the VDP.",
-      "id": "Aset yang menghadap internet termasuk dalam cakupan. Dilarang denial of service, dilarang berpindah sistem, berhenti bila diminta, dan tidak ada imbalan dalam VDP ini."
-    }
-  },
-  {
     "id": "global-pexip",
     "name": "Pexip",
     "country_code": "GLOBAL",
@@ -19642,50 +19484,6 @@
     "notes": {
       "en": "HQ: Turkey. Social media management SaaS with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "HQ: Turki. Platform manajemen media sosial SaaS dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "global-societe-generale-vdp",
-    "name": "Société Générale",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://vdp.societegenerale.com/",
-    "policy_url": "https://vdp.societegenerale.com/",
-    "contact_url": "https://vdp.societegenerale.com/",
-    "contact_email": "cert.sg@socgen.com",
-    "securitytxt_url": "https://societegenerale.com/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "societegenerale.com",
-      "socgen.com"
-    ],
-    "channels": [
-      "email",
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": {
-      "en": "Reports are made without expectation of reward or other benefit.",
-      "id": "Laporan dibuat tanpa harapan imbalan atau manfaat lain."
-    },
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The policy form does not guarantee a response. Reporters must not exploit the issue, alter data or disclose the report to third parties.",
-      "id": "Formulir kebijakan tidak menjamin adanya respons. Pelapor tidak boleh mengeksploitasi temuan, mengubah data atau mengungkap laporan ke pihak ketiga."
     }
   },
   {
