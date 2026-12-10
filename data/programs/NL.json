@@ -768,7 +768,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden.",
     "recognition": [
       "none"
     ],
@@ -1356,7 +1356,7 @@
     "category": "university",
     "program_type": "active",
     "official_url": "https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents",
-    "policy_url": "https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents",
+    "policy_url": "https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf",
     "contact_url": null,
     "contact_email": "abuse@leidenuniv.nl",
     "securitytxt_url": null,
@@ -1369,7 +1369,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you adhere to the following conditions, we will not take legal action against you unless we are obliged to do so by law.",
     "recognition": [
       "thanks"
     ],
@@ -1520,7 +1520,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Als u zich aan bovenstaande afspraken voor het melden heeft gehouden, onderneemt de gemeente geen juridische stappen tegen u over de melding.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -2196,7 +2196,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Wanneer je aan alle bovenstaande voorwaarden voldoet, doen wij geen strafrechtelijke aangifte tegen jou en spannen we ook geen civielrechtelijke zaak tegen je aan.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -2682,7 +2682,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not consider any legal steps against those who notified us and who gained unauthorised access to sensitive information if they have complied with the above points.",
     "recognition": [
       "hall_of_fame",
       "letter"
@@ -3508,7 +3508,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Als u aan al de voorwaarden voldoet, doen wij geen strafrechtelijke aangifte. We spannen dan ook geen civielrechtelijke zaak tegen u aan.",
     "recognition": [
       "thanks"
     ],

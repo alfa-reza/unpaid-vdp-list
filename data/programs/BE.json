@@ -205,7 +205,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If your actions meet the above criteria, we will not bring any legal proceedings against you.",
     "recognition": [
       "hall_of_fame"
     ],

@@ -1408,7 +1408,7 @@
     "category": "company",
     "program_type": "active",
     "official_url": "https://bugbounty.meta.com/",
-    "policy_url": "https://bugbounty.meta.com/",
+    "policy_url": "https://bugbounty.meta.com/terms/",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1421,7 +1421,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If Meta determines in its sole discretion that you have complied in all respects with these Meta Bug Bounty terms in reporting a security issue to Meta, we will not initiate a complaint to law enforcement or pursue a civil action against you, to include civil actions under the CFAA in connection with the research underlying your report and DMCA claims against you for circumventing the technological measures we have used to protect the applications in scope.",
     "recognition": [
       "cve",
       "hall_of_fame",
@@ -2106,7 +2106,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Rynoh will not pursue civil or criminal action against researchers who make a good-faith effort to follow this policy.",
     "recognition": [
       "hall_of_fame"
     ],

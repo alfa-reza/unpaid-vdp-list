@@ -1057,7 +1057,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Kami tidak akan mengambil tindakan hukum terhadap peneliti yang melaporkan kerentanan secara etis dan mematuhi aturan di halaman ini.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1307,7 +1307,7 @@
     "category": "subnational_government",
     "program_type": "active",
     "official_url": "https://govhunter.madiunkab.go.id/",
-    "policy_url": "https://govhunter.madiunkab.go.id/",
+    "policy_url": "https://govhunter.madiunkab.go.id/safe-harbor",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1320,7 +1320,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Kami memberikan Jaminan Bebas Tuntutan Hukum (Safe Harbor) secara penuh selama riset pengujian dilakukan sesuai ruang lingkup yang diotorisasi, tidak bersifat merusak (non-destructive), menjaga kerahasiaan data masyarakat, serta mematuhi hukum Republik Indonesia dan standar internasional.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1329,7 +1329,11 @@
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection",
+      "id": "Safe harbor hanya berlaku bagi peneliti berakun aktif GovHunter; pengujian tanpa registrasi menggugurkan perlindungan"
+    },
     "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {

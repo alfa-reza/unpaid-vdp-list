@@ -170,7 +170,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy throughout your security research, we will consider it is authorized and VNG will not pursue legal action with your research.",
     "recognition": [
       "hall_of_fame"
     ],

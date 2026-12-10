@@ -249,7 +249,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Scatter Instruments will not initiate legal action against individuals who discover and report security vulnerabilities in accordance with this policy.",
     "recognition": [
       "hall_of_fame"
     ],

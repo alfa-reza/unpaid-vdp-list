@@ -169,7 +169,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If a vulnerability affecting the cantonal government systems is submitted in compliance with the specified rules above and the reporter acts in good faith, without fraudulent intent nor intention to harm, the RCJU will not pursue civil or criminal action against you.",
     "recognition": [
       "cve",
       "thanks"

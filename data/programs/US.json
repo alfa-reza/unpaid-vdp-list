@@ -911,7 +911,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue civil action, file a criminal complaint, or report a researcher to law enforcement for good-faith security research that:",
     "recognition": [
       "hall_of_fame"
     ],
@@ -2511,7 +2511,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and the NPS will not recommend or pursue legal action related to your research.",
     "recognition": [
       "none"
     ],
@@ -2622,7 +2622,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this document during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and University of Nebraska will not recommend or pursue legal action related to your research.",
     "recognition": [
       "hall_of_fame",
       "swag"
