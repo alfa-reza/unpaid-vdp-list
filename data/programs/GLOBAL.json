@@ -5384,7 +5384,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "coinapp.zendesk.com"
+      "coin.space"
     ],
     "channels": [
       "email"
@@ -9358,9 +9358,7 @@
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "domains": [
-      "jackaldao.medium.com"
-    ],
+    "domains": [],
     "channels": [
       "email"
     ],
@@ -10176,9 +10174,7 @@
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "domains": [
-      "layerzero.gitbook.io"
-    ],
+    "domains": [],
     "channels": [
       "email"
     ],
@@ -11587,7 +11583,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "monarx.zendesk.com"
+      "monarx.com",
+      "monarx.io"
     ],
     "channels": [
       "email"
@@ -11957,7 +11954,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "nbxsupport.zendesk.com"
+      "nbx.com"
     ],
     "channels": [
       "email"
@@ -12512,7 +12509,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "onfo.zendesk.com"
+      "onfocoin.com"
     ],
     "channels": [
       "email"
@@ -17589,7 +17586,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "tumblr.zendesk.com"
+      "tumblr.com"
     ],
     "channels": [
       "form"

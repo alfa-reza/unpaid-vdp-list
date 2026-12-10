@@ -114,6 +114,19 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
             errors.append(f"programs[{pid}]: {url_field} points at platform host {host} ({url_val})")
         for dom in p.get("domains") or []:
             host = (dom or "").strip().lower()
+            # Shared-SaaS tenant subdomains (Zendesk/Medium/Gitbook help
+            # centres) are third-party infrastructure, not the organisation's
+            # own domain; recording them would put the SaaS provider's host
+            # in domains.txt as a scan target. help.medium.com is Medium's
+            # own disclosure host and stays allowed.
+            if host not in ("help.medium.com",) and any(
+                host == suf or host.endswith("." + suf)
+                for suf in ("zendesk.com", "gitbook.io", "medium.com")
+            ):
+                errors.append(
+                    f"programs[{pid}]: domains[] contains third-party SaaS tenant host {host}; "
+                    "use the organisation's own domain or leave domains empty"
+                )
             if not is_platform_host(host):
                 continue
             # raw.githubusercontent.com is tolerated only for the two open-source
