@@ -4,6 +4,7 @@
     "name": "Bankart",
     "country_code": "SI",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bankart.si/responsible-disclosure",
     "policy_url": "https://www.bankart.si/responsible-disclosure",
     "contact_url": null,

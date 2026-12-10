@@ -4,6 +4,7 @@
     "name": "Malta Government via govmtCSIRT",
     "country_code": "MT",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
     "policy_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
     "contact_url": null,

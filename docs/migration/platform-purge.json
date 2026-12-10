@@ -1,0 +1,1132 @@
+{
+  "generated": "2026-12-10",
+  "wave": "purge-platform wave-1",
+  "reason": "Entries whose official_url is hosted on a third-party bounty/VDP platform were removed; entries on the organisation's own site were kept, with platform channel tokens revoked where present.",
+  "totals": {
+    "before": {
+      "entries": 2350,
+      "passive_channel": 543,
+      "featured_beginner": 17,
+      "safe_harbor_explicit": 406
+    },
+    "after": {
+      "entries": 2265,
+      "passive_channel": 541,
+      "featured_beginner": 14,
+      "safe_harbor_explicit": 361
+    }
+  },
+  "summary": {
+    "purged": 85,
+    "per_host": {
+      "hackerone.com": 42,
+      "intigriti.com": 15,
+      "bugcrowd.com": 12,
+      "bugbounty.fyi": 6,
+      "hackzar.com": 3,
+      "iraqbugbounty.com": 2,
+      "yeswehack.com": 2,
+      "encryptsec.com": 1,
+      "gobugfree.com": 1,
+      "zerocopter.com": 1
+    },
+    "per_country": {
+      "AU": 2,
+      "BB": 1,
+      "BD": 3,
+      "BE": 10,
+      "BR": 3,
+      "CA": 1,
+      "CH": 2,
+      "EE": 1,
+      "GLOBAL": 38,
+      "GR": 1,
+      "ID": 1,
+      "IQ": 3,
+      "JP": 1,
+      "LI": 1,
+      "MX": 1,
+      "NO": 1,
+      "NP": 1,
+      "NZ": 1,
+      "QA": 1,
+      "SE": 1,
+      "TR": 1,
+      "US": 10
+    },
+    "raw_exceptions": 2,
+    "channel_edits": 8
+  },
+  "raw_exception_note": "raw.githubusercontent.com is on the platform denylist, but these entries point at the project's own raw SECURITY.md policy file, which is a legitimate reporting reference (RAW_EXCEPTION). They are kept.",
+  "raw_exceptions": [
+    {
+      "id": "global-dolibarr-erp-crm",
+      "file": "GLOBAL.json",
+      "host": "raw.githubusercontent.com",
+      "platform": "raw.githubusercontent.com",
+      "official_url": "https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-open-source-pos",
+      "file": "GLOBAL.json",
+      "host": "raw.githubusercontent.com",
+      "platform": "raw.githubusercontent.com",
+      "official_url": "https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    }
+  ],
+  "channel_edits": [
+    {
+      "id": "cz-kiwi-com",
+      "file": "CZ.json",
+      "official_url": "https://www.kiwi.com/.well-known/security.txt",
+      "channels_before": [
+        "hackerone",
+        "security_txt"
+      ],
+      "channels_after": [
+        "security_txt"
+      ],
+      "contact_email_unchanged": null
+    },
+    {
+      "id": "global-amazon-web-services-aws-vdp",
+      "file": "GLOBAL.json",
+      "official_url": "https://aws.amazon.com/security/vulnerability-reporting/",
+      "channels_before": [
+        "email",
+        "hackerone"
+      ],
+      "channels_after": [
+        "email"
+      ],
+      "contact_email_unchanged": "aws-security@amazon.com"
+    },
+    {
+      "id": "global-qantas-group-vdp",
+      "file": "GLOBAL.json",
+      "official_url": "https://www.qantas.com/.well-known/security.txt",
+      "channels_before": [
+        "bugcrowd",
+        "email",
+        "security_txt"
+      ],
+      "channels_after": [
+        "email",
+        "security_txt"
+      ],
+      "contact_email_unchanged": "qantas-vdp-ess@submit.bugcrowd.com"
+    },
+    {
+      "id": "iq-miswag",
+      "file": "IQ.json",
+      "official_url": "https://miswag.com/.well-known/security.txt",
+      "channels_before": [
+        "email",
+        "hackerone",
+        "security_txt"
+      ],
+      "channels_after": [
+        "email",
+        "security_txt"
+      ],
+      "contact_email_unchanged": "security@miswag.com"
+    },
+    {
+      "id": "ke-safaricom-responsible-disclosure",
+      "file": "KE.json",
+      "official_url": "https://www.safaricom.co.ke/responsible-disclosure/",
+      "channels_before": [
+        "email",
+        "hackerone"
+      ],
+      "channels_after": [
+        "email"
+      ],
+      "contact_email_unchanged": "bugbounty@safaricom.co.ke"
+    },
+    {
+      "id": "kw-gulf-bank",
+      "file": "KW.json",
+      "official_url": "https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/",
+      "channels_before": [
+        "email",
+        "yeswehack"
+      ],
+      "channels_after": [
+        "email"
+      ],
+      "contact_email_unchanged": "bugbounty@gulfbank.com.kw"
+    },
+    {
+      "id": "us-instructure-canvas",
+      "file": "US.json",
+      "official_url": "https://www.instructure.com/trust-center/vulnerability-disclosure",
+      "channels_before": [
+        "bugcrowd",
+        "email"
+      ],
+      "channels_after": [
+        "email"
+      ],
+      "contact_email_unchanged": "security@instructure.com"
+    },
+    {
+      "id": "za-naspers-responsible-disclosure",
+      "file": "ZA.json",
+      "official_url": "https://www.naspers.com/site-services/security",
+      "channels_before": [
+        "bugcrowd",
+        "email"
+      ],
+      "channels_after": [
+        "email"
+      ],
+      "contact_email_unchanged": "cyber@naspers.com"
+    }
+  ],
+  "purged": [
+    {
+      "id": "au-nsw-service-nsw",
+      "file": "AU.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "au-rmit-university",
+      "file": "AU.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program",
+      "category": "subnational_government",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "bb-cibc-vdp-firstcaribbean-fcib",
+      "file": "BB.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/cibc-vdp",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "bd-khulna-university",
+      "file": "BD.json",
+      "host": "hackzar.com",
+      "platform": "hackzar.com",
+      "official_url": "https://hackzar.com/programs/khulna-university",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "bd-kisc",
+      "file": "BD.json",
+      "host": "hackzar.com",
+      "platform": "hackzar.com",
+      "official_url": "https://hackzar.com/programs/kisc",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "bd-nubtk",
+      "file": "BD.json",
+      "host": "hackzar.com",
+      "platform": "hackzar.com",
+      "official_url": "https://hackzar.com/programs/nubtk",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-city-of-ghent",
+      "file": "BE.json",
+      "host": "app.zerocopter.com",
+      "platform": "zerocopter.com",
+      "official_url": "https://app.zerocopter.com/en/cvd/fa7bb5e0-eb3e-443e-abee-90d34a201f0b",
+      "category": "subnational_government",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-digitaal-vlaanderen",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/vod/digitaalvlaanderen/detail",
+      "category": "subnational_government",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-ku-leuven-enrollment-bug-bounty-tier-2",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-ku-leuven-housing-bug-bounty-tier-2",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/kuleuven/huisvesting/detail",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-ku-leuven-rdp",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/kuleuven/kuleuvenrdp/detail",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-mobile-vikings",
+      "file": "BE.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/mobilevikings",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-nexuzhealth-vdp",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/nexuzhealth/nexuzhealthvdp",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-rgf-staffing-belgium",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-vlerick-business-school",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail",
+      "category": "subnational_government",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "be-ziekenhuis-oost-limburg-zol",
+      "file": "BE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/ziekenhuisoost-limburg/ziekenhuisoostlimburgvdp/detail",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "br-hotmart-vdp",
+      "file": "BR.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/hotmartvdp",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "br-inter-co-banco-inter",
+      "file": "BR.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/interco_vdp/hacktivity",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "br-xp-inc",
+      "file": "BR.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "ca-gc-coordinated-vulnerability-disclosure-tbs",
+      "file": "CA.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/tbs-sct",
+      "category": "national_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": true
+    },
+    {
+      "id": "ch-universit-tsspital-z-rich-usz",
+      "file": "CH.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "ch-university-of-basel",
+      "file": "CH.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail",
+      "category": "subnational_government",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "ee-omnios-vultax",
+      "file": "EE.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/programs/vultax-com",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-airbnb",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/airbnb",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-at-t-bug-bounty",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/att",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-atlassian",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/atlassian",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-booking-com",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/bookingcom",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-cengage-vdp",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/cengage-vdp",
+      "category": "company",
+      "safe_harbor": "unknown",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-cloudflare",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/cloudflare",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-coinbase",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/coinbase",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-dell-technologies-application-bug-bounty",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/dell-com",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-eurocontrol-europe",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/eurocontrol-vdpc",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-github",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/github",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-gitlab",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/gitlab",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-gojek-goto-group",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/gojek",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-grab",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/grab",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-grafana-labs-vdp",
+      "file": "GLOBAL.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-ibm",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/ibm",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-intel",
+      "file": "GLOBAL.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-klarna",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/klarna",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-latam-airlines",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/latamairlines",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-liferay-vdp",
+      "file": "GLOBAL.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/liferay/liferay-vdp/detail",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-linkedin",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/linkedin",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-lufthansa",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/lufthansa",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-mastercard-public-bug-bounty",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/mastercard",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-mercadolibre",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/mercadolibre",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-mtn-group-pan-african-hackerone",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/mtn_group/updates",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-netflix",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/netflix",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-paypal",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/paypal",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-revive-adserver",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/revive_adserver/thanks",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-salesforce",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/salesforce",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-sardine-vdp",
+      "file": "GLOBAL.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/sardine-vdp-ess",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-shopify",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/shopify",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-spotify",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/spotify",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-standard-bank-group-multi-country",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/standardbank",
+      "category": "passive_channel",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-stripe",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/stripe",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-tiktok",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/tiktok",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-uber",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/uber",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-vf-corporation-vdp",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/vf-corporation-vdp/policy_versions",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-vodafone",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/vodafone",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "discretionary",
+      "featured_beginner": false
+    },
+    {
+      "id": "global-x-xai",
+      "file": "GLOBAL.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/x",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "gr-aegean-airlines",
+      "file": "GR.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/aegean_airlines_vdp",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "id-dana",
+      "file": "ID.json",
+      "host": "yeswehack.com",
+      "platform": "yeswehack.com",
+      "official_url": "https://yeswehack.com/programs/dana-bug-bounty-program",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "iq-elite-pipe-iraq",
+      "file": "IQ.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/companies/elitepipeiraq.com",
+      "category": "passive_channel",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "iq-iraq-bug-bounty-platform-host-programs",
+      "file": "IQ.json",
+      "host": "iraqbugbounty.com",
+      "platform": "iraqbugbounty.com",
+      "official_url": "https://iraqbugbounty.com/",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "token",
+      "featured_beginner": false
+    },
+    {
+      "id": "iq-iraq-bug-bounty-platform-vdp",
+      "file": "IQ.json",
+      "host": "iraqbugbounty.com",
+      "platform": "iraqbugbounty.com",
+      "official_url": "https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": true
+    },
+    {
+      "id": "jp-smarthp-one",
+      "file": "JP.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/programs/yamagatan-com",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "li-llv-liechtenstein-vdp",
+      "file": "LI.json",
+      "host": "app.gobugfree.com",
+      "platform": "gobugfree.com",
+      "official_url": "https://app.gobugfree.com/public/engagements/llv/llv-vdp",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "mx-aerom-xico",
+      "file": "MX.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/aeromexico_vdp?type=team",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "no-signicat",
+      "file": "NO.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "np-skillshikshya",
+      "file": "NP.json",
+      "host": "platform.encryptsec.com",
+      "platform": "encryptsec.com",
+      "official_url": "https://platform.encryptsec.com/programs/skillshikshya",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "token",
+      "featured_beginner": true
+    },
+    {
+      "id": "nz-anz-vdp",
+      "file": "NZ.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/anz-vdp",
+      "category": "company",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "qa-ooredoo-qpsc",
+      "file": "QA.json",
+      "host": "yeswehack.com",
+      "platform": "yeswehack.com",
+      "official_url": "https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "se-swedavia",
+      "file": "SE.json",
+      "host": "app.intigriti.com",
+      "platform": "intigriti.com",
+      "official_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
+      "category": "company",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "tr-trendyol-paid-bounty-secondary",
+      "file": "TR.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/trendyol",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "paid",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-california-cdt",
+      "file": "US.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/cdt-vdp-pro",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-cedars-sinai",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/cedars-sinai",
+      "category": "company",
+      "safe_harbor": "partial",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-los-angeles",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/city_of_los_angeles_vdp/policy_scopes",
+      "category": "subnational_government",
+      "safe_harbor": "none",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-ncua-national-credit-union-administration",
+      "file": "US.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/ncua-vdp",
+      "category": "national_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-ohio-attorney-general",
+      "file": "US.json",
+      "host": "bugbounty.fyi",
+      "platform": "bugbounty.fyi",
+      "official_url": "https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-stanford-university",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/stanford-university",
+      "category": "university",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-tennessee-valley-authority",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/tennessee-valley-authority?type=team",
+      "category": "subnational_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-usa-department-of-defense-vdp",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/deptofdefense",
+      "category": "national_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-usa-gsa-vdp",
+      "file": "US.json",
+      "host": "hackerone.com",
+      "platform": "hackerone.com",
+      "official_url": "https://hackerone.com/gsa_vdp",
+      "category": "national_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    },
+    {
+      "id": "us-usa-nasa-vdp",
+      "file": "US.json",
+      "host": "bugcrowd.com",
+      "platform": "bugcrowd.com",
+      "official_url": "https://bugcrowd.com/engagements/nasa-vdp",
+      "category": "national_government",
+      "safe_harbor": "explicit",
+      "reward": "none",
+      "featured_beginner": false
+    }
+  ]
+}
