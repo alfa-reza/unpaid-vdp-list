@@ -175,7 +175,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Authorized in view of any applicable anti-hacking and cybersecurity laws and regulations, and we will not initiate or support legal action against you for accidental, good faith violations of this program;",
     "recognition": [
       "thanks"
     ],
@@ -827,7 +827,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "The European Commission will not pursue legal action related to your activities of identifying vulnerabilities on our systems as long as you follow the guidelines in this policy.",
     "recognition": [
       "thanks"
     ],
@@ -1238,7 +1238,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "KCO will not bring legal action against, or refer to law enforcement, a person who reports a vulnerability in good faith and follows this policy, and will treat that research as authorised for the purposes of its own terms.",
     "recognition": [
       "thanks"
     ],
@@ -1919,7 +1919,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We are committed to not pursuing legal action against researchers who adhere to the principles of this policy and act in good faith to improve the security of our systems.",
     "recognition": [
       "thanks"
     ],
@@ -2636,7 +2636,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not initiate legal action related to your research",
     "recognition": [
       "hall_of_fame"
     ],

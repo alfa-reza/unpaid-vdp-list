@@ -19,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "When conducting vulnerability research in accordance with this policy, we will not pursue legal action against you for:",
     "recognition": [
       "hall_of_fame"
     ],
@@ -207,7 +207,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Do not pursue or support any legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -356,7 +356,7 @@
       "security_txt"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take legal action towards those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy.",
     "recognition": [
       "none"
     ],
@@ -578,7 +578,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous n'engagerons ni ne soutiendrons aucune action en justice contre vous pour toute recherche de vulnérabilité conforme à cette politique ou pour toute violation accidentelle et de bonne foi de cette politique.",
     "recognition": [
       "thanks"
     ],

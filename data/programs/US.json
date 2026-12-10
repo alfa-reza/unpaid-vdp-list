@@ -56,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you comply with this policy and applicable law, and act in good faith in conducting your research, we will consider your research to be authorized and exempt from restrictions in our Terms of Service and Acceptable Usage Policy that would interfere with conducting security research, and we will waive those restrictions on a limited basis.",
     "recognition": [
       "none"
     ],
@@ -837,7 +837,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If a researcher complies with this program when conducting vulnerability discovery activities, FCPS will consider those activities authorized.",
     "recognition": [
       "none"
     ],
@@ -1992,7 +1992,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "No legal action against good-faith research that follows the disclosure window.",
     "recognition": [
       "hall_of_fame"
     ],

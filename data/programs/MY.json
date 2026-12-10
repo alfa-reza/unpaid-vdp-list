@@ -132,7 +132,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "idataraya will not pursue or support legal action against you for security research and vulnerability reporting carried out in good faith, provided that you fully comply with these terms, including the Scope and Rules of Engagement above.",
     "recognition": [
       "thanks"
     ],
@@ -319,7 +319,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who act in good faith, follow this policy, and give us a reasonable opportunity to remediate before any public disclosure.",
     "recognition": [
       "hall_of_fame"
     ],

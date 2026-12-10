@@ -93,7 +93,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Electrum will not engage in legal action against security researchers or individuals who:",
     "recognition": [
       "none"
     ],

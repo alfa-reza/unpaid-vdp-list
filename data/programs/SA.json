@@ -383,7 +383,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We do not pursue legal action against researchers who follow responsible disclosure practices.",
     "recognition": [
       "hall_of_fame"
     ],

@@ -505,7 +505,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.",
     "recognition": [
       "thanks"
     ],
@@ -581,7 +581,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "if you comply with the above requests we will not take legal action against you regarding the reported vulnerability.",
     "recognition": [
       "thanks"
     ],
@@ -1445,7 +1445,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Wanneer u een kwetsbaarheid vindt en zich daarbij gehouden heeft aan de procedure, hebben wij geen reden om juridische consequenties te verbinden aan uw melding.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1896,7 +1896,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report.",
     "recognition": [
       "thanks"
     ],
@@ -1972,7 +1972,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not take any legal action against you as a result of your report if you have complied with the aforementioned conditions.",
     "recognition": [
       "thanks"
     ],
@@ -2459,7 +2459,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow the conditions outlined below, we will not take legal action against you in relation to your report.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -3434,7 +3434,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Voldoet u aan alle bovenstaande voorwaarden, dan zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.",
     "recognition": [
       "thanks"
     ],
