@@ -306,7 +306,7 @@
     "name": "Uthai Thani City",
     "country_code": "TH",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.uthaicity.go.th/.well-known/security.txt",
     "policy_url": "https://www.uthaicity.go.th/.well-known/security.txt",
     "contact_url": null,
@@ -318,8 +318,7 @@
       "uthaicity.go.th"
     ],
     "channels": [
-      "email",
-      "security_txt"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

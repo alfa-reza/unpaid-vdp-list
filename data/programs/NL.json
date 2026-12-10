@@ -2897,7 +2897,7 @@
     "name": "Veiligheidsregio Zeeland",
     "country_code": "NL",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden",
     "policy_url": "https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden",
     "contact_url": null,

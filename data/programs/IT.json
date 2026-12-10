@@ -116,7 +116,7 @@
     "name": "CSIRT Italia / ACN",
     "country_code": "IT",
     "category": "national_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.csirt.gov.it",
     "policy_url": "https://www.csirt.gov.it",
     "contact_url": null,
@@ -128,8 +128,7 @@
       "csirt.gov.it"
     ],
     "channels": [
-      "email",
-      "portal"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

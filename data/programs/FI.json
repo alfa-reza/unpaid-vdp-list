@@ -78,10 +78,10 @@
     "name": "NCSC-FI Vulnerability Coordination",
     "country_code": "FI",
     "category": "national_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
     "policy_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
-    "contact_url": null,
+    "contact_url": "https://www.kyberturvallisuuskeskus.fi/en/contact-us/e-services/report-vulnerabilities",
     "contact_email": "VulnCoord@traficom.fi",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -90,7 +90,7 @@
       "kyberturvallisuuskeskus.fi"
     ],
     "channels": [
-      "email"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

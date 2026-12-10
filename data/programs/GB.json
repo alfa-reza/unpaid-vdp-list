@@ -2059,7 +2059,7 @@
     "name": "UK Parliament",
     "country_code": "GB",
     "category": "subnational_government",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.parliament.uk/.well-known/security.txt",
     "policy_url": "https://www.parliament.uk/.well-known/security.txt",
     "contact_url": null,
@@ -2072,7 +2072,6 @@
     ],
     "channels": [
       "form",
-      "portal",
       "security_txt"
     ],
     "safe_harbor": "none",

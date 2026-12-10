@@ -171,7 +171,7 @@
     "name": "King Abdulaziz University",
     "country_code": "SA",
     "category": "university",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://kau.edu.sa/ar/page/cybersecurity-center",
     "policy_url": null,
     "contact_url": "https://kau.edu.sa/ar/page/cybersecurity-center",
@@ -208,7 +208,7 @@
     "name": "King Saud University",
     "country_code": "SA",
     "category": "university",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://cyber.ksu.edu.sa/en/Reporting",
     "policy_url": null,
     "contact_url": "https://cyber.ksu.edu.sa/en/Reporting",
@@ -329,7 +329,7 @@
     "name": "Qassim University",
     "country_code": "SA",
     "category": "university",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/",
     "policy_url": null,
     "contact_url": "https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/",
@@ -341,8 +341,7 @@
       "qu.edu.sa"
     ],
     "channels": [
-      "email",
-      "form"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

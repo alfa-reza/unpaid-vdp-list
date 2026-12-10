@@ -1001,43 +1001,6 @@
     }
   },
   {
-    "id": "id-ctbc-bank-indonesia-vdp",
-    "name": "CTBC Bank Indonesia VDP",
-    "country_code": "ID",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://vdp.ctbcbank.co.id/",
-    "policy_url": "https://vdp.ctbcbank.co.id/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ctbcbank.co.id"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bank VDP report form; anonymous submissions accepted. Reports are made without expectation of reward. No safe harbor wording found.",
-      "id": "Formulir laporan VDP bank; pengiriman anonim diterima. Laporan dibuat tanpa harapan imbalan. Tidak ditemukan rumusan safe harbor."
-    }
-  },
-  {
     "id": "id-dahono-cloud",
     "name": "Dahono Cloud",
     "country_code": "ID",
@@ -1118,11 +1081,11 @@
     "name": "CSIRT Universitas Darunnajah",
     "country_code": "ID",
     "category": "university",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://csirt.darunnajah.ac.id/",
     "policy_url": "https://csirt.darunnajah.ac.id/",
     "contact_url": null,
-    "contact_email": "csirt@darunnajah.ac.id",
+    "contact_email": "incident@darunnajah.ac.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1155,7 +1118,7 @@
     "name": "DFI Nusantara Vulnerability Disclosure",
     "country_code": "ID",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://dfinusantara.co.id/terms-of-use/",
     "policy_url": "https://dfinusantara.co.id/terms-of-use/",
     "contact_url": null,
@@ -1184,8 +1147,8 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Vulnerability disclosure clause in the terms of use of a retail group (Guardian, IKEA, HERO in Indonesia). Reports by email with full name, contact details, and location; no cash reward, recognition possible. Testing or exploiting a suspected vulnerability is prohibited.",
-      "id": "Klausul pengungkapan kerentanan dalam syarat penggunaan grup ritel (Guardian, IKEA, HERO di Indonesia). Laporan via email dengan nama lengkap, kontak, dan lokasi; tanpa imbalan uang, pengakuan dimungkinkan. Pengujian atau eksploitasi kerentanan yang dicurigai dilarang."
+      "en": "Passive reporting channel: the terms invite reports of suspected vulnerabilities by email but expressly forbid exploiting, testing or using a suspected vulnerability. Also listed in do-not-test. Do not test.",
+      "id": "Kanal pelaporan pasif: ketentuan mengundang laporan dugaan kerentanan lewat email tetapi secara tegas melarang mengeksploitasi, menguji, atau menggunakan dugaan kerentanan. Juga tercantum di do-not-test. Jangan melakukan pengujian."
     }
   },
   {
