@@ -6539,48 +6539,6 @@
     }
   },
   {
-    "id": "us-georgia-technology-authority-vdp",
-    "name": "Georgia Technology Authority (GTA) Vulnerability Disclosure Program",
-    "country_code": "US",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://gta-psg.georgia.gov/psg/vulnerability-disclosure-program-ps-21-001-vdp",
-    "policy_url": "https://gta-psg.georgia.gov/psg/vulnerability-disclosure-program-ps-21-001-vdp",
-    "contact_url": "https://georgiagov.atlassian.net/servicedesk/customer/portals",
-    "contact_email": null,
-    "securitytxt_url": "https://www.georgia.gov/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "georgia.gov"
-    ],
-    "channels": [
-      "portal",
-      "security_txt"
-    ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "\"Safe Harbor\": Assure that the finder reporting in good faith will not be unduly penalized.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "permission_first",
-      "en": "Participation requires registration with an approved vendor and a signed Memorandum of Understanding.",
-      "id": "Partisipasi memerlukan pendaftaran dengan vendor yang disetujui dan Memorandum of Understanding yang ditandatangani."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The policy states: \"All participants will be registered with the Office of Information Security's approved vendor and have an approved, signed copy of the associated Memorandum of Understanding on file.\"",
-      "id": "Kebijakan menyatakan: \"All participants will be registered with the Office of Information Security's approved vendor and have an approved, signed copy of the associated Memorandum of Understanding on file.\""
-    }
-  },
-  {
     "id": "us-gigamon",
     "name": "Gigamon",
     "country_code": "US",
