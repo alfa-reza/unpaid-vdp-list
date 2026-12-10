@@ -80,6 +80,48 @@
     "program_type": "passive"
   },
   {
+    "id": "lt-vilnius-bug-bounty",
+    "name": "Vilnius City Municipality Bug Bounty",
+    "country_code": "LT",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://vilnius.lt/savivaldybe/bug-bounty",
+    "policy_url": "https://vilnius.lt/savivaldybe/bug-bounty",
+    "contact_url": "https://vilnius.lt/savivaldybe/bug-bounty/pranesimas-apie-identifikuota-spraga",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vilnius.lt",
+      "tvarkaumiesta.lt"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Vilniaus miesto savivaldybės administracija rūpinasi vartotojų duomenų ir ryšių saugumu, tad siekiant paskatinti atsakingą saugumo spragų atskleidimą, mes nesiimame teisinių veiksmų prieš asmenis, kurie atskleidžia spragas pagal šiame puslapyje pateiktas sąlygas.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Cash prizes are awarded for significant, well-substantiated reports in the annual Bug Bounty contest.",
+      "id": "Hadiah uang diberikan untuk laporan yang signifikan dan terdokumentasi baik dalam kontes Bug Bounty tahunan."
+    },
+    "languages": [
+      "LT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Annual contest; the 2026 round ran from 29 July to 6 August 2026. Testing is limited to the listed municipal domains and companies. Annual bug bounty contest; the 2026 edition ran 29 July to 6 August 2026.",
+      "id": "Kontes tahunan; putaran 2026 berlangsung 29 Juli - 6 Agustus 2026. Pengujian terbatas pada domain dan perusahaan kota yang tercantum. Kontes bug bounty tahunan; edisi 2026 berlangsung 29 Juli hingga 6 Agustus 2026."
+    }
+  },
+  {
     "id": "lt-vilnius-cyber-grid",
     "name": "Vilnius Cyber Grid",
     "country_code": "LT",
