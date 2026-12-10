@@ -1497,10 +1497,10 @@
     "country_code": "US",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://sos.nh.gov/",
-    "policy_url": "https://sos.nh.gov/",
+    "official_url": "https://www.sos.nh.gov/vulnerability-disclosure-program",
+    "policy_url": "https://www.sos.nh.gov/vulnerability-disclosure-program",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vdp.security@sos.nh.gov",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -1508,10 +1508,10 @@
       "sos.nh.gov"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "The New Hampshire Secretary of State will not pursue legal action against security researchers who:",
     "recognition": [
       "none"
     ],
@@ -1524,8 +1524,8 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. The official NH Secretary of State homepage links a \"Vulnerability Disclosure Program\" (Happening Now section) covering election IT systems (incl. the voter-registration database). Open the homepage in a browser to locate the direct VDP URL and read its live policy before any testing; recognition unverified.",
-      "id": "Terbuka untuk peneliti internasional. Beranda resmi NH Secretary of State menautkan \"Vulnerability Disclosure Program\" (bagian Happening Now) untuk sistem TI pemilu (termasuk basis data registrasi pemilih). Buka beranda di browser untuk menemukan URL VDP langsung dan membaca kebijakannya sebelum pengujian apa pun; pengakuan belum terverifikasi."
+      "en": "Public VDP with conditional safe harbor and a narrow testing scope (in-scope systems include *.sos.nh.gov, NHVRD and SVRS). Reports go by email to vdp.security@sos.nh.gov; ask vdp.program@sos.nh.gov for clarification on permitted activities before testing.",
+      "id": "VDP publik dengan safe harbor bersyarat dan ruang lingkup pengujian sempit (sistem dalam cakupan termasuk *.sos.nh.gov, NHVRD, dan SVRS). Laporan dikirim lewat email ke vdp.security@sos.nh.gov; minta klarifikasi aktivitas yang diizinkan ke vdp.program@sos.nh.gov sebelum menguji."
     }
   },
   {
