@@ -413,44 +413,6 @@
     }
   },
   {
-    "id": "be-vlaanderen-responsible-disclosure",
-    "name": "Vlaamse overheid / Digitaal Vlaanderen",
-    "country_code": "BE",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://www.vlaanderen.be/over-vlaanderenbe/een-zwakke-plek-in-het-ict-systeem-van-vlaanderenbe-melden-responsible-disclosure",
-    "policy_url": "https://www.vlaanderen.be/over-vlaanderenbe/een-zwakke-plek-in-het-ict-systeem-van-vlaanderenbe-melden-responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "security@vlaanderen.be",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "vlaanderen.be"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "NL"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Technical reports are primarily submitted through the YesWeHack platform; non-technical users can email security@vlaanderen.be. The official policy with scope and rules is published on vlaanderen.be.",
-      "id": "Laporan teknis terutama dikirim melalui platform YesWeHack; pengguna non-teknis dapat mengirim email ke security@vlaanderen.be. Kebijakan resmi dengan cakupan dan aturan diterbitkan di vlaanderen.be."
-    }
-  },
-  {
     "id": "be-vrt",
     "name": "VRT",
     "country_code": "BE",
