@@ -1,46 +1,5 @@
 [
   {
-    "id": "pk-bykea-vrp",
-    "name": "Bykea",
-    "country_code": "PK",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://bykea.com/",
-    "policy_url": "https://bykea.com/security/",
-    "contact_url": null,
-    "contact_email": "security@bykea.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bykea.com"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Bykea will not initiate a lawsuit or law enforcement investigation against a researcher in response to reporting a vulnerability if the researcher fully complies with this Policy.",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "discretionary",
-    "reward_details": {
-      "en": "Valid non-duplicate reports are considered for acknowledgment and rewards through the bug bounty program; amounts are discretionary.",
-      "id": "Laporan valid dan non-duplikat dipertimbangkan untuk penghargaan dan hadiah melalui program bug bounty; besaran bersifat diskresioner."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "DDoS is excluded from safe harbor. Reports by email or via the embedded HackerOne submission form; the policy is published on Bykea's own site.",
-      "id": "DDoS dikecualikan dari safe harbor. Laporan melalui email atau formulir HackerOne yang ditanam; kebijakan diterbitkan di situs Bykea sendiri."
-    }
-  },
-  {
     "id": "pk-malkiyat-responsible-disclosure-policy",
     "name": "Malkiyat Responsible Disclosure Policy",
     "country_code": "PK",

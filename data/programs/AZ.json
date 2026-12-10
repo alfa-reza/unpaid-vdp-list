@@ -190,48 +190,6 @@
     }
   },
   {
-    "id": "az-oyu-university-bug-bounty",
-    "name": "Odlar Yurdu University",
-    "country_code": "AZ",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://bugbounty.oyu.edu.az/",
-    "policy_url": "https://bugbounty.oyu.edu.az/",
-    "contact_url": "https://bugbounty.oyu.edu.az/hesabat",
-    "contact_email": "security@oyu.edu.az",
-    "securitytxt_url": "https://bugbounty.oyu.edu.az/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://bugbounty.oyu.edu.az/#lovhe",
-    "domains": [
-      "oyu.edu.az"
-    ],
-    "channels": [
-      "email",
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Qaydalar çərçivəsində etdiyiniz yoxlamanı icazəli iş sayırıq.",
-    "recognition": [
-      "certificate"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Critical 200-400 AZN, High 100-200 AZN, Medium 30-100 AZN, Low a certificate; max 400 AZN per report plus a 20% quality bonus, from a 5,000 AZN 2026 fund.",
-      "id": "Kritis 200-400 AZN, Tinggi 100-200 AZN, Sedang 30-100 AZN, Rendah sertifikat; maksimum 400 AZN per laporan ditambah bonus kualitas 20%, dari dana 2026 sebesar 5.000 AZN."
-    },
-    "languages": [
-      "AZ"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The programme is temporarily suspended for new reports ('Proqram müvəqqəti dayandırılıb'); the publisher plans to resume after review.",
-      "id": "Program sementara ditutup untuk laporan baru ('Proqram müvəqqəti dayandırılıb'); penyelenggara berencana melanjutkan setelah peninjauan."
-    }
-  },
-  {
     "id": "az-tendir-vdp",
     "name": "Təndir",
     "country_code": "AZ",
