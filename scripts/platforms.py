@@ -1,8 +1,7 @@
 """Shared helpers for recognising third-party bug-bounty / VDP platform hosts.
 
 The host list below is the authoritative denylist originally used by the one-off
-purge script on 2026-12-10 (audit artifacts in
-``docs/migration/platform-purge.*``). Its current consumers are
+platform purge on 2026-12-10. Its current consumers are
 ``scripts/validate.py`` and ``scripts/export.py`` (plus any later wave that
 needs to tell a platform-hosted program apart from an organisation's own
 website).
