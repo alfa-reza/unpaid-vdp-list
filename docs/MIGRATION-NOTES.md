@@ -28,6 +28,16 @@ web search/fetch should take them over.
 
 ### Point 4 — `active` entries that promise nothing
 
+Resolution (2026-12-10, izzy): decision rule approved by Alfa and applied.
+The 12 passive-notes entries and the 99 unknown-channel actives were audited
+on their official pages: 9 reclassified passive (JakartaProv-CSIRT, Drenthe,
+Muenster, UT Austin, UNJ, NAM-CSIRT, Schiphol, Arrival, BookStack), real
+channels recorded for the rest, Radboud/TU/e/NH Secretary of State gained
+explicit evidence. Cohort A remainder (78) audited in a second pass; cohort B
+(825, mostly unread diodb entries) remains for a future pass - no mass
+downgrade. One entry removed: pk-nadra-program (no official NADRA program
+page or intake exists).
+
 - Cohort A (verified): **89** entries with `program_type=active`,
   `safe_harbor=none`, `reward=none`, `recognition=["none"]`.
 - Cohort B (much larger): **825** active entries when `unknown` values are
@@ -46,6 +56,16 @@ web search/fetch should take them over.
   that direction is a human policy call, not an agent inference.
 
 ### Point 5 — `explicit` without evidence; empty `domains`
+
+Resolution (2026-12-10, izzy): DONE. All 256 entries verified on their
+official pages. 238 explicit confirmed with verbatim evidence (5 with
+registration or permission-first restrictions recorded), 2 downgraded to
+partial (Apple, SentinelHub), 12 downgraded to none (Moniepoint, Vodacom
+Lesotho, NovaLink, Zuyd, Ooredoo Tunisia, Capitec, Vodacom Tanzania,
+CodeAtHome, Jumia, Google VRP, CERT.PT, Schiphol). Published explicit count:
+361 -> 348; announce in the merge commit message. The 16 empty `domains`
+entries are intentional (8 passive email-only, 8 open-source GitHub-URL
+projects); fill only with a verified in-scope web domain.
 
 - **256** entries have `safe_harbor=explicit` with empty
   `safe_harbor_evidence` (all `source=vdp-atlas`, all active). This includes
