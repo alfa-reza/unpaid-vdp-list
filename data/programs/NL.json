@@ -2000,7 +2000,7 @@
     "official_url": "https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability",
     "policy_url": "https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@ru.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2008,10 +2008,10 @@
       "ru.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "if you have followed the instructions above, we will not take any legal action against you in regard to the report",
     "recognition": [
       "thanks"
     ],
@@ -2488,7 +2488,7 @@
     "official_url": "https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure",
     "policy_url": "https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@tue.nl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -2496,10 +2496,10 @@
       "tue.nl"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow the conditions given in this policy, we will not take legal action against you.",
     "recognition": [
       "hall_of_fame"
     ],

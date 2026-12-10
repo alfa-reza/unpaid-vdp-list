@@ -60,15 +60,17 @@ maintenance: 2,263 programs (1,693 active, 570 passive).
 
 ### Point 5 — `explicit` without evidence; empty `domains`
 
-Resolution (2026-12-10, izzy): DONE. All 256 entries verified on their
-official pages. 243 explicit confirmed with verbatim evidence (5 with
-registration or permission-first restrictions recorded), 2 downgraded to
-partial (Apple, SentinelHub), 11 downgraded to none (Moniepoint, Vodacom
-Lesotho, NovaLink, Zuyd, Ooredoo Tunisia, Capitec, Vodacom Tanzania,
-CodeAtHome, Jumia, Google VRP, CERT.PT). Point 4 additionally downgraded
-Schiphol explicit to none and upgraded Radboud, TU/e and New Hampshire
-Secretary of State to explicit. Published explicit count now 348 (docs
-recorded 361 at branch time); announce in the merge commit message. The 16 empty `domains`
+Resolution (2026-12-10, izzy; tally corrected after Neon review): DONE.
+All 256 entries verified on their official pages. Of those 256: 242
+confirmed explicit with verbatim evidence (5 with registration or
+permission-first restrictions recorded), 12 downgraded to none (Moniepoint,
+Vodacom Lesotho, NovaLink, Zuyd, Ooredoo Tunisia, Capitec, Vodacom
+Tanzania, CodeAtHome, Jumia, Google VRP, CERT.PT, plus Schiphol from the
+point-4 audit), 2 downgraded to partial (Apple, SentinelHub). Separately,
+3 entries were upgraded none -> explicit with verbatim evidence from their
+official pages (New Hampshire Secretary of State, Radboud University,
+TU/e). Published explicit count now 350 (361 at branch time: -12 -2 +3);
+announce in the merge commit message. The 16 empty `domains`
 entries are intentional (8 passive email-only, 8 open-source GitHub-URL
 projects); fill only with a verified in-scope web domain.
 
