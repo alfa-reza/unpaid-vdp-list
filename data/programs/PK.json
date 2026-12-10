@@ -1,5 +1,46 @@
 [
   {
+    "id": "pk-bykea-vrp",
+    "name": "Bykea",
+    "country_code": "PK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bykea.com/",
+    "policy_url": "https://bykea.com/security/",
+    "contact_url": null,
+    "contact_email": "security@bykea.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bykea.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bykea will not initiate a lawsuit or law enforcement investigation against a researcher in response to reporting a vulnerability if the researcher fully complies with this Policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Valid non-duplicate reports are considered for acknowledgment and rewards through the bug bounty program; amounts are discretionary.",
+      "id": "Laporan valid dan non-duplikat dipertimbangkan untuk penghargaan dan hadiah melalui program bug bounty; besaran bersifat diskresioner."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DDoS is excluded from safe harbor. Reports by email or via the embedded HackerOne submission form; the policy is published on Bykea's own site.",
+      "id": "DDoS dikecualikan dari safe harbor. Laporan melalui email atau formulir HackerOne yang ditanam; kebijakan diterbitkan di situs Bykea sendiri."
+    }
+  },
+  {
     "id": "pk-malkiyat-responsible-disclosure-policy",
     "name": "Malkiyat Responsible Disclosure Policy",
     "country_code": "PK",
@@ -34,6 +75,43 @@
     "notes": {
       "en": "Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment.",
       "id": "Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (lihat halaman resmi untuk alamat kontak); tersedia kunci PGP. Komitmen kerahasiaan 90 hari."
+    }
+  },
+  {
+    "id": "pk-meri-pharmacy-vdp",
+    "name": "Meri Pharmacy",
+    "country_code": "PK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://meripharmacy.pk/",
+    "policy_url": "https://meripharmacy.pk/pages/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "contact@meripharmacy.pk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meripharmacy.pk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Meri Pharmacy will not initiate or recommend legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope limited to meripharmacy.pk web properties; DoS, social engineering and physical testing are not authorised. No bounty is offered.",
+      "id": "Cakupan terbatas pada properti web meripharmacy.pk; DoS, rekayasa sosial, dan pengujian fisik tidak diizinkan. Tidak ada bounty."
     }
   },
   {
@@ -263,6 +341,47 @@
       "id": "CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "pk-rozee-vdp",
+    "name": "ROZEE.PK",
+    "country_code": "PK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.rozee.pk/",
+    "policy_url": "https://www.rozee.pk/bug-bounty",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@rozee.pk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rozee.pk"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "However, if you observe the rules while reporting vulnerabilities, we'll not report your offence to the authorities or submit a claim.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rs. 1,000 to Rs. 30,000 per security bug; amount not fixed in advance.",
+      "id": "Rs. 1.000 hingga Rs. 30.000 per bug keamanan; jumlahnya tidak ditetapkan di muka."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Page states the public prosecutor's office, not ROZEE.PK, decides on prosecution, so the no-action promise is limited.",
+      "id": "Halaman menyatakan kantor jaksa penuntut umum, bukan ROZEE.PK, yang memutuskan penuntutan, sehingga janji tidak menempuh hukum bersifat terbatas."
+    }
   },
   {
     "id": "pk-scatter-instruments",
