@@ -149,52 +149,6 @@
     }
   },
   {
-    "id": "in-browserstack",
-    "name": "BrowserStack",
-    "country_code": "IN",
-    "category": "company",
-    "official_url": "https://www.browserstack.com/vulnerability-disclosure-program",
-    "policy_url": "https://www.browserstack.com/vulnerability-disclosure-program",
-    "contact_url": null,
-    "contact_email": "security@browserstack.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "browserstack.com",
-      "percy.io"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "BrowserStack will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this Policy.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Rewards are paid according to BrowserStack's HackerOne rewards structure; no amounts are published in the policy.",
-      "id": "Imbalan dibayarkan sesuai struktur imbalan HackerOne BrowserStack; tidak ada nominal yang dipublikasikan dalam kebijakan."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "invite_only",
-      "en": "Submission runs through BrowserStack's HackerOne program; researchers first email a summary to security@browserstack.com to receive an invite. The policy itself is published on browserstack.com.",
-      "id": "Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Self-published VDP on BrowserStack's own site. Intake is through the HackerOne program page after an email request to security@browserstack.com; the policy itself defines scope and an explicit safe-harbor statement. Rewards follow BrowserStack's HackerOne rewards structure.",
-      "id": "VDP yang diterbitkan sendiri di situs BrowserStack. Pengiriman melalui halaman program HackerOne setelah permintaan email ke security@browserstack.com; kebijakan itu sendiri menetapkan ruang lingkup dan pernyataan safe harbor yang eksplisit. Imbalan mengikuti struktur imbalan HackerOne BrowserStack."
-    },
-    "program_type": "active"
-  },
-  {
     "id": "in-byjus",
     "name": "BYJU'S",
     "country_code": "IN",

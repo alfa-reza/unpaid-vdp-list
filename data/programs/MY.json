@@ -411,43 +411,6 @@
     "program_type": "passive"
   },
   {
-    "id": "my-ocbc-bank-malaysia-vulnerability-disclosure-policy",
-    "name": "OCBC Bank (Malaysia) Vulnerability Disclosure Policy",
-    "category": "company",
-    "official_url": "https://www.ocbc.com.my/group/vdp",
-    "policy_url": "https://www.ocbc.com.my/group/vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
-    "domains": [
-      "ocbc.com.my"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
-    "recognition": [
-      "none"
-    ],
-    "restriction": null,
-    "notes": {
-      "en": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
-      "id": "Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan."
-    },
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
-    "source": "vdp-atlas",
-    "program_type": "active"
-  },
-  {
     "id": "my-peripamo",
     "name": "Peripamo",
     "country_code": "MY",
