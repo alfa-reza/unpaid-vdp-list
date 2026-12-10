@@ -11538,8 +11538,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly",
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
