@@ -322,10 +322,10 @@
     "name": "BookStack",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://codeberg.org/bookstack/bookstack/releases",
-    "policy_url": "https://codeberg.org/bookstack/bookstack/releases",
-    "contact_url": null,
+    "policy_url": "https://codeberg.org/bookstack/bookstack/src/branch/development/.forgejo/SECURITY.md",
+    "contact_url": "https://www.bookstackapp.com/#contact",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -334,10 +334,10 @@
       "codeberg.org"
     ],
     "channels": [
-      "unknown"
+      "other"
     ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "Test locally on own instances.",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -350,8 +350,8 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Name and link in every security release; monthly security releases.",
-      "id": "Nama dan tautan di setiap rilis keamanan; rilis keamanan bulanan."
+      "en": "Passive reporting contact: the project SECURITY.md only asks finders to contact the lead developer by email with reproduction details. No testing invitation, scope, or safe harbor is published; test only your own installation.",
+      "id": "Kontak pelaporan pasif: SECURITY.md proyek hanya meminta penemu menghubungi pengembang utama lewat email dengan detail reproduksi. Tidak ada undangan pengujian, ruang lingkup, atau safe harbor yang diterbitkan; uji hanya instalasi Anda sendiri."
     }
   },
   {
