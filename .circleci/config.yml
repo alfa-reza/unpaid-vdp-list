@@ -2,16 +2,13 @@ version: 2.1
 
 # VDP Atlas CI.
 # - validate: runs on every push/PR (self-hosted + platform validators, build).
-# - platform-sync: scheduled daily; downloads the pinned public-vdp-scraper
-#   release binary, refreshes data/platforms/*.json, validates, and opens
-#   or updates a sync pull request for review. It never pushes to main.
+# - platform-sync: scheduled daily; checks out public-vdp-scraper (Ruby),
+#   refreshes data/platforms/*.json, validates, and opens or updates a
+#   sync pull request for review. It never pushes to main.
 # Requires a fine-grained GitHub PAT in the GITHUB_TOKEN env var with
 # contents + pull-request write access to this repository only.
-
-parameters:
-  scraper_version:
-    type: string
-    default: "v0.1.0"
+# FIRECRAWL_API_KEY is optional: without it, RedStorm and Secuna keep
+# their previous data and SignalFisher lists VDP engagements only.
 
 jobs:
   validate:
@@ -31,16 +28,32 @@ jobs:
 
   platform-sync:
     docker:
-      - image: cimg/python:3.12
+      - image: cimg/ruby:3.4
     steps:
       - checkout
       - run:
-          name: Download public-vdp-scraper release binary
+          name: Install Python for validation scripts
+          command: sudo apt-get update && sudo apt-get install -y python3
+      - run:
+          name: Check out public-vdp-scraper
+          command: git clone --depth 1 https://github.com/alfa-reza/public-vdp-scraper.git /tmp/public-vdp-scraper
+      - run:
+          name: Run platform scrapers
           command: |
-            VERSION="<< pipeline.parameters.scraper_version >>"
-            curl -fsSL -o /tmp/public-vdp-scraper.tar.gz "https://github.com/alfa-reza/public-vdp-scraper/releases/download/${VERSION}/public-vdp-scraper_linux_amd64.tar.gz"
-            tar -xzf /tmp/public-vdp-scraper.tar.gz -C /tmp
-            /tmp/public-vdp-scraper -platform all -out data/platforms
+            cd /tmp/public-vdp-scraper
+            bundle install
+            mkdir -p /tmp/platforms-out
+            # The scraper continues past a failing platform and exits
+            # nonzero at the end; platforms that produced no output keep
+            # their previous data file below.
+            bundle exec ruby bin/public-vdp-scraper --platform all --out /tmp/platforms-out || true
+            ls /tmp/platforms-out
+      - run:
+          name: Refresh platform data files
+          command: |
+            for f in /tmp/platforms-out/*.json; do
+              cp "$f" "data/platforms/$(basename "$f")"
+            done
       - run:
           name: Validate refreshed platform data
           command: python3 scripts/validate_platforms.py data
