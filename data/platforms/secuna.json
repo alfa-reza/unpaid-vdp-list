@@ -1,0 +1,87 @@
+[
+  {
+    "id": "sec-012de047",
+    "platform": "secuna",
+    "name": "FormAssembly",
+    "program_url": "https://platform.secuna.io/programs/012de047-cf7b-4cea-8ba2-04bcd3e3139c",
+    "website": null,
+    "country_code": "GLOBAL",
+    "country_basis": "domain",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "stated",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "sec-12bb3f0e",
+    "platform": "secuna",
+    "name": "Secuna",
+    "program_url": "https://platform.secuna.io/programs/12bb3f0e-4ab2-418e-873e-ea479ebf51f1",
+    "website": null,
+    "country_code": "GLOBAL",
+    "country_basis": "domain",
+    "offers_bounties": true,
+    "reward_min": 50,
+    "reward_max": 200,
+    "reward_currency": "USD",
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "invite_only",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "sec-2e0268bb",
+    "platform": "secuna",
+    "name": "Coins.ph Bug Bounty",
+    "program_url": "https://platform.secuna.io/programs/2e0268bb-33c6-4fca-968c-06eec165e372",
+    "website": "https://coins.ph",
+    "country_code": "PH",
+    "country_basis": "domain",
+    "offers_bounties": true,
+    "reward_min": 10,
+    "reward_max": 5000,
+    "reward_currency": "USD",
+    "safe_harbor": "stated",
+    "scope_in": [
+      {
+        "target": "coins.ph",
+        "type": "domain"
+      },
+      {
+        "target": "api.coins.asia",
+        "type": "domain"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "sec-58212c24",
+    "platform": "secuna",
+    "name": "New WC Website VDP",
+    "program_url": "https://platform.secuna.io/programs/58212c24-ad8f-4132-bb80-00a991df7537",
+    "website": null,
+    "country_code": "GLOBAL",
+    "country_basis": "domain",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "invite_only",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  }
+]

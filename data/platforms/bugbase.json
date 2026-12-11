@@ -192,11 +192,11 @@
         "type": "web"
       },
       {
-        "target": "mr.jtx",
+        "target": "t4.ftcdn.net",
         "type": "web"
       },
       {
-        "target": "t4.ftcdn.net",
+        "target": "mr.jtx",
         "type": "web"
       },
       {
@@ -255,11 +255,11 @@
         "type": "web"
       },
       {
-        "target": "logo2.jpg.php",
+        "target": "29.jfif",
         "type": "web"
       },
       {
-        "target": "29.jfif",
+        "target": "logo2.jpg.php",
         "type": "web"
       },
       {
@@ -267,11 +267,11 @@
         "type": "web"
       },
       {
-        "target": "screenshot1.png.html",
+        "target": "php.png.php",
         "type": "web"
       },
       {
-        "target": "php.png.php",
+        "target": "screenshot1.png.html",
         "type": "web"
       }
     ],

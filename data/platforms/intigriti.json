@@ -118,46 +118,6 @@
     "last_synced": "2026-12-11"
   },
   {
-    "id": "ig-altera-altera",
-    "platform": "intigriti",
-    "name": "Altera",
-    "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
-    "website": null,
-    "country_code": "GLOBAL",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": 500,
-    "reward_max": 4000,
-    "reward_currency": "USD",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "Firmware",
-        "type": "device"
-      },
-      {
-        "target": "Hardware",
-        "type": "device"
-      },
-      {
-        "target": "FPGA Solution Development Tools and Utilities",
-        "type": "other"
-      },
-      {
-        "target": "Software",
-        "type": "other"
-      },
-      {
-        "target": "Non Altera Products",
-        "type": "other"
-      }
-    ],
-    "scope_out": [],
-    "submission_state": "open",
-    "managed": false,
-    "last_synced": "2026-12-11"
-  },
-  {
     "id": "ig-anacondainc-kilocodevulnerabilitydisclosureprogram",
     "platform": "intigriti",
     "name": "KiloCode Vulnerability Disclosure Program",
@@ -376,7 +336,7 @@
         "type": "android"
       },
       {
-        "target": "SK Hunt \u0026 Fish - Android",
+        "target": "SK Hunt & Fish - Android",
         "type": "android"
       },
       {
@@ -404,7 +364,7 @@
         "type": "ios"
       },
       {
-        "target": "SK Hunt \u0026 Fish - iOS",
+        "target": "SK Hunt & Fish - iOS",
         "type": "ios"
       },
       {
@@ -2081,7 +2041,7 @@
   {
     "id": "ig-axelspringerse-nmt",
     "platform": "intigriti",
-    "name": "Axel Springer National Media \u0026 Tech",
+    "name": "Axel Springer National Media & Tech",
     "program_url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
     "website": null,
     "country_code": "DE",
@@ -4032,7 +3992,7 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=org.donorbox.cardreader\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=org.donorbox.cardreader&hl=en&gl=US",
         "type": "android"
       },
       {
@@ -6340,271 +6300,6 @@
     "last_synced": "2026-12-11"
   },
   {
-    "id": "ig-kinepolis-website",
-    "platform": "intigriti",
-    "name": "Kinepolis Group",
-    "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-    "website": null,
-    "country_code": "BE",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": null,
-    "reward_max": 5000,
-    "reward_currency": "EUR",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "*.klubcinema.fr",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.megatix.be",
-        "type": "wildcard"
-      },
-      {
-        "target": "booking.mjrtheatres.com",
-        "type": "url"
-      },
-      {
-        "target": "extras.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "identityserver.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "kinepolis.megatix.be",
-        "type": "url"
-      },
-      {
-        "target": "luxfilmfestfilms.megatix.be",
-        "type": "url"
-      },
-      {
-        "target": "luxfilmfestproducts.megatix.be",
-        "type": "url"
-      },
-      {
-        "target": "luxfilmfesttickets.megatix.be",
-        "type": "url"
-      },
-      {
-        "target": "movieapi.kinepolis.megatix.be",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.be",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.ch",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.es",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.fr",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.lu",
-        "type": "url"
-      },
-      {
-        "target": "tickets.kinepolis.nl",
-        "type": "url"
-      },
-      {
-        "target": "userprofile-ui.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.be",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.ch",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.es",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.fr",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.lu",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.nl",
-        "type": "url"
-      },
-      {
-        "target": "www.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "www.mjrtheatres.com",
-        "type": "url"
-      },
-      {
-        "target": "business.kinepolis.be",
-        "type": "url"
-      },
-      {
-        "target": "business.kinepolis.lu",
-        "type": "url"
-      },
-      {
-        "target": "business.kinepolis.nl",
-        "type": "url"
-      },
-      {
-        "target": "com.inthepocket.kinepolis",
-        "type": "android"
-      },
-      {
-        "target": "extras-acc.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "https://movieclub-int.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "https://movienow-int.kinepolis.be/admin",
-        "type": "url"
-      },
-      {
-        "target": "https://shop-acc.kinepolis.be/",
-        "type": "url"
-      },
-      {
-        "target": "identityserver-acc.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "kinepolis-studio.be",
-        "type": "url"
-      },
-      {
-        "target": "kinepolis/id368204284",
-        "type": "ios"
-      },
-      {
-        "target": "nz.co.vista.android.movie.mjrtheatres",
-        "type": "android"
-      },
-      {
-        "target": "stage.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "userprofile-acc.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "www.kinepolis.biz",
-        "type": "url"
-      },
-      {
-        "target": "*.kinepolis.be",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.kinepolis.ch",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.kinepolis.com",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.kinepolis.fr",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.kinepolis.lu",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.kinepolis.nl",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.landmarkcinemas.com",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.mjrtheatres.com",
-        "type": "wildcard"
-      },
-      {
-        "target": "522089287",
-        "type": "ios"
-      },
-      {
-        "target": "egaming.kinepolis.es",
-        "type": "url"
-      }
-    ],
-    "scope_out": [
-      {
-        "target": "*.cineramabios.nl",
-        "type": "wildcard"
-      },
-      {
-        "target": "dev.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "helpdesk.landmarkcinemas.com",
-        "type": "url"
-      },
-      {
-        "target": "jobs.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "l.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "openx.kinepolis.com",
-        "type": "url"
-      },
-      {
-        "target": "shop.kinepolis.be",
-        "type": "url"
-      },
-      {
-        "target": "shop.kinepolis.es",
-        "type": "url"
-      },
-      {
-        "target": "shop.kinepolis.fr",
-        "type": "url"
-      },
-      {
-        "target": "shop.kinepolis.lu",
-        "type": "url"
-      }
-    ],
-    "submission_state": "open",
-    "managed": false,
-    "last_synced": "2026-12-11"
-  },
-  {
     "id": "ig-kiwa-kiwavdp",
     "platform": "intigriti",
     "name": "Kiwa Vulnerability Disclosure Program",
@@ -6746,95 +6441,6 @@
       }
     ],
     "scope_out": [],
-    "submission_state": "open",
-    "managed": false,
-    "last_synced": "2026-12-11"
-  },
-  {
-    "id": "ig-lansweeper-lansweeper1",
-    "platform": "intigriti",
-    "name": "Lansweeper Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
-    "website": null,
-    "country_code": "GLOBAL",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": 50,
-    "reward_max": 2000,
-    "reward_currency": "EUR",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "app.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "fb.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "edge.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "api.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "backoffice.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "app.lansweeper.com/trial",
-        "type": "url"
-      },
-      {
-        "target": "autoupdateapi.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "docs.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "login.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "www.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "*.lansweeper.com",
-        "type": "wildcard"
-      }
-    ],
-    "scope_out": [
-      {
-        "target": "Lansweeper Classic",
-        "type": "other"
-      },
-      {
-        "target": "Lansweeper Discovery",
-        "type": "url"
-      },
-      {
-        "target": "https://lsagentrelay.lansweeper.com/",
-        "type": "url"
-      },
-      {
-        "target": "lsrunase2.0 and lsencrypt2.0",
-        "type": "other"
-      },
-      {
-        "target": "careers.lansweeper.com",
-        "type": "url"
-      },
-      {
-        "target": "www.lansweeper.com/forum",
-        "type": "url"
-      }
-    ],
     "submission_state": "open",
     "managed": false,
     "last_synced": "2026-12-11"
@@ -7835,7 +7441,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "\u003cyour-own-1password-account\u003e.1password.com",
+        "target": "<your-own-1password-account>.1password.com",
         "type": "url"
       },
       {
@@ -7843,11 +7449,11 @@
         "type": "url"
       },
       {
-        "target": "\u003cyour-own-1password-account\u003e → Latest Browser Extension",
+        "target": "<your-own-1password-account> → Latest Browser Extension",
         "type": "other"
       },
       {
-        "target": "\u003cyour-own-1password-account\u003e → Latest stable 1Password CLI",
+        "target": "<your-own-1password-account> → Latest stable 1Password CLI",
         "type": "url"
       }
     ],
@@ -8080,63 +7686,6 @@
     "last_synced": "2026-12-11"
   },
   {
-    "id": "ig-pdq-pdqcomprivate",
-    "platform": "intigriti",
-    "name": "PDQ bug bounty program",
-    "program_url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
-    "website": null,
-    "country_code": "GLOBAL",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": 50,
-    "reward_max": 3500,
-    "reward_currency": "EUR",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "https://auth2.pdq.com/",
-        "type": "url"
-      },
-      {
-        "target": "https://library.pdq.com/",
-        "type": "url"
-      },
-      {
-        "target": "https://portal.pdq.com/",
-        "type": "url"
-      },
-      {
-        "target": "https://app.pdq.com/",
-        "type": "url"
-      }
-    ],
-    "scope_out": [
-      {
-        "target": "https://a.simplemdm.com/",
-        "type": "url"
-      },
-      {
-        "target": "https://*.pdq.com/",
-        "type": "wildcard"
-      },
-      {
-        "target": "https://*.pdq.tools/",
-        "type": "wildcard"
-      },
-      {
-        "target": "https://*.simplemdm.com/",
-        "type": "wildcard"
-      },
-      {
-        "target": "https://*.smartdeploy.com/",
-        "type": "wildcard"
-      }
-    ],
-    "submission_state": "open",
-    "managed": false,
-    "last_synced": "2026-12-11"
-  },
-  {
     "id": "ig-peoplecert-peoplecert",
     "platform": "intigriti",
     "name": "PeopleCert VDP",
@@ -8227,7 +7776,7 @@
         "type": "url"
       },
       {
-        "target": "https://sec-test-\u003cintigriti handle\u003e-\u003cnn\u003e.personio.de",
+        "target": "https://sec-test-<intigriti handle>-<nn>.personio.de",
         "type": "url"
       },
       {
@@ -8902,7 +8451,7 @@
         "type": "other"
       },
       {
-        "target": "Asset, Data \u0026 Secret Exposure",
+        "target": "Asset, Data & Secret Exposure",
         "type": "other"
       }
     ],
@@ -11361,215 +10910,6 @@
     "last_synced": "2026-12-11"
   },
   {
-    "id": "ig-truelayer-truelayer",
-    "platform": "intigriti",
-    "name": "TrueLayer",
-    "program_url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
-    "website": null,
-    "country_code": "GLOBAL",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": 75,
-    "reward_max": 6000,
-    "reward_currency": "EUR",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "api.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "api.mtls.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "auth.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "auth.mtls.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "app.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "login-api.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "login.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "onboarding-api.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "pay-api.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "pay.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "paydirect.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "payment.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "payments-experience-api.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "user-authentication-api.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "users-api.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "C# SDK",
-        "type": "other"
-      },
-      {
-        "target": "console-backend.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "console.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "sftp.reports.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "Java SDK",
-        "type": "other"
-      },
-      {
-        "target": "PHP SDK",
-        "type": "other"
-      },
-      {
-        "target": "TrueLayer for Magento (Magento plugin)",
-        "type": "other"
-      },
-      {
-        "target": "shopify-admin.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "shop-pay-app-api.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "truelayer-signing",
-        "type": "other"
-      },
-      {
-        "target": "webhooks.truelayer[-sandbox].com",
-        "type": "url"
-      },
-      {
-        "target": "*.truelayer.cloud",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.truelayer.com",
-        "type": "wildcard"
-      },
-      {
-        "target": "*.truelayer.io",
-        "type": "wildcard"
-      },
-      {
-        "target": "mcp.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "iOS SDK",
-        "type": "other"
-      },
-      {
-        "target": "React Native SDK",
-        "type": "other"
-      },
-      {
-        "target": "Web SDK",
-        "type": "other"
-      },
-      {
-        "target": "Rust SDK",
-        "type": "other"
-      }
-    ],
-    "scope_out": [
-      {
-        "target": "trust.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "TrueLayer for WooCommerce (WordPress plugin)",
-        "type": "other"
-      },
-      {
-        "target": "banks.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "careers.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "docs.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "docs.houston.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "https://truelayer.com/contact/",
-        "type": "url"
-      },
-      {
-        "target": "index.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "info.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "signin.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "support.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "status.truelayer.com",
-        "type": "url"
-      },
-      {
-        "target": "truelayer.zendesk.com",
-        "type": "url"
-      }
-    ],
-    "submission_state": "open",
-    "managed": false,
-    "last_synced": "2026-12-11"
-  },
-  {
     "id": "ig-truelayer-truelayervdp",
     "platform": "intigriti",
     "name": "TrueLayer VDP",
@@ -11960,7 +11300,7 @@
     "id": "ig-uz-leuven-ehealthhub-meta-hubvznkul",
     "platform": "intigriti",
     "name": "eHealth Hub VZN KUL",
-    "program_url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub\u0026meta-hubvznkul/detail",
+    "program_url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail",
     "website": null,
     "country_code": "BE",
     "country_basis": "domain",

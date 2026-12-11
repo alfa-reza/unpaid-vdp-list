@@ -1530,11 +1530,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1235944/intelligent-user-manager-ium-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235944/intelligent-user-manager-ium-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -1619,7 +1619,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.adoreme.android\u0026hl=en_IN\u0026gl=US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.adoreme.android&hl=en_IN&gl=US&pli=1",
         "type": "android"
       }
     ],
@@ -1643,7 +1643,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -1764,35 +1764,35 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1233038/agility-poker-planning?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233038/agility-poker-planning?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/187209184/sprintretro-free-retrospective-metrics-suite?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/187209184/sprintretro-free-retrospective-metrics-suite?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1143291390/sprintpoker-planning-poker-async-estimation?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1143291390/sprintpoker-planning-poker-async-estimation?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2903137599/sprintretro-pro-retrospective-metrics-suite?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2903137599/sprintretro-pro-retrospective-metrics-suite?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3780102417/sprintpoker-free-planning-poker-async-estimation?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3780102417/sprintpoker-free-planning-poker-async-estimation?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3684126567/laya-workflowos-ai-automation-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3684126567/laya-workflowos-ai-automation-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/4076194710/laya-export-studio-for-jira-and-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4076194710/laya-export-studio-for-jira-and-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3402280988/laya-board?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3402280988/laya-board?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -1816,7 +1816,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/628301060/tik-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/628301060/tik-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -1840,35 +1840,35 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219429/status-progress-report-structure-jira-dashboard-gadget?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219429/status-progress-report-structure-jira-dashboard-gadget?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219761/individual-velocity-report-chart-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219761/individual-velocity-report-chart-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219487/simple-timesheet-worklog-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219487/simple-timesheet-worklog-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219703/time-tracking-estimation-report-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219703/time-tracking-estimation-report-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219872/advanced-burndown-chart-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219872/advanced-burndown-chart-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218888/simple-custom-reports-charts-time-in-status-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218888/simple-custom-reports-charts-time-in-status-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230997/time-in-status-report-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230997/time-in-status-report-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3747688267/simple-gantt-roadmap-timeline-dashboard-gadget-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3747688267/simple-gantt-roadmap-timeline-dashboard-gadget-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -2053,11 +2053,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211314/three-dimensional-date-gadgets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211314/three-dimensional-date-gadgets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225375/site-statistics-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225375/site-statistics-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -2065,31 +2065,31 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229447/site-statistics-for-confluence-cloud?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1229447/site-statistics-for-confluence-cloud?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211116/countdown-timer?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1211116/countdown-timer?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217056/canned-search-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217056/canned-search-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217224/countdown-gadget?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217224/countdown-gadget?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1215764/calendar-heatmap-gadget?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215764/calendar-heatmap-gadget?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1214394/menu-gadget?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1214394/menu-gadget?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224848/banners-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224848/banners-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -2097,11 +2097,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1238098/project-access-review-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1238098/project-access-review-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1238069/file-type-checker-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1238069/file-type-checker-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -2270,7 +2270,7 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1225059/apptime-free-time-tracking-planning-team-mangement?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225059/apptime-free-time-tracking-planning-team-mangement?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -2294,35 +2294,35 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215431/ai-powered-automated-release-notes-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215431/ai-powered-automated-release-notes-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212849/upraise-for-employee-success-with-okrs?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212849/upraise-for-employee-success-with-okrs?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220406/upraise-people-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220406/upraise-people-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218801/upraise-for-employee-garrison?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218801/upraise-for-employee-garrison?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217536/embedder-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217536/embedder-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221519/roadmap-portal-for-jira-service-desk?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1221519/roadmap-portal-for-jira-service-desk?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225798/screenjar-screen-recorder-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1225798/screenjar-screen-recorder-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230896/arn-confluence-helper-app?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230896/arn-confluence-helper-app?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -2390,7 +2390,7 @@
         "type": "api"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.anz.lotus\u0026referrer=utm_source%3Downed%26utm_campaign%3Dall_sb_des_fy23q2_testing",
+        "target": "https://play.google.com/store/apps/details?id=com.anz.lotus&referrer=utm_source%3Downed%26utm_campaign%3Dall_sb_des_fy23q2_testing",
         "type": "android"
       },
       {
@@ -2402,7 +2402,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.anz.android.gomoney\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.anz.android.gomoney&pcampaignid=web_share",
         "type": "android"
       }
     ],
@@ -2480,19 +2480,19 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219112/easy-templates-for-jira-issues?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219112/easy-templates-for-jira-issues?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236389/easy-progress-hill-charts-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236389/easy-progress-hill-charts-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236512/easy-action-items-checklist-templates-and-automation?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236512/easy-action-items-checklist-templates-and-automation?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2576221793/easy-markdown-exporter-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2576221793/easy-markdown-exporter-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -2726,15 +2726,15 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229162/issue-templates-agent-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229162/issue-templates-agent-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218221/feature-bundle-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218221/feature-bundle-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1238103/appsvio-test-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1238103/appsvio-test-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -2810,7 +2810,7 @@
         "type": "iot"
       },
       {
-        "target": "Arlo Cellular \u0026 Battery Backup (Home Security System)",
+        "target": "Arlo Cellular & Battery Backup (Home Security System)",
         "type": "iot"
       },
       {
@@ -2818,7 +2818,7 @@
         "type": "iot"
       },
       {
-        "target": "Arlo Essential 2 \u0026 3 (indoor \u0026 outdoor camera, doorbell)",
+        "target": "Arlo Essential 2 & 3 (indoor & outdoor camera, doorbell)",
         "type": "iot"
       },
       {
@@ -3086,7 +3086,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.asana.app\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.asana.app&hl=en",
         "type": "android"
       },
       {
@@ -3199,7 +3199,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=br.com.controlid.rhid\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=br.com.controlid.rhid&hl=en&gl=US",
         "type": "android"
       },
       {
@@ -3347,7 +3347,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.atlassian.android.confluence.core\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.atlassian.android.confluence.core&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -3355,7 +3355,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -3423,7 +3423,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.loom.android\u0026hl=en_US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.loom.android&hl=en_US&pli=1",
         "type": "android"
       },
       {
@@ -3431,7 +3431,7 @@
         "type": "ios"
       },
       {
-        "target": "https://chromewebstore.google.com/detail/loom-%E2%80%93-screen-recorder-sc/liecbddmkiiihnedobmlmillhodjkdmb?hl=en-US\u0026pli=1",
+        "target": "https://chromewebstore.google.com/detail/loom-%E2%80%93-screen-recorder-sc/liecbddmkiiihnedobmlmillhodjkdmb?hl=en-US&pli=1",
         "type": "other"
       },
       {
@@ -3479,7 +3479,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.atlassian.jira.server\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.atlassian.jira.server&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -3511,7 +3511,7 @@
         "type": "other"
       },
       {
-        "target": "GraphQL API (bugbounty-test-\u003cbugcrowd-name\u003e.atlassian.net/gateway/api/graphql)",
+        "target": "GraphQL API (bugbounty-test-<bugcrowd-name>.atlassian.net/gateway/api/graphql)",
         "type": "api"
       },
       {
@@ -3557,7 +3557,7 @@
         "type": "website"
       },
       {
-        "target": "Any customer instance. Do not test customer instances or affect customer data. Customer cloud instances may be in the form of \u003ccustomer\u003e.atlassian.net or \u003ccustomer\u003e.jira.com. Test only your own instances.",
+        "target": "Any customer instance. Do not test customer instances or affect customer data. Customer cloud instances may be in the form of <customer>.atlassian.net or <customer>.jira.com. Test only your own instances.",
         "type": "website"
       },
       {
@@ -3708,7 +3708,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228937/atlas-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228937/atlas-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -3800,7 +3800,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -3952,7 +3952,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1232793/azure-devops-for-jira-official?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1232793/azure-devops-for-jira-official?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
@@ -3960,35 +3960,35 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233977/sentry-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233977/sentry-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234027/github-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1234027/github-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233993/gitlab-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233993/gitlab-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234004/bitbucket-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1234004/bitbucket-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233931/snyk-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233931/snyk-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233986/slack-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233986/slack-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233942/pagerduty-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233942/pagerduty-for-compass?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1232285/jira-confluence-smart-chips-for-google-docs-slides-sheets?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1232285/jira-confluence-smart-chips-for-google-docs-slides-sheets?tab=overview&hosting=cloud",
         "type": "other"
       },
       {
@@ -4174,7 +4174,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.auth0.guardian\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.auth0.guardian&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -4387,19 +4387,19 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212035/edit-custom-field-values?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212035/edit-custom-field-values?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211675/git-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211675/git-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229840/visualizer-for-confluence-markdown-plantuml-mermaid-erd?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229840/visualizer-for-confluence-markdown-plantuml-mermaid-erd?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/792203801/frank-not-your-regular-hr-solution?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/792203801/frank-not-your-regular-hr-solution?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -4447,7 +4447,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=com.backblaze.android\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -4471,7 +4471,7 @@
         "type": "other"
       },
       {
-        "target": "Git Repositories (b2-sdk-java \u0026 B2 Command Line Tool)",
+        "target": "Git Repositories (b2-sdk-java & B2 Command Line Tool)",
         "type": "other"
       },
       {
@@ -4503,27 +4503,27 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1213404/balsamiq-wireframes-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213404/balsamiq-wireframes-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       }
     ],
@@ -4555,7 +4555,7 @@
         "type": "other"
       },
       {
-        "target": "https://www.barracuda.com/products/loadbalancer?utm_source=google\u0026utm_medium=search_cpc\u0026utm_campaign=387189501\u0026utm_adgroup=116181947964\u0026utm_term=\u0026utm_position=\u0026utm_matchtype=b\u0026utm_device=c\u0026utm_content=484352050459\u0026_bt=484352050459\u0026_bk=\u0026_bm=b\u0026_bn=g\u0026_bg=116181947964\u0026gclid=Cj0KCQjwvr6EBhDOARIsAPpqUPFtfKELYb2ysp1O29NyBMwStaYpYAxq1oso9BaXpcPo9yrcy13uuc0aAtQDEALw_wcB",
+        "target": "https://www.barracuda.com/products/loadbalancer?utm_source=google&utm_medium=search_cpc&utm_campaign=387189501&utm_adgroup=116181947964&utm_term=&utm_position=&utm_matchtype=b&utm_device=c&utm_content=484352050459&_bt=484352050459&_bk=&_bm=b&_bn=g&_bg=116181947964&gclid=Cj0KCQjwvr6EBhDOARIsAPpqUPFtfKELYb2ysp1O29NyBMwStaYpYAxq1oso9BaXpcPo9yrcy13uuc0aAtQDEALw_wcB",
         "type": "other"
       },
       {
@@ -4579,7 +4579,7 @@
   {
     "id": "bc-bbw-vdp-pro",
     "platform": "bugcrowd",
-    "name": "Bath \u0026 Body Works Vulnerability Disclosure Program",
+    "name": "Bath & Body Works Vulnerability Disclosure Program",
     "program_url": "https://bugcrowd.com/engagements/bbw-vdp-pro",
     "website": null,
     "country_code": "CA",
@@ -4607,7 +4607,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bathandbody.bbw\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.bathandbody.bbw&hl=en_US",
         "type": "android"
       }
     ],
@@ -4716,7 +4716,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=au.com.up.money\u0026hl=en-US",
+        "target": "https://play.google.com/store/apps/details?id=au.com.up.money&hl=en-US",
         "type": "android"
       },
       {
@@ -4993,7 +4993,7 @@
         "type": "website"
       },
       {
-        "target": "https://www.bitdefender.com/business/smb-products/business-security.html?cid=ppc|b|google|smb\u0026s_kwcid=AL!6076!3!514235572261!p!!g!!bitdefender%20business\u0026utm_term=bitdefender%20business\u0026utm_campaign=USA+SMB+Branded+30\u0026utm_source=adwords\u0026utm_medium=ppc\u0026hsa_acc=8155205354\u0026hsa_cam=7848657822\u0026hsa_grp=124745713150\u0026hsa_ad=514235572261\u0026hsa_src=g\u0026hsa_tgt=kwd-308396066873\u0026hsa_kw=bitdefender%20business\u0026hsa_mt=p\u0026hsa_net=adwords\u0026hsa_ver=3\u0026gclid=CjwKCAjwqIiFBhAHEiwANg9szk-Rr3iSn4mrwsvAUOn-pzrO12ufWDmyCLopWigaLQW0t_xtlBE65RoCr6kQAvD_BwE",
+        "target": "https://www.bitdefender.com/business/smb-products/business-security.html?cid=ppc|b|google|smb&s_kwcid=AL!6076!3!514235572261!p!!g!!bitdefender%20business&utm_term=bitdefender%20business&utm_campaign=USA+SMB+Branded+30&utm_source=adwords&utm_medium=ppc&hsa_acc=8155205354&hsa_cam=7848657822&hsa_grp=124745713150&hsa_ad=514235572261&hsa_src=g&hsa_tgt=kwd-308396066873&hsa_kw=bitdefender%20business&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwqIiFBhAHEiwANg9szk-Rr3iSn4mrwsvAUOn-pzrO12ufWDmyCLopWigaLQW0t_xtlBE65RoCr6kQAvD_BwE",
         "type": "other"
       }
     ],
@@ -5223,7 +5223,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bitgo.verify\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.bitgo.verify&hl=en_US",
         "type": "android"
       },
       {
@@ -5381,7 +5381,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bitso.wallet\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.bitso.wallet&pcampaignid=web_share",
         "type": "android"
       },
       {
@@ -5735,63 +5735,63 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1226236/easy-reports-custom-charts-for-jira-dashboard-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226236/easy-reports-custom-charts-for-jira-dashboard-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226236/easy-reports-custom-charts-for-jira-dashboard-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226236/easy-reports-custom-charts-for-jira-dashboard-confluence?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226734/easy-reports-free-custom-charts-for-jira-dashboard?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226734/easy-reports-free-custom-charts-for-jira-dashboard?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226734/easy-reports-free-custom-charts-for-jira-dashboard?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226734/easy-reports-free-custom-charts-for-jira-dashboard?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221826/status-time?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221826/status-time?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221826/status-time-reports-time-in-status?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221826/status-time-reports-time-in-status?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222051/status-time-reports-free-time-in-status?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222051/status-time-reports-free-time-in-status?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222051/status-time-free?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222051/status-time-free?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222833/restore-deleted-issues?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222833/restore-deleted-issues?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223002/track-deleted-issues?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223002/track-deleted-issues?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224572/issue-translator?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224572/issue-translator?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226140/issue-translator-free?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226140/issue-translator-free?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2529437344/sprint-capacity-planner-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2529437344/sprint-capacity-planner-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -5799,7 +5799,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223088/project-roles-groups-and-users?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223088/project-roles-groups-and-users?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -5855,15 +5855,15 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1223298/agile-risk-management-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223298/agile-risk-management-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226195/align-okr-with-roadmap?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226195/align-okr-with-roadmap?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218036/agile-project-forecast-metrics-roadmap-portfolio?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218036/agile-project-forecast-metrics-roadmap-portfolio?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -5871,7 +5871,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2394034939/email-attach-automation-exporter-pdf-word-claude-mcp?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2394034939/email-attach-automation-exporter-pdf-word-claude-mcp?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -6000,27 +6000,27 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1217938/company-calendar-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217938/company-calendar-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213545/work-time-tracking-calendar-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213545/work-time-tracking-calendar-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217938/company-calendar-planner-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217938/company-calendar-planner-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213545/work-time-tracking-calendar-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213545/work-time-tracking-calendar-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview\u0026hosting=datacenter",
+        "target": "https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview&hosting=datacenter",
         "type": "website"
       }
     ],
@@ -6048,39 +6048,39 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212120/agile-reports-and-gadgets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212120/agile-reports-and-gadgets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1214373/subcomponents-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1214373/subcomponents-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235338/cycle-time-gadgets-time-in-status-trend-reports-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1235338/cycle-time-gadgets-time-in-status-trend-reports-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236240/burnup-burndown-chart-gadget-forecast-on-jira-dashboard?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236240/burnup-burndown-chart-gadget-forecast-on-jira-dashboard?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2785074762/cumulative-flow-diagrams-cfd-for-jira-agile-charts-gadgets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2785074762/cumulative-flow-diagrams-cfd-for-jira-agile-charts-gadgets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3709319691/monte-carlo-simulations-for-scrum-kanban-agile-gadgets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3709319691/monte-carlo-simulations-for-scrum-kanban-agile-gadgets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2501894527/throughput-charts-for-scrum-kanban-agile-gadgets-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2501894527/throughput-charts-for-scrum-kanban-agile-gadgets-reports?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/924938813/agile-wip-charts-for-scrum-kanban-safe-gadgets-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/924938813/agile-wip-charts-for-scrum-kanban-safe-gadgets-reports?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2836020067/created-vs-resolved-charts-for-jira-agile-gadgets-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2836020067/created-vs-resolved-charts-for-jira-agile-gadgets-reports?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -6112,11 +6112,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -6331,7 +6331,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=au.com.bupa.blua\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=au.com.bupa.blua&hl=en",
         "type": "website"
       },
       {
@@ -6423,43 +6423,43 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1221754/translator-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221754/translator-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222649/macrosuite-easy-html-button-hide-content-divider-tabs?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222649/macrosuite-easy-html-button-hide-content-divider-tabs?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223472/trophies-for-jira-gamification?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223472/trophies-for-jira-gamification?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224103/cards-panels?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224103/cards-panels?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223471/trophies-for-confluence-gamification?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223471/trophies-for-confluence-gamification?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225290/moscow-agile-prioritization-with-forge?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225290/moscow-agile-prioritization-with-forge?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230540/cosmos-intranet-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230540/cosmos-intranet-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/974024200/radar-assets-inventory-for-jsm?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/974024200/radar-assets-inventory-for-jsm?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231591/shoppie-assets-integrated-shop-for-jsm?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231591/shoppie-assets-integrated-shop-for-jsm?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230161/linksy-advanced-issue-linking?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230161/linksy-advanced-issue-linking?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -6607,11 +6607,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1216988/timesheet-tracking-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216988/timesheet-tracking-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235502/chart-factory-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235502/chart-factory-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -6712,35 +6712,35 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215875/scrum-poker-estimates-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215875/scrum-poker-estimates-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218960/scrum-poker-estimates-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218960/scrum-poker-estimates-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluence?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217825/standbot-slack-stand-up-bot-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1217825/standbot-slack-stand-up-bot-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227873/teampulse-health-checks-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1227873/teampulse-health-checks-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -6845,7 +6845,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/37658/column-order-gadget-plugin?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/37658/column-order-gadget-plugin?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -7325,7 +7325,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/search?q=chipotle+mexican+grill\u0026c=apps",
+        "target": "https://play.google.com/store/search?q=chipotle+mexican+grill&c=apps",
         "type": "android"
       }
     ],
@@ -7510,7 +7510,7 @@
         "type": "hardware"
       },
       {
-        "target": "Cisco Meraki MX \u0026 Z Series Security Appliances (Including vMX)",
+        "target": "Cisco Meraki MX & Z Series Security Appliances (Including vMX)",
         "type": "hardware"
       },
       {
@@ -7687,7 +7687,7 @@
         "type": "other"
       },
       {
-        "target": "https://play.google.com/store/apps/developer?id=Stadt+Wien\u0026hl=de_AT",
+        "target": "https://play.google.com/store/apps/developer?id=Stadt+Wien&hl=de_AT",
         "type": "android"
       },
       {
@@ -7935,7 +7935,7 @@
   {
     "id": "bc-cms-bbpublic",
     "platform": "bugcrowd",
-    "name": "Centers for Medicare \u0026 Medicaid Services - Public Bug Bounty Program 2026",
+    "name": "Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026",
     "program_url": "https://bugcrowd.com/engagements/cms-bbpublic",
     "website": null,
     "country_code": "GLOBAL",
@@ -8020,7 +8020,7 @@
   {
     "id": "bc-cms-vdp",
     "platform": "bugcrowd",
-    "name": "Centers for Medicare \u0026 Medicaid Services (CMS) - Vulnerability Disclosure Program",
+    "name": "Centers for Medicare & Medicaid Services (CMS) - Vulnerability Disclosure Program",
     "program_url": "https://bugcrowd.com/engagements/cms-vdp",
     "website": null,
     "country_code": "GLOBAL",
@@ -8093,7 +8093,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1227136/issue-picker-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1227136/issue-picker-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -8117,15 +8117,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=datacenter&tab=overview",
         "type": "api"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211159/advanced-codeblocks-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211159/advanced-codeblocks-for-confluence?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
@@ -8476,27 +8476,27 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216516/worklogs-report?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=datacenter&tab=overview",
         "type": "website"
       }
     ],
@@ -8710,7 +8710,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.connecteamco.Connecteam.app\u0026hl=en\u0026gl=US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.connecteamco.Connecteam.app&hl=en&gl=US&pli=1",
         "type": "android"
       },
       {
@@ -9228,15 +9228,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?tab=overview\u0026hosting=server",
+        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?tab=overview&hosting=server",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-email-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223249/mailto-wiki-email-for-confluence?hosting=datacenter&tab=overview",
         "type": "website"
       }
     ],
@@ -9260,23 +9260,23 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219677/smart-terms-for-confluence-glossary?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219677/smart-terms-for-confluence-glossary?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216979/smart-courses-for-confluence-lms?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216979/smart-courses-for-confluence-lms?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225000/smart-images-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225000/smart-images-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218080/smart-tables-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218080/smart-tables-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234678/smart-terms-for-jira-glossary?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1234678/smart-terms-for-jira-glossary?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -9356,31 +9356,31 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "Cvent CSN Suppliers -\u003e https://app.cvent.com/Subscribers/RFP/*",
+        "target": "Cvent CSN Suppliers -> https://app.cvent.com/Subscribers/RFP/*",
         "type": "website"
       },
       {
-        "target": "Cvent CSN Destination Guide -\u003e https://www.cvent.com/meeting-event-planning/*",
+        "target": "Cvent CSN Destination Guide -> https://www.cvent.com/meeting-event-planning/*",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Survey -\u003e https://app.cvent.com/Subscribers/Inquisium/* ",
+        "target": "Cvent Core-Survey -> https://app.cvent.com/Subscribers/Inquisium/* ",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Appointments -\u003e https://app.cvent.com/Subscribers/Appointments/*",
+        "target": "Cvent Core-Appointments -> https://app.cvent.com/Subscribers/Appointments/*",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Admin -\u003e https://app.cvent.com/Subscribers/Admin/*",
+        "target": "Cvent Core-Admin -> https://app.cvent.com/Subscribers/Admin/*",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Planner -\u003e https://app.cvent.com/Subscribers/Events2/*  \u0026 https://events.app.cvent.com/events/*",
+        "target": "Cvent Core-Planner -> https://app.cvent.com/Subscribers/Events2/*  & https://events.app.cvent.com/events/*",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Flex -\u003e https://web.cvent.com/event/* ",
+        "target": "Cvent Core-Flex -> https://web.cvent.com/event/* ",
         "type": "website"
       },
       {
@@ -9388,23 +9388,23 @@
         "type": "website"
       },
       {
-        "target": "Cvent Core-Attendee Hub Web -\u003e https://web.cvent.com/hub/events/*",
+        "target": "Cvent Core-Attendee Hub Web -> https://web.cvent.com/hub/events/*",
         "type": "website"
       },
       {
-        "target": "Cvent Core-Attendee Hub Mobile Android -\u003e https://play.google.com/store/apps/details?id=com.cvent.mobile.eventapp",
+        "target": "Cvent Core-Attendee Hub Mobile Android -> https://play.google.com/store/apps/details?id=com.cvent.mobile.eventapp",
         "type": "android"
       },
       {
-        "target": "Cvent  Core-Attendee Hub Mobile iOS -\u003e https://apps.apple.com/us/app/cvent-events/id1491335576",
+        "target": "Cvent  Core-Attendee Hub Mobile iOS -> https://apps.apple.com/us/app/cvent-events/id1491335576",
         "type": "ios"
       },
       {
-        "target": "Cvent OSS-OnArrival Mobile Android -\u003e https://play.google.com/store/apps/details?id=com.cvent.onarrival",
+        "target": "Cvent OSS-OnArrival Mobile Android -> https://play.google.com/store/apps/details?id=com.cvent.onarrival",
         "type": "android"
       },
       {
-        "target": "Cvent OSS-OnArrival Mobile iOS -\u003e https://apps.apple.com/us/app/onarrival/id680778967",
+        "target": "Cvent OSS-OnArrival Mobile iOS -> https://apps.apple.com/us/app/onarrival/id680778967",
         "type": "ios"
       }
     ],
@@ -9476,15 +9476,15 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1211625/sumup-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211625/sumup-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227484/advanced-formula-fields-calculated-custom-fields-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1227484/advanced-formula-fields-calculated-custom-fields-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/29496/jira-workflow-toolbox?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/29496/jira-workflow-toolbox?hosting=cloud&tab=overview",
         "type": "other"
       }
     ],
@@ -9655,7 +9655,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.gm.despegar\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.gm.despegar&hl=en_US",
         "type": "android"
       },
       {
@@ -9716,15 +9716,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234873/user-activity-timeline-history-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1234873/user-activity-timeline-history-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -9772,67 +9772,67 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1229958/issue-sync-lite?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229958/issue-sync-lite?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213697/actions-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213697/actions-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1210820/dynamic-forms-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1210820/dynamic-forms-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219647/my-requests-extension-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219647/my-requests-extension-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216386/queues-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216386/queues-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213346/issue-sync-integration-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213346/issue-sync-integration-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224763/coji-confluence-pages-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224763/coji-confluence-pages-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220300/theme-extension-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220300/theme-extension-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212161/extension-for-jira-service-desk?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212161/extension-for-jira-service-desk?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211044/issue-templates-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211044/issue-templates-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220294/requirements-test-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220294/requirements-test-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1238286/ai-ticket-assistant?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1238286/ai-ticket-assistant?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1237787?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1237787?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220477/entra-id-azure-ad-attributes-sync-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220477/entra-id-azure-ad-attributes-sync-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233642/workflow-building-blocks-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1233642/workflow-building-blocks-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/22817756/procuro-complete-procurement-management-in-jsm?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/22817756/procuro-complete-procurement-management-in-jsm?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -9860,11 +9860,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1222309/agile-user-story-mapping-board-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222309/agile-user-story-mapping-board-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223423/teamboard-resource-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223423/teamboard-resource-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -9872,55 +9872,55 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224927/time-tracking-timesheet-cost-tracker-resource-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224927/time-tracking-timesheet-cost-tracker-resource-management?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224383/agile-user-story-mapping-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224383/agile-user-story-mapping-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223793/confluence-whiteboard-process-workflow-visualization?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223793/confluence-whiteboard-process-workflow-visualization?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224087/whiteboard-process-workflow-visualization-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224087/whiteboard-process-workflow-visualization-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221853/enterprise-social-networking-polls-votes-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1221853/enterprise-social-networking-polls-votes-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228080/agile-roadmaps-timeline-product-discovery-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228080/agile-roadmaps-timeline-product-discovery-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228867/assetit-it-asset-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228867/assetit-it-asset-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225654/ui-wireframes-mockup-prototype-diagrams-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225654/ui-wireframes-mockup-prototype-diagrams-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226280/ui-wireframes-mockup-prototype-diagrams-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226280/ui-wireframes-mockup-prototype-diagrams-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230085/agile-test-management-ad-hoc-test-qa-checklist-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230085/agile-test-management-ad-hoc-test-qa-checklist-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1232398/roadmaps-timeline-gantt-chart-structure-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1232398/roadmaps-timeline-gantt-chart-structure-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236175/spreadsheet-structure-table-gantt-chart-on-forge-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236175/spreadsheet-structure-table-gantt-chart-on-forge-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/856555290/salesforge-crm-leads-deals-customers-management-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/856555290/salesforge-crm-leads-deals-customers-management-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -10293,15 +10293,15 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=dsgui.android\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=dsgui.android&hl=en_US",
         "type": "android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.dcsg.golfgalaxy\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.dcsg.golfgalaxy&hl=en_US&gl=US",
         "type": "android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.gc.teammanager\u0026hl=en_US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.gc.teammanager&hl=en_US&pli=1",
         "type": "ios"
       },
       {
@@ -10313,7 +10313,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.footlocker.approved\u0026hl=en_US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.footlocker.approved&hl=en_US&pli=1",
         "type": "android"
       }
     ],
@@ -10337,15 +10337,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1221581/esign-electronic-signatures-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221581/esign-electronic-signatures-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224071/esign-electronic-signatures-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224071/esign-electronic-signatures-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228868/esign-document-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228868/esign-document-management?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -10970,15 +10970,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215695/easy-agile-roadmaps-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215695/easy-agile-roadmaps-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219491/easy-agile-programs-pi-planning-program-board-dependencies?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219491/easy-agile-programs-pi-planning-program-board-dependencies?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212078/easy-agile-teamrhythm-story-map-insights-retrospectives?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212078/easy-agile-teamrhythm-story-map-insights-retrospectives?hosting=cloud&tab=overview",
         "type": "other"
       }
     ],
@@ -11374,11 +11374,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234104/smart-guess-free-planning-poker-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1234104/smart-guess-free-planning-poker-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/4028833452/smart-guess-time-in-status-flow-intelligence-ai-guidance?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4028833452/smart-guess-time-in-status-flow-intelligence-ai-guidance?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -11627,7 +11627,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1213091/esu-sum-up-kpi-budget-reporting-project-epic-overview?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213091/esu-sum-up-kpi-budget-reporting-project-epic-overview?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -11772,7 +11772,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1217471/sonarqube-connector-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217471/sonarqube-connector-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -12056,15 +12056,15 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
@@ -12084,19 +12084,19 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -13084,7 +13084,7 @@
         "type": "api"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.fishbowlmedia.fishbowl\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.fishbowlmedia.fishbowl&hl=en_US",
         "type": "android"
       },
       {
@@ -13096,7 +13096,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.glassdoor.app\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.glassdoor.app&hl=en_US",
         "type": "android"
       }
     ],
@@ -13133,7 +13133,7 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://app.glean.com/login?qe=https://bug-bounty-be.glean.com\u0026skip_to_sso=1",
+        "target": "https://app.glean.com/login?qe=https://bug-bounty-be.glean.com&skip_to_sso=1",
         "type": "website"
       },
       {
@@ -13141,15 +13141,15 @@
         "type": "api"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222714/scio-search-crawler-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222714/scio-search-crawler-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222715/scio-search-crawler-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222715/scio-search-crawler-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229003/glean-activity-plugin-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229003/glean-activity-plugin-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -13173,11 +13173,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/254/gliffy-diagrams-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/254/gliffy-diagrams-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3076252818/gliffy-zero-egress-compliance-ready-diagramming?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3076252818/gliffy-zero-egress-compliance-ready-diagramming?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -13221,7 +13221,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.gusto.money\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.gusto.money&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -13351,7 +13351,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.healthifyme.basic\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.healthifyme.basic&hl=en",
         "type": "android"
       },
       {
@@ -13533,11 +13533,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220137/portfolio-by-herocoders-structure-ppm-for-jira-capacity?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1220137/portfolio-by-herocoders-structure-ppm-for-jira-capacity?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211562/checklists-for-jira-enterprise-by-herocoders?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1211562/checklists-for-jira-enterprise-by-herocoders?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -13759,7 +13759,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.zoopla.activity\u0026hl=en_GB\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.zoopla.activity&hl=en_GB&pli=1",
         "type": "android"
       },
       {
@@ -13793,7 +13793,7 @@
     ],
     "scope_out": [
       {
-        "target": "Marks and Spencers (M\u0026S) operations other M\u0026S Bank",
+        "target": "Marks and Spencers (M&S) operations other M&S Bank",
         "type": "other"
       }
     ],
@@ -14149,11 +14149,11 @@
         "type": "api"
       },
       {
-        "target": "Ibotta App Data \u0026 Memory",
+        "target": "Ibotta App Data & Memory",
         "type": "other"
       },
       {
-        "target": "https://app.ibotta.com/sign-in\u2029",
+        "target": "https://app.ibotta.com/sign-in ",
         "type": "website"
       },
       {
@@ -14214,7 +14214,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=br.com.brainweb.ifood\u0026hl=pt_BR",
+        "target": "https://play.google.com/store/apps/details?id=br.com.brainweb.ifood&hl=pt_BR",
         "type": "android"
       },
       {
@@ -14286,7 +14286,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=br.com.movilepay.banking.application\u0026hl=pt_BR",
+        "target": "https://play.google.com/store/apps/details?id=br.com.movilepay.banking.application&hl=pt_BR",
         "type": "website"
       },
       {
@@ -14556,7 +14556,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1218151/capacity-tracker?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218151/capacity-tracker?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -15111,7 +15111,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=server&tab=overview",
         "type": "other"
       },
       {
@@ -15143,7 +15143,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/31399/jql-tricks-plugin?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/31399/jql-tricks-plugin?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -15167,15 +15167,15 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1236750?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1236750?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218225?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1218225?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219169/bulk-linker?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219169/bulk-linker?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -15255,7 +15255,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.jora.android\u0026hl=en_US\t",
+        "target": "https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US\t",
         "type": "android"
       }
     ],
@@ -15477,15 +15477,15 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/253/scroll-imagemap-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/253/scroll-imagemap-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1215199/backbone-issue-sync-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215199/backbone-issue-sync-for-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217608/scroll-documents-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217608/scroll-documents-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
@@ -15505,7 +15505,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/420604/scroll-html-exporter-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/420604/scroll-html-exporter-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -15578,7 +15578,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
@@ -15586,11 +15586,11 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview",
         "type": "other"
       }
     ],
@@ -15630,7 +15630,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.callpod.android_apps.keeper\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.callpod.android_apps.keeper&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -15690,7 +15690,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.keepersecurity.chat\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.keepersecurity.chat&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -15766,7 +15766,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.kick.mobile\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.kick.mobile&hl=en_US",
         "type": "android"
       },
       {
@@ -16639,7 +16639,7 @@
         "type": "android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.lastpass.authenticator\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.lastpass.authenticator&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -17211,7 +17211,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.ecwid.android\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.ecwid.android&pli=1",
         "type": "android"
       },
       {
@@ -17312,7 +17312,7 @@
         "type": "android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.lime.supply\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.lime.supply&hl=en_US",
         "type": "android"
       },
       {
@@ -17433,7 +17433,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/search?q=plann\u0026c=apps",
+        "target": "https://play.google.com/store/search?q=plann&c=apps",
         "type": "android"
       },
       {
@@ -17514,11 +17514,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1230303/project-templates-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230303/project-templates-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235430/space-templates-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1235430/space-templates-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -17542,23 +17542,23 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1224662/usage-statistics-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224662/usage-statistics-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224660/link-management-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224660/link-management-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213057/lively-blogs-vibrant-news-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213057/lively-blogs-vibrant-news-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1214272/task-reminder-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1214272/task-reminder-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211199/pocketquery-sql-rest-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211199/pocketquery-sql-rest-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -18074,7 +18074,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1223655/magic-estimations-async-and-planning-poker-sizing-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223655/magic-estimations-async-and-planning-poker-sizing-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -18142,7 +18142,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.maf.share\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.maf.share&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -18290,7 +18290,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/search?q=mall+of+emirates\u0026c=apps\u0026hl=en_IN",
+        "target": "https://play.google.com/store/search?q=mall+of+emirates&c=apps&hl=en_IN",
         "type": "android"
       },
       {
@@ -18358,7 +18358,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.maf.communities\u0026hl=en-US",
+        "target": "https://play.google.com/store/apps/details?id=com.maf.communities&hl=en-US",
         "type": "android"
       },
       {
@@ -18386,7 +18386,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.belongi.citycenter\u0026hl=en_IN",
+        "target": "https://play.google.com/store/apps/details?id=com.belongi.citycenter&hl=en_IN",
         "type": "android"
       }
     ],
@@ -18410,7 +18410,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
@@ -18418,15 +18418,15 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview",
         "type": "other"
       }
     ],
@@ -18603,23 +18603,23 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234756/jenkins-for-compass?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1234756/jenkins-for-compass?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236248/jenkins-for-confluence/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1236248/jenkins-for-confluence/?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -18811,7 +18811,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/search?q=mattermost\u0026c=apps",
+        "target": "https://play.google.com/store/search?q=mattermost&c=apps",
         "type": "android"
       },
       {
@@ -19305,7 +19305,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229489/easy-calendar-integration-for-jira-sync-issues-ics-export?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229489/easy-calendar-integration-for-jira-sync-issues-ics-export?hosting=cloud&tab=overview",
         "type": "other"
       }
     ],
@@ -19329,31 +19329,31 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/4977/email-this-issue?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4977/email-this-issue?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/4909/content-exporter-word-pdf-html?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/4909/content-exporter-word-pdf-html?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219628/glass-project-documentation-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219628/glass-project-documentation-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224984/glass-project-information-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224984/glass-project-information-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218865/advanced-children-display-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218865/advanced-children-display-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229346/marketplace-integration-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1229346/marketplace-integration-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3762467523/myra-csat-nps-ces-feedback-hub-for-jsm?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3762467523/myra-csat-nps-ces-feedback-hub-for-jsm?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -19590,51 +19590,51 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227353/snowflake-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1227353/snowflake-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
@@ -19646,7 +19646,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1442498121/asset-manager-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1442498121/asset-manager-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -19890,7 +19890,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.monashuniversity.mspace.android\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.monashuniversity.mspace.android&pcampaignid=web_share",
         "type": "android"
       },
       {
@@ -19942,7 +19942,7 @@
         "type": "website"
       },
       {
-        "target": "https://wwws-staging.moneytree.jp/link/mobile/#/signup?client_id=38d99a6e8e9fc87c866f5aa82bdc2569c464b2323a55e0b28f658efa678e9623\u0026redirect_uri=https://wwws-staging.moneytree.jp/link/mobile/callback\u0026response_type=token\u0026scope=guest_read+accounts_read+transactions_read+request_refresh",
+        "target": "https://wwws-staging.moneytree.jp/link/mobile/#/signup?client_id=38d99a6e8e9fc87c866f5aa82bdc2569c464b2323a55e0b28f658efa678e9623&redirect_uri=https://wwws-staging.moneytree.jp/link/mobile/callback&response_type=token&scope=guest_read+accounts_read+transactions_read+request_refresh",
         "type": "website"
       },
       {
@@ -19958,7 +19958,7 @@
         "type": "api"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=jp.moneytree.moneytree\u0026hl=en_AU\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=jp.moneytree.moneytree&hl=en_AU&gl=US",
         "type": "android"
       },
       {
@@ -20011,7 +20011,7 @@
         "type": "other"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.tranzmate\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.tranzmate&hl=en_US",
         "type": "android"
       },
       {
@@ -20121,47 +20121,47 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1231122/azure-devops-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231122/azure-devops-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216348/microsoft-teams-confluence-connector?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216348/microsoft-teams-confluence-connector?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222079/microsoftteams-confluence-connector-lite?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222079/microsoftteams-confluence-connector-lite?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216325/microsoft-teams-jira-connector?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216325/microsoft-teams-jira-connector?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216106/github-links-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216106/github-links-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217566/github-links-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217566/github-links-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223149/azure-devops-confluence-connector?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223149/azure-devops-confluence-connector?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216286/gitlab-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216286/gitlab-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216286/gitlab-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216286/gitlab-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233491/google-chat-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233491/google-chat-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236139/capybara-github-azure-devops-for-jira-service-management?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236139/capybara-github-azure-devops-for-jira-service-management?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -20185,7 +20185,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://market.android.com/details?id=com.myfitnesspal.android\u0026rdid=com.myfitnesspal.android",
+        "target": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
         "type": "android"
       },
       {
@@ -20499,7 +20499,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1222843/aio-tests-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222843/aio-tests-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -20547,11 +20547,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -20841,7 +20841,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/search?q=nfl\u0026c=apps\u0026hl=en_US",
+        "target": "https://play.google.com/store/search?q=nfl&c=apps&hl=en_US",
         "type": "android"
       },
       {
@@ -21407,7 +21407,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nm.nm\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.nm.nm&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -21725,7 +21725,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nu.production\u0026hl=pt_BR\u0026gl=US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.nu.production&hl=pt_BR&gl=US&pli=1",
         "type": "android"
       },
       {
@@ -22043,7 +22043,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.okta.android.auth\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.okta.android.auth&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -22365,15 +22365,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1231655/onlink-hr-systems-integration-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231655/onlink-hr-systems-integration-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1232053/onramp-employee-onboarding-and-offboarding?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1232053/onramp-employee-onboarding-and-offboarding?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235010/onlink-ai-integration-toolkit-to-automate-your-workflows?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235010/onlink-ai-integration-toolkit-to-automate-your-workflows?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -22558,7 +22558,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=io.opensea\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=io.opensea&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -22654,11 +22654,11 @@
         "type": "website"
       },
       {
-        "target": "https://www.opera.com/computer/thanks?ni=stable\u0026os=windows",
+        "target": "https://www.opera.com/computer/thanks?ni=stable&os=windows",
         "type": "other"
       },
       {
-        "target": "https://www.opera.com/computer/thanks?ni=eapgx\u0026os=windows",
+        "target": "https://www.opera.com/computer/thanks?ni=eapgx&os=windows",
         "type": "other"
       },
       {
@@ -22666,7 +22666,7 @@
         "type": "other"
       },
       {
-        "target": "https://www.opera.com/computer/thanks?ni=opera_air\u0026os=windows",
+        "target": "https://www.opera.com/computer/thanks?ni=opera_air&os=windows",
         "type": "other"
       },
       {
@@ -23236,7 +23236,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=au.com.optus.selfservice\u0026hl=en_AU\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=au.com.optus.selfservice&hl=en_AU&gl=US",
         "type": "android"
       },
       {
@@ -24386,11 +24386,11 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1237739?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1237739?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1237740?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1237740?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -24737,11 +24737,11 @@
         "type": "api"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233398/easy-clone-for-jira-cloud-free?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1233398/easy-clone-for-jira-cloud-free?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235901/html-macro-pro-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235901/html-macro-pro-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -24777,7 +24777,7 @@
         "type": "api"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.overstock\u0026hl=en_US ",
+        "target": "https://play.google.com/store/apps/details?id=com.overstock&hl=en_US ",
         "type": "android"
       },
       {
@@ -25285,11 +25285,11 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.pinterest\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US&gl=US",
         "type": "android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.pinterest.twa\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.pinterest.twa&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -25409,19 +25409,19 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-jemh?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-jemh?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-cloud-jemhc-and-dc?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-cloud-jemhc-and-dc?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/133/custom-space-user-management-csum-for-dc-and-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/133/custom-space-user-management-csum-for-dc-and-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/133/custom-space-user-management-csum-for-dc-and-cloud?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/133/custom-space-user-management-csum-for-dc-and-cloud?hosting=datacenter&tab=overview",
         "type": "website"
       }
     ],
@@ -25455,7 +25455,7 @@
     ],
     "scope_out": [
       {
-        "target": "Partner Website \u0026 Applications",
+        "target": "Partner Website & Applications",
         "type": "website"
       },
       {
@@ -25508,7 +25508,7 @@
     ],
     "scope_out": [
       {
-        "target": "Partner Website \u0026 Applications",
+        "target": "Partner Website & Applications",
         "type": "website"
       },
       {
@@ -25872,43 +25872,43 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1226883/google-sheets-for-confluence-workspace-connector?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226883/google-sheets-for-confluence-workspace-connector?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224380/microsoft-power-bi-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224380/microsoft-power-bi-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224584/google-forms-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224584/google-forms-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224583/microsoft-forms-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224583/microsoft-forms-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226884/google-docs-for-confluence-workspace-connector?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226884/google-docs-for-confluence-workspace-connector?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226885/google-slides-workspace-connector-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226885/google-slides-workspace-connector-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224419/microsoft-stream-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224419/microsoft-stream-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231249/microsoft-power-apps-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231249/microsoft-power-apps-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231250/microsoft-power-apps-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231250/microsoft-power-apps-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236956/power-bi-for-jira-embed-and-share-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236956/power-bi-for-jira-embed-and-share-reports?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -26191,11 +26191,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1221796/dependency-mapper-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221796/dependency-mapper-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229966/scrum-master-assistant-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229966/scrum-master-assistant-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -26338,19 +26338,19 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1222932/speedy-pdf-sign-offs-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222932/speedy-pdf-sign-offs-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225123/jira-snapshots-time-stamped-baselines-into-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1225123/jira-snapshots-time-stamped-baselines-into-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229545/access-agent-for-jira-snapshots-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1229545/access-agent-for-jira-snapshots-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228815?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1228815?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -26378,15 +26378,15 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1215277/smart-checklist-for-jira-free?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1215277/smart-checklist-for-jira-free?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231143/smart-templates-issue-templates-for-jira?hosting=cloud\u0026tab",
+        "target": "https://marketplace.atlassian.com/apps/1231143/smart-templates-issue-templates-for-jira?hosting=cloud&tab",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233681/smart-ai-release-notes-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1233681/smart-ai-release-notes-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -26532,7 +26532,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1214045/raley-email-notifications-for-jira-jsm?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1214045/raley-email-notifications-for-jira-jsm?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -27350,7 +27350,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.recordedfuture.mobile\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.recordedfuture.mobile&hl=en_US",
         "type": "android"
       },
       {
@@ -27498,23 +27498,23 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1213649/custom-fields-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213649/custom-fields-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1214056/sub-task-manager-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1214056/sub-task-manager-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1213851/watch-it-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1213851/watch-it-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211639/comment-history-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211639/comment-history-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211880/document-vault-secure-attachments-in-jira?tab=installation\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1211880/document-vault-secure-attachments-in-jira?tab=installation&hosting=cloud",
         "type": "website"
       }
     ],
@@ -27538,7 +27538,7 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1216056/refined-toolkit-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216056/refined-toolkit-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -27550,23 +27550,23 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221322/refined-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221322/refined-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218481/refined-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218481/refined-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "bugbounty-refined-test-\u003cbugcrowd-name\u003e.refined.site\t",
+        "target": "bugbounty-refined-test-<bugcrowd-name>.refined.site\t",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236998/refined-ui-toolkit-for-confluence-page-builder-navigation?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1236998/refined-ui-toolkit-for-confluence-page-builder-navigation?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211136/refined-macro-toolkit-content-formatting-macros?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211136/refined-macro-toolkit-content-formatting-macros?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -27590,31 +27590,31 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1221946/release-management-roadmap-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221946/release-management-roadmap-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=server\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223487/gadgets-for-release-management-roadmap?hosting=server&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223877/advanced-agile-boards?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223877/advanced-agile-boards?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222474/work-status-time-tracking-calendar-for-jira?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1222474/work-status-time-tracking-calendar-for-jira?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228657/easy-peasy-roadmap-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228657/easy-peasy-roadmap-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -27711,107 +27711,107 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212130/saml-single-sign-on-sso-jira-saml-sso?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212130/saml-single-sign-on-sso-jira-saml-sso?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212129/saml-single-sign-on-sso-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212129/saml-single-sign-on-sso-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217045/saml-single-sign-on-sso-bitbucket?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217045/saml-single-sign-on-sso-bitbucket?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221586/api-token-authentication-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221586/api-token-authentication-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221608/api-token-authentication-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221608/api-token-authentication-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211109/user-deactivator-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211109/user-deactivator-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221601/user-deactivator-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221601/user-deactivator-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1218164/redirects-and-vanity-urls-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1218164/redirects-and-vanity-urls-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221625/http-header-authentication-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221625/http-header-authentication-for-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221627/http-header-auth-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221627/http-header-auth-for-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219399/users-sync-groups-sync-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219399/users-sync-groups-sync-jira?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219400/users-sync-groups-sync-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219400/users-sync-groups-sync-confluence?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219401/users-sync-groups-sync-bitbucket?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219401/users-sync-groups-sync-bitbucket?hosting=datacenter&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224142/monday-com-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224142/monday-com-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224678/monday-com-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224678/monday-com-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225346/hubspot-crm-for-confluence-hubspot-integration?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1225346/hubspot-crm-for-confluence-hubspot-integration?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224117/api-token-authentication-for-bitbucket?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224117/api-token-authentication-for-bitbucket?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221629/license-user-deactivator-for-bitbucket?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221629/license-user-deactivator-for-bitbucket?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226752/google-translation-automation-for-jira-issue-language?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226752/google-translation-automation-for-jira-issue-language?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224459/aws-sso-alb-amazon-cognito-authentication-for-confluence?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224459/aws-sso-alb-amazon-cognito-authentication-for-confluence?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224457/aws-sso-alb-amazon-cognito-authentication-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224457/aws-sso-alb-amazon-cognito-authentication-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221738/user-sync-users-provisioning-sync-groups-sync-bamboo?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221738/user-sync-users-provisioning-sync-groups-sync-bamboo?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217672/saml-single-sign-on-saml-sso-bamboo?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217672/saml-single-sign-on-saml-sso-bamboo?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228240/hubspot-jira-crm-issue-link-integration-collaboration?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228240/hubspot-jira-crm-issue-link-integration-collaboration?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231965/structure-your-jira-scrum-nasa-not-another-standup-app?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231965/structure-your-jira-scrum-nasa-not-another-standup-app?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211109/user-management-and-license-optimizer-for-jira-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211109/user-management-and-license-optimizer-for-jira-confluence?hosting=cloud&tab=overview",
         "type": "other"
       }
     ],
@@ -27876,19 +27876,19 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1232736/revyz-assets-data-manager-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1232736/revyz-assets-data-manager-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231935/revyz-configuration-manager-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231935/revyz-configuration-manager-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1233056/revyz-data-manager-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1233056/revyz-data-manager-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228694/revyz-backup-restore?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228694/revyz-backup-restore?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -28097,35 +28097,35 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1223200/agile-tools-epic-tree-links-tree-time-in-status-worklogs?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223200/agile-tools-epic-tree-links-tree-time-in-status-worklogs?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230243/worklogs-time-tracking-timesheets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230243/worklogs-time-tracking-timesheets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228019/issue-hierarchy-structure?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228019/issue-hierarchy-structure?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223200/agile-tools-epic-tree-links-tree-time-in-status-worklogs?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223200/agile-tools-epic-tree-links-tree-time-in-status-worklogs?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1230243/worklogs-time-tracking-timesheets?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1230243/worklogs-time-tracking-timesheets?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228019/issue-hierarchy-structure?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228019/issue-hierarchy-structure?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -28153,7 +28153,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219732/time-in-status?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219732/time-in-status?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
@@ -28161,31 +28161,31 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220385/issue-history-for-jira?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220385/issue-history-for-jira?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227085/forms-checklists-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1227085/forms-checklists-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220741/sla-time-and-report-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220741/sla-time-and-report-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221462/time-between-statuses?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221462/time-between-statuses?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228109/recurring-checklists-and-report?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228109/recurring-checklists-and-report?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229405/cost-tracker-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229405/cost-tracker-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1231078/issue-creator-for-jira-cloud-capture-screen-annotate?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1231078/issue-creator-for-jira-cloud-capture-screen-annotate?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -28702,11 +28702,11 @@
     "safe_harbor": "partial",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1226453/secureflag-knowledge-base?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1226453/secureflag-knowledge-base?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1232491?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1232491?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -28790,7 +28790,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=au.com.seek\u0026hl=en_AU\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=au.com.seek&hl=en_AU&gl=US",
         "type": "android"
       },
       {
@@ -29012,7 +29012,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221271/easy-heading-macro-floating-table-of-contents?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221271/easy-heading-macro-floating-table-of-contents?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -29098,7 +29098,7 @@
         "type": "other"
       },
       {
-        "target": "Payment \u0026 Wallet Systems",
+        "target": "Payment & Wallet Systems",
         "type": "website"
       }
     ],
@@ -29165,7 +29165,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/search?q=simplisafe\u0026c=apps",
+        "target": "https://play.google.com/store/search?q=simplisafe&c=apps",
         "type": "android"
       },
       {
@@ -29708,11 +29708,11 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1219004/worklogs-time-tracking-and-reports?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219004/worklogs-time-tracking-and-reports?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220026/multiple-checklists-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1220026/multiple-checklists-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -29724,11 +29724,11 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219196/team-performance-reports-and-insights?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219196/team-performance-reports-and-insights?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229442/team-planner-resource-planning-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229442/team-planner-resource-planning-for-jira?hosting=cloud&tab=overview",
         "type": "other"
       },
       {
@@ -29736,7 +29736,7 @@
         "type": "other"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235478/time-assistant-time-tracking-and-workload-dashboard?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235478/time-assistant-time-tracking-and-workload-dashboard?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -29901,23 +29901,23 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1224167/security-for-confluence-enhanced-secret-scanner-by-soteri?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224167/security-for-confluence-enhanced-secret-scanner-by-soteri?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224167/security-for-confluence-enhanced-secret-scanner-by-soteri?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1224167/security-for-confluence-enhanced-secret-scanner-by-soteri?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=datacenter&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221399/security-for-bitbucket-enhanced-secret-scanner-by-soteri?hosting=datacenter\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221399/security-for-bitbucket-enhanced-secret-scanner-by-soteri?hosting=datacenter&tab=overview",
         "type": "website"
       }
     ],
@@ -29941,7 +29941,7 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=com.soundcloud.android\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=en&gl=US",
         "type": "android"
       },
       {
@@ -30421,15 +30421,15 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1215311/stagil-assets-advanced-links-data-model-matrix-structure?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1215311/stagil-assets-advanced-links-data-model-matrix-structure?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1219099/stagil-tables-todo-checklists-reports-statistics?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1219099/stagil-tables-todo-checklists-reports-statistics?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211243/timetracker-time-tracking-timesheet-reporting-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211243/timetracker-time-tracking-timesheet-reporting-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -30616,7 +30616,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1899492230/live-tables-from-csv-json-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1899492230/live-tables-from-csv-json-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -30645,67 +30645,67 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1211062/documents-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211062/documents-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226592/great-gadgets-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226592/great-gadgets-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217117/project-team-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217117/project-team-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1216564/great-gadgets-for-jira-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1216564/great-gadgets-for-jira-cloud?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/607387265/velocity-throughput-charts-for-agile-scrum-kanban?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/607387265/velocity-throughput-charts-for-agile-scrum-kanban?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1237211/devops-gadgets-for-jira-insights-from-github-bb?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1237211/devops-gadgets-for-jira-insights-from-github-bb?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2077076462/wip-run-wip-aging-charts-for-scrum-kanban-scaled-agile?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2077076462/wip-run-wip-aging-charts-for-scrum-kanban-scaled-agile?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/375826955/burndown-burnup-charts-with-forecast-for-agile-teams?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/375826955/burndown-burnup-charts-with-forecast-for-agile-teams?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1752044660/cumulative-flow-diagram-cfd-charts-for-agile-scrum-kanban?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1752044660/cumulative-flow-diagram-cfd-charts-for-agile-scrum-kanban?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/3937617820/team-wallboard-for-agile-scrum-kanban-itsm-dashboards?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/3937617820/team-wallboard-for-agile-scrum-kanban-itsm-dashboards?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/4240011577/work-breakdown-structure-link-hierarchy-dependency-tree?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/4240011577/work-breakdown-structure-link-hierarchy-dependency-tree?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1157161318/countdown-regional-clock?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1157161318/countdown-regional-clock?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2113139725/formula-cards-gauge-charts-rag-reports-custom-kpis?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2113139725/formula-cards-gauge-charts-rag-reports-custom-kpis?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/2194903109/cycle-time-lead-time-time-in-status-charts-for-agile?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/2194903109/cycle-time-lead-time-time-in-status-charts-for-agile?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/89496753/pivot-worklog-reports-timesheets-charts-heatmaps?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/89496753/pivot-worklog-reports-timesheets-charts-heatmaps?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1855294554/pivot-tables-charts-heatmaps-for-jira-agile-reporting?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1855294554/pivot-tables-charts-heatmaps-for-jira-agile-reporting?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -31229,7 +31229,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays&hl=en_US&gl=US",
         "type": "android"
       }
     ],
@@ -31729,7 +31729,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.teslamotors.tesla\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.teslamotors.tesla&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -33010,7 +33010,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.tripadvisor.tripadvisor\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.tripadvisor.tripadvisor&hl=en",
         "type": "android"
       },
       {
@@ -33312,7 +33312,7 @@
   {
     "id": "bc-tyler-tech-data-insights",
     "platform": "bugcrowd",
-    "name": "Tyler Technologies Data \u0026 Insights – Tyler Data Platform, powered by Socrata",
+    "name": "Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata",
     "program_url": "https://bugcrowd.com/engagements/tyler-tech-data-insights",
     "website": null,
     "country_code": "GLOBAL",
@@ -33356,7 +33356,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.ulta\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.ulta&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -33552,7 +33552,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.ua.shop\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.ua.shop&hl=en",
         "type": "android"
       },
       {
@@ -33759,7 +33759,7 @@
         "type": "other"
       },
       {
-        "target": "www.underarmour.\u003ccountry\u003e ",
+        "target": "www.underarmour.<country> ",
         "type": "website"
       },
       {
@@ -34520,7 +34520,7 @@
         "type": "other"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.usaa.mobile.android.usaa\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.usaa.mobile.android.usaa&hl=en",
         "type": "android"
       },
       {
@@ -34732,7 +34732,7 @@
         "type": "website"
       },
       {
-        "target": "https://getinternet.gov/apply?id=nv_home\u0026ln=RW5nbGlzaA%3D%3D",
+        "target": "https://getinternet.gov/apply?id=nv_home&ln=RW5nbGlzaA%3D%3D",
         "type": "website"
       }
     ],
@@ -35444,23 +35444,23 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211894/ideation?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211894/ideation?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1211855/faq-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1211855/faq-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1212012/discussion-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1212012/discussion-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1217652/content-status-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1217652/content-status-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235238/morph-ai-powered-content-formatting-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1235238/morph-ai-powered-content-formatting-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
@@ -35468,7 +35468,7 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235579/comment-toolkit-for-jira?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1235579/comment-toolkit-for-jira?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -35560,7 +35560,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.viator.mobile.android\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.viator.mobile.android&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -35657,7 +35657,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1221161/uml-for-confluence-cloud?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221161/uml-for-confluence-cloud?hosting=cloud&tab=overview",
         "type": "website"
       }
     ],
@@ -35933,7 +35933,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.virtru.email\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.virtru.email&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -36175,23 +36175,23 @@
     "safe_harbor": "stated",
     "scope_in": [
       {
-        "target": "https://marketplace.atlassian.com/apps/1226741/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1226741/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1220302/data-tables-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1220302/data-tables-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222532/prism-syntax-highlighter-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1222532/prism-syntax-highlighter-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221789/youtube-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1221789/youtube-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
@@ -36199,75 +36199,75 @@
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224009/content-mirror-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1224009/content-mirror-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223493/custom-css-code-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1223493/custom-css-code-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221973/content-tools-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1221973/content-tools-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1228296/rapidoc-openapi-swagger-specification-ui-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1228296/rapidoc-openapi-swagger-specification-ui-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222562/flowchart-processes-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1222562/flowchart-processes-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1223533/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1223533/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224537/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1224537/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222737/jsbarcode-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1222737/jsbarcode-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1221832/jsfiddle-for-confluence?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1221832/jsfiddle-for-confluence?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1224394/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1224394/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1229317/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1229317/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview\u0026hosting=datacenter",
+        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview&hosting=datacenter",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview\u0026hosting=server",
+        "target": "https://marketplace.atlassian.com/apps/1222572/mermaid-charts-diagrams-for-confluence?tab=overview&hosting=server",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1226668/dynamic-status-labels-for-confluence?hosting=cloud\u0026tab=overview",
+        "target": "https://marketplace.atlassian.com/apps/1226668/dynamic-status-labels-for-confluence?hosting=cloud&tab=overview",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1227226/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1227226/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1225264/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1225264/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1235463/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1235463/?tab=overview&hosting=cloud",
         "type": "website"
       },
       {
-        "target": "https://marketplace.atlassian.com/apps/1236260/?tab=overview\u0026hosting=cloud",
+        "target": "https://marketplace.atlassian.com/apps/1236260/?tab=overview&hosting=cloud",
         "type": "website"
       }
     ],
@@ -36542,7 +36542,7 @@
         "type": "website"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=org.westpac.bank\u0026feature=search_result",
+        "target": "https://play.google.com/store/apps/details?id=org.westpac.bank&feature=search_result",
         "type": "android"
       },
       {
@@ -36562,7 +36562,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=org.banksa.bank\u0026hl=en-AU",
+        "target": "https://play.google.com/store/apps/details?id=org.banksa.bank&hl=en-AU",
         "type": "android"
       },
       {
@@ -36570,7 +36570,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=org.bom.bank\u0026hl=en-AU",
+        "target": "https://play.google.com/store/apps/details?id=org.bom.bank&hl=en-AU",
         "type": "android"
       },
       {
@@ -36578,7 +36578,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details/BT_Panorama?id=au.com.bt.panorama\u0026hl=en-US",
+        "target": "https://play.google.com/store/apps/details/BT_Panorama?id=au.com.bt.panorama&hl=en-US",
         "type": "android"
       }
     ],
@@ -36650,7 +36650,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.transferwise.android\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.transferwise.android&hl=en_US&gl=US",
         "type": "android"
       },
       {
@@ -36903,7 +36903,7 @@
   {
     "id": "bc-xfinity-home",
     "platform": "bugcrowd",
-    "name": "Xfinity Home \u0026 xFi",
+    "name": "Xfinity Home & xFi",
     "program_url": "https://bugcrowd.com/engagements/xfinity-home",
     "website": null,
     "country_code": "GLOBAL",
@@ -37249,7 +37249,7 @@
         "type": "ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.snapfinger.mobile.zaxbys\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.snapfinger.mobile.zaxbys&hl=en_US",
         "type": "android"
       }
     ],

@@ -12,7 +12,7 @@ import sys
 
 PLATFORMS = {
     "hackerone", "bugcrowd", "intigriti", "yeswehack", "immunefi",
-    "bugbountych", "gobugfree", "whitehub", "bugbase", "redstorm",
+    "bugbountych", "gobugfree", "whitehub", "bugbase", "redstorm", "secuna",
 }
 SAFE_HARBOR = {"stated", "partial", "unknown"}
 COUNTRY_BASIS = {"domain", "platform"}

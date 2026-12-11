@@ -5153,7 +5153,7 @@
   {
     "id": "h1-abercrombie-fitch",
     "platform": "hackerone",
-    "name": "Abercrombie \u0026 Fitch Management Co.",
+    "name": "Abercrombie & Fitch Management Co.",
     "program_url": "https://hackerone.com/abercrombie_fitch",
     "website": "http://abercrombie.com",
     "country_code": "GLOBAL",
@@ -5205,7 +5205,7 @@
   {
     "id": "h1-abercrombie-fitch-bbp",
     "platform": "hackerone",
-    "name": "Abercrombie \u0026 Fitch Bug Bounty",
+    "name": "Abercrombie & Fitch Bug Bounty",
     "program_url": "https://hackerone.com/abercrombie_fitch_bbp",
     "website": "http://abercrombie.com",
     "country_code": "GLOBAL",
@@ -8261,15 +8261,15 @@
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.breeze.lock\u0026hl=en_AU",
+        "target": "https://play.google.com/store/apps/details?id=com.breeze.lock&hl=en_AU",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.breezehotel.staff\u0026hl=en_US",
+        "target": "https://play.google.com/store/apps/details?id=com.breezehotel.staff&hl=en_US",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.isonas.puremobile\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.isonas.puremobile&hl=en_US&gl=US",
         "type": "google_play_app_id"
       },
       {
@@ -8281,7 +8281,7 @@
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.schlageabode.lock\u0026hl=en_NZ",
+        "target": "https://play.google.com/store/apps/details?id=com.schlageabode.lock&hl=en_NZ",
         "type": "google_play_app_id"
       },
       {
@@ -8293,7 +8293,7 @@
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.yudu.kryptonite.na\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.yudu.kryptonite.na&hl=en_US&gl=US",
         "type": "google_play_app_id"
       },
       {
@@ -8886,11 +8886,11 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "Bath\u0026BodyWorks_MENA_ANDROID_com.bbw.mena",
+        "target": "Bath&BodyWorks_MENA_ANDROID_com.bbw.mena",
         "type": "google_play_app_id"
       },
       {
-        "target": "Bath\u0026BodyWorks_MENA_IOS_1541576878",
+        "target": "Bath&BodyWorks_MENA_IOS_1541576878",
         "type": "apple_store_app_id"
       },
       {
@@ -8910,11 +8910,11 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "H\u0026M MENA - Shop Fashion Online_MENA_ANDROID_com.hm.mena",
+        "target": "H&M MENA - Shop Fashion Online_MENA_ANDROID_com.hm.mena",
         "type": "google_play_app_id"
       },
       {
-        "target": "H\u0026M MENA - Shop Fashion Online_MENA_IOS_1445040108",
+        "target": "H&M MENA - Shop Fashion Online_MENA_IOS_1445040108",
         "type": "apple_store_app_id"
       },
       {
@@ -9997,7 +9997,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "API \u0026 SDKs",
+        "target": "API & SDKs",
         "type": "ai_model"
       },
       {
@@ -10017,7 +10017,7 @@
         "type": "other"
       },
       {
-        "target": "Infrastructure \u0026 Internal Apps/Services",
+        "target": "Infrastructure & Internal Apps/Services",
         "type": "other"
       },
       {
@@ -11651,7 +11651,7 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=br.com.controlid.rhid\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=br.com.controlid.rhid&hl=en&gl=US",
         "type": "google_play_app_id"
       },
       {
@@ -11723,7 +11723,7 @@
   {
     "id": "h1-att",
     "platform": "hackerone",
-    "name": "AT\u0026T",
+    "name": "AT&T",
     "program_url": "https://hackerone.com/att",
     "website": "https://www.att.com",
     "country_code": "GLOBAL",
@@ -12205,7 +12205,7 @@
         "type": "other"
       },
       {
-        "target": "WordPress Plugins \u0026 Themes",
+        "target": "WordPress Plugins & Themes",
         "type": "other"
       },
       {
@@ -15698,11 +15698,11 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.booking\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.booking&hl=en",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.booking.hotelmanager\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.booking.hotelmanager&hl=en",
         "type": "google_play_app_id"
       },
       {
@@ -16628,7 +16628,7 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bybit.app\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.bybit.app&hl=en",
         "type": "google_play_app_id"
       },
       {
@@ -29863,7 +29863,7 @@
         "type": "url"
       },
       {
-        "target": "https://api.cbre.com:443/token?grant_type=client_credentials\u0026client_id=consumer_key\u0026client_secret=consumer_secret",
+        "target": "https://api.cbre.com:443/token?grant_type=client_credentials&client_id=consumer_key&client_secret=consumer_secret",
         "type": "url"
       },
       {
@@ -73549,7 +73549,7 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bitoasis\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.bitoasis&hl=en",
         "type": "google_play_app_id"
       },
       {
@@ -73624,7 +73624,7 @@
   {
     "id": "h1-common-codes",
     "platform": "hackerone",
-    "name": "d-you App \u0026 German EUDI Wallet Ecosystem",
+    "name": "d-you App & German EUDI Wallet Ecosystem",
     "program_url": "https://hackerone.com/common_codes",
     "website": "https://eudi-wallet.gov.de/",
     "country_code": "DE",
@@ -86510,7 +86510,7 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.essity.femcare.period.tracker\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.essity.femcare.period.tracker&pli=1",
         "type": "google_play_app_id"
       },
       {
@@ -86526,55 +86526,55 @@
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero\u0026hl=da",
+        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero&hl=da",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero\u0026hl=fi",
+        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero&hl=fi",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero\u0026hl=no",
+        "target": "https://play.google.com/store/apps/details?id=com.nixonnixon.libero&hl=no",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=AR\u0026hl=es_AR",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=AR&hl=es_AR",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=BO\u0026hl=es_BO",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=BO&hl=es_BO",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=CL\u0026hl=es_CL",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=CL&hl=es_CL",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=CO\u0026hl=es_CO",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=CO&hl=es_CO",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=DO\u0026hl=es_DO",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=DO&hl=es_DO",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=EC\u0026hl=es_EC",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=EC&hl=es_EC",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=PE\u0026hl=es_PE",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=PE&hl=es_PE",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=PY\u0026hl=es_PY",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=PY&hl=es_PY",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=US\u0026hl=es_US",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=US&hl=es_US",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nolapp\u0026gl=UY\u0026hl=es_UY",
+        "target": "https://play.google.com/store/apps/details?id=com.nolapp&gl=UY&hl=es_UY",
         "type": "google_play_app_id"
       },
       {
@@ -88278,7 +88278,7 @@
         "type": "source_code"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=exodusmovement.exodus\u0026hl=en_IN",
+        "target": "https://play.google.com/store/apps/details?id=exodusmovement.exodus&hl=en_IN",
         "type": "google_play_app_id"
       },
       {
@@ -135899,7 +135899,7 @@
   {
     "id": "h1-flutteruki",
     "platform": "hackerone",
-    "name": "Flutter UK\u0026I",
+    "name": "Flutter UK&I",
     "program_url": "https://hackerone.com/flutteruki",
     "website": "https://www.flutter.com/our-business/our-divisions",
     "country_code": "GB",
@@ -136055,19 +136055,19 @@
         "type": "wildcard"
       },
       {
-        "target": "https://play.google.com/store/apps/dev?id=5503565801970655430\u0026gl=gb",
+        "target": "https://play.google.com/store/apps/dev?id=5503565801970655430&gl=gb",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/dev?id=8912907283039023448\u0026gl=GB",
+        "target": "https://play.google.com/store/apps/dev?id=8912907283039023448&gl=GB",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/dev?id=9151483005769461618\u0026gl=GB",
+        "target": "https://play.google.com/store/apps/dev?id=9151483005769461618&gl=GB",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/developer?id=Sky+Betting+and+Gaming+Apps\u0026gl=uk",
+        "target": "https://play.google.com/store/apps/developer?id=Sky+Betting+and+Gaming+Apps&gl=uk",
         "type": "google_play_app_id"
       },
       {
@@ -138219,7 +138219,7 @@
         "type": "other"
       },
       {
-        "target": "Cloud \u0026 3rd-Party Services (First-Party Misconfigurations)",
+        "target": "Cloud & 3rd-Party Services (First-Party Misconfigurations)",
         "type": "other"
       },
       {
@@ -138663,7 +138663,7 @@
         "type": "downloadable_executables"
       },
       {
-        "target": "HCL Digital Experience (Portal \u0026 Content Manager)",
+        "target": "HCL Digital Experience (Portal & Content Manager)",
         "type": "downloadable_executables"
       },
       {
@@ -138739,7 +138739,7 @@
         "type": "downloadable_executables"
       },
       {
-        "target": "HCL Tech - HCLT-EIS-Project Initiation \u0026 Budgeting",
+        "target": "HCL Tech - HCLT-EIS-Project Initiation & Budgeting",
         "type": "downloadable_executables"
       },
       {
@@ -141721,7 +141721,7 @@
         "type": "other"
       },
       {
-        "target": "IBM Tokens \u0026 Secrets",
+        "target": "IBM Tokens & Secrets",
         "type": "other"
       },
       {
@@ -142638,7 +142638,7 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "Android \u0026 iOS App for Instacart Shoppers",
+        "target": "Android & iOS App for Instacart Shoppers",
         "type": "other"
       },
       {
@@ -142815,7 +142815,7 @@
   {
     "id": "h1-interco-vdp",
     "platform": "hackerone",
-    "name": "Inter \u0026 Co. VDP",
+    "name": "Inter & Co. VDP",
     "program_url": "https://hackerone.com/interco_vdp",
     "website": "https://inter.co",
     "country_code": "BR",
@@ -158890,7 +158890,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "Community Management \u0026 Communications",
+        "target": "Community Management & Communications",
         "type": "other"
       },
       {
@@ -160097,7 +160097,7 @@
         "type": "downloadable_executables"
       },
       {
-        "target": "Logitech Mice \u0026 Keyboards",
+        "target": "Logitech Mice & Keyboards",
         "type": "hardware"
       },
       {
@@ -163891,7 +163891,7 @@
   {
     "id": "h1-msd",
     "platform": "hackerone",
-    "name": "Merck \u0026 Co., Inc., Rahway, NJ, USA",
+    "name": "Merck & Co., Inc., Rahway, NJ, USA",
     "program_url": "https://hackerone.com/msd",
     "website": null,
     "country_code": "GLOBAL",
@@ -163911,7 +163911,7 @@
         "type": "url"
       },
       {
-        "target": "All other applications (web sites, web applications, web services, and mobile applications) owned by Merck \u0026 Co., Inc., Rahway, NJ, USA",
+        "target": "All other applications (web sites, web applications, web services, and mobile applications) owned by Merck & Co., Inc., Rahway, NJ, USA",
         "type": "other"
       }
     ],
@@ -163923,7 +163923,7 @@
   {
     "id": "h1-mtb",
     "platform": "hackerone",
-    "name": "M\u0026T Bank Vulnerability Disclosure",
+    "name": "M&T Bank Vulnerability Disclosure",
     "program_url": "https://hackerone.com/mtb",
     "website": "http://mtb.com",
     "country_code": "GLOBAL",
@@ -164540,7 +164540,7 @@
         "type": "url"
       },
       {
-        "target": "https://5254877.app.netsuite.com/app/login/secure/enterpriselogin.nl?c=5254877\u0026redirect=%2fapp%2fcenter%2fcard.nl%3fsc%3d-29%26whence%3d\u0026whence=",
+        "target": "https://5254877.app.netsuite.com/app/login/secure/enterpriselogin.nl?c=5254877&redirect=%2fapp%2fcenter%2fcard.nl%3fsc%3d-29%26whence%3d&whence=",
         "type": "url"
       },
       {
@@ -169907,7 +169907,7 @@
         "type": "other"
       },
       {
-        "target": "iVUE CC\u0026B",
+        "target": "iVUE CC&B",
         "type": "other"
       },
       {
@@ -169919,7 +169919,7 @@
         "type": "other"
       },
       {
-        "target": "iVUE E\u0026O",
+        "target": "iVUE E&O",
         "type": "other"
       },
       {
@@ -173526,15 +173526,15 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.phonepe.app\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.phonepe.app&pcampaignid=web_share",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.phonepe.app.business\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.phonepe.app.business&pcampaignid=web_share",
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.phonepe.stockbroking\u0026pcampaignid=web_share",
+        "target": "https://play.google.com/store/apps/details?id=com.phonepe.stockbroking&pcampaignid=web_share",
         "type": "google_play_app_id"
       },
       {
@@ -175917,7 +175917,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "Android \u0026 iOS App for REI Customers",
+        "target": "Android & iOS App for REI Customers",
         "type": "other"
       },
       {
@@ -176042,7 +176042,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "Android \u0026 iOS App for REI Customers",
+        "target": "Android & iOS App for REI Customers",
         "type": "other"
       },
       {
@@ -176573,7 +176573,7 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.ectosense.nightowl\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.ectosense.nightowl&hl=en&gl=US",
         "type": "google_play_app_id"
       },
       {
@@ -178586,7 +178586,7 @@
         "type": "hardware"
       },
       {
-        "target": "Airlink XR/RX (\u003e=AOS 6.1) ",
+        "target": "Airlink XR/RX (>=AOS 6.1) ",
         "type": "hardware"
       },
       {
@@ -179011,7 +179011,7 @@
         "type": "apple_store_app_id"
       },
       {
-        "target": "Snapfish: Photos Cards \u0026 Books / com.hp.Snapfish",
+        "target": "Snapfish: Photos Cards & Books / com.hp.Snapfish",
         "type": "apple_store_app_id"
       },
       {
@@ -179509,7 +179509,7 @@
         "type": "google_play_app_id"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.sixgroup.id\u0026hl=en_US\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.sixgroup.id&hl=en_US&pli=1",
         "type": "google_play_app_id"
       },
       {
@@ -179575,7 +179575,7 @@
         "type": "url"
       },
       {
-        "target": "https://play.google.com/store/search?q=Schweizer+Finanzmuseum\u0026c=apps",
+        "target": "https://play.google.com/store/search?q=Schweizer+Finanzmuseum&c=apps",
         "type": "google_play_app_id"
       },
       {
@@ -182215,7 +182215,7 @@
         "type": "other"
       },
       {
-        "target": "Domain, Subdomain \u0026 Zone Takeovers",
+        "target": "Domain, Subdomain & Zone Takeovers",
         "type": "other"
       },
       {
@@ -182223,7 +182223,7 @@
         "type": "other"
       },
       {
-        "target": "Leaked \u0026 Default Credentials",
+        "target": "Leaked & Default Credentials",
         "type": "other"
       },
       {
@@ -183852,7 +183852,7 @@
         "type": "wildcard"
       },
       {
-        "target": "\u003clocale\u003e.trip.com",
+        "target": "<locale>.trip.com",
         "type": "other"
       },
       {

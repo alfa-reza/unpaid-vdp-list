@@ -48,34 +48,6 @@
         "type": "web"
       },
       {
-        "target": "[https://zeus.xl.co.id](https://zeus.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://admin.staging.newxlife.xl.co.id/](https://admin.staging.newxlife.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://admin.sit.newxlife.xl.co.id/](https://admin.sit.newxlife.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://vms-staging.xl.co.id/](https://vms-staging.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://vms-sit.xl.co.id/](https://vms-sit.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://www.sit.newxlife.xl.co.id/](https://www.sit.newxlife.xl.co.id/)",
-        "type": "domain"
-      },
-      {
-        "target": "[https://www.staging.newxlife.xl.co.id/](https://www.staging.newxlife.xl.co.id/)",
-        "type": "domain"
-      },
-      {
         "target": "satu.xl.co.id",
         "type": "domain"
       }

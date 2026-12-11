@@ -38,7 +38,7 @@
         "type": "other"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=se.atg.live\u0026hl=en\u0026gl=SE",
+        "target": "https://play.google.com/store/apps/details?id=se.atg.live&hl=en&gl=SE",
         "type": "mobile-application-android"
       }
     ],
@@ -111,7 +111,7 @@
         "type": "api"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.bookbeat.android\u0026hl=en\u0026pli=1",
+        "target": "https://play.google.com/store/apps/details?id=com.bookbeat.android&hl=en&pli=1",
         "type": "mobile-application-android"
       },
       {
@@ -213,11 +213,11 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.comuto\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.comuto&hl=en",
         "type": "mobile-application-android"
       },
       {
-        "target": "https://itunes.apple.com/fr/app/blablacar-trusted-carpooling/id341329033?l=en\u0026mt=8",
+        "target": "https://itunes.apple.com/fr/app/blablacar-trusted-carpooling/id341329033?l=en&mt=8",
         "type": "mobile-application-ios"
       }
     ],
@@ -327,7 +327,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=id.dana\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=id.dana&hl=en",
         "type": "mobile-application-android"
       },
       {
@@ -595,7 +595,7 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.siilo.android\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.siilo.android&hl=en",
         "type": "mobile-application-android"
       }
     ],
@@ -1106,7 +1106,7 @@
   {
     "id": "ywh-harman-international-public-bug-bounty",
     "platform": "yeswehack",
-    "name": "Harman International Lifestyle Products \u0026 Services",
+    "name": "Harman International Lifestyle Products & Services",
     "program_url": "https://yeswehack.com/programs/harman-international-public-bug-bounty",
     "website": null,
     "country_code": "GLOBAL",
@@ -1202,7 +1202,7 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.jbl.oneapp\u0026hl=fr\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.jbl.oneapp&hl=fr&gl=US",
         "type": "mobile-application-android"
       },
       {
@@ -2019,11 +2019,11 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.vuitton.android\u0026hl=fr\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US",
         "type": "mobile-application-android"
       },
       {
-        "target": "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN\u0026source=appshare\u0026subsource=C102099703",
+        "target": "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
         "type": "mobile-application"
       },
       {
@@ -2410,7 +2410,7 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "play.google.com/store/apps/details?id=fr.assurancemaladie.monespacesante\u0026showAllReviews=true (Android)",
+        "target": "play.google.com/store/apps/details?id=fr.assurancemaladie.monespacesante&showAllReviews=true (Android)",
         "type": "mobile-application-android"
       },
       {
@@ -2581,7 +2581,7 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=qa.ooredoo.android\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=qa.ooredoo.android&hl=en&gl=US",
         "type": "mobile-application-android"
       },
       {
@@ -2622,7 +2622,7 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=de.cellular.ottohybrid\u0026hl=de",
+        "target": "https://play.google.com/store/apps/details?id=de.cellular.ottohybrid&hl=de",
         "type": "mobile-application-android"
       },
       {
@@ -3002,7 +3002,7 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.pinelabs.emicatalogue.pinelabs\u0026hl=uz",
+        "target": "https://play.google.com/store/apps/details?id=com.pinelabs.emicatalogue.pinelabs&hl=uz",
         "type": "mobile-application-android"
       },
       {
@@ -3103,7 +3103,7 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.privateinternetaccess.android\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.privateinternetaccess.android&hl=en",
         "type": "mobile-application-android"
       },
       {
@@ -3286,7 +3286,7 @@
         "type": "mobile-application-ios"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.swapcard.apps.android\u0026hl=fr",
+        "target": "https://play.google.com/store/apps/details?id=com.swapcard.apps.android&hl=fr",
         "type": "mobile-application-android"
       },
       {
@@ -3387,7 +3387,7 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.nth.swisspost\u0026hl=de_CH\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.nth.swisspost&hl=de_CH&gl=US",
         "type": "mobile-application-android"
       },
       {
@@ -3509,15 +3509,15 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.teamviewer.market.mobile\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.teamviewer.market.mobile&hl=en&gl=US",
         "type": "mobile-application-android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.quicksupport.market\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.quicksupport.market&hl=en&gl=US",
         "type": "mobile-application-android"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.host.market\u0026hl=en\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=com.teamviewer.host.market&hl=en&gl=US",
         "type": "mobile-application-android"
       },
       {
@@ -3590,11 +3590,11 @@
         "type": "web-application"
       },
       {
-        "target": "https://play.google.com/store/apps/details?id=com.vimlaapp\u0026hl=en",
+        "target": "https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
         "type": "mobile-application-android"
       },
       {
-        "target": "https://apps.apple.com/se/app/vimla/id1233271881  https://play.google.com/store/apps/details?id=com.vimlaapp\u0026hl=en",
+        "target": "https://apps.apple.com/se/app/vimla/id1233271881  https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
         "type": "mobile-application-ios"
       },
       {

@@ -19,6 +19,7 @@ PLATFORM_NAMES = {
     "whitehub": "WhiteHub",
     "bugbase": "Bugbase",
     "redstorm": "RedStorm",
+    "secuna": "Secuna",
 }
 
 

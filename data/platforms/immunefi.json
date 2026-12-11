@@ -16358,7 +16358,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0xfD28f108e95f4D41daAE9dbfFf707D677985998E?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0xfD28f108e95f4D41daAE9dbfFf707D677985998E?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -16410,7 +16410,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0x9fFaCB3dB5cB74BdD4C68af3b7CF203130c699ec?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0x9fFaCB3dB5cB74BdD4C68af3b7CF203130c699ec?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -16570,7 +16570,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0x411dc65548c066Fb0F85bF48A72306D321C783bd?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0x411dc65548c066Fb0F85bF48A72306D321C783bd?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -16834,7 +16834,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0x048C4e07D170eEdEE8772cA76AEE1C4e2D133d5c?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0x048C4e07D170eEdEE8772cA76AEE1C4e2D133d5c?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -16902,7 +16902,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0xc0e62F863bbD9dab9d2F79e4EcC248e60c4fE3FA?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0xc0e62F863bbD9dab9d2F79e4EcC248e60c4fE3FA?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -16958,7 +16958,7 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://seitrace.com/address/0x7b54f3D993d3bcA077946034Ea710F9c07420C72?chain=pacific-1\u0026tab=contract",
+        "target": "https://seitrace.com/address/0x7b54f3D993d3bcA077946034Ea710F9c07420C72?chain=pacific-1&tab=contract",
         "type": "smart_contract"
       },
       {
@@ -18634,7 +18634,7 @@
   {
     "id": "im-silofinance-v2",
     "platform": "immunefi",
-    "name": "Silo Finance (v2 \u0026 v3)",
+    "name": "Silo Finance (v2 & v3)",
     "program_url": "https://immunefi.com/bug-bounty/silofinance-v2/information/",
     "website": "https://www.silo.finance/",
     "country_code": "GLOBAL",
@@ -19812,6 +19812,26 @@
       {
         "target": "https://github.com/sky-ecosystem/pau-administered-agent/blob/5e6b52f45266913a9bc0611d417aef2c7752ab25/src/AdministeredAgentFactory.sol",
         "type": "smart_contract"
+      },
+      {
+        "target": "https://github.com/sky-ecosystem/l2-multicall-spell/blob/dev/src/L2MulticallSpell.sol",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-prime/NFATPrimeFacet.sol",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-halo/NFATHaloFacet.sol",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/swap-asset/SwapAssetFacet.sol",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://github.com/sky-ecosystem/nfat/blob/fa089fe0507fdc2c369562ae0d6ee262fb128a0e/src/NFATFacility.sol",
+        "type": "smart_contract"
       }
     ],
     "scope_out": [],
@@ -20986,18 +21006,6 @@
         "type": "smart_contract"
       },
       {
-        "target": "https://www.oklink.com/xlayer/address/0x0B33b8974eDe2985ac9E41931314337C01543fFE#code",
-        "type": "smart_contract"
-      },
-      {
-        "target": "https://www.oklink.com/xlayer/address/0x039bC8CAe7A5b2B981E5ED98B840C76c7FBacDAc#code",
-        "type": "smart_contract"
-      },
-      {
-        "target": "https://www.oklink.com/xlayer/address/0xaCae58f96C959A792FaeaEc72CA870c2E36B3C80#code",
-        "type": "smart_contract"
-      },
-      {
         "target": "https://www.oklink.com/xlayer/address/0xc8C8930F28622D240fF380bC8b2224119b477249#code",
         "type": "smart_contract"
       },
@@ -21335,6 +21343,18 @@
       },
       {
         "target": "https://www.oklink.com/xlayer/address/0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc#code",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://optimistic.etherscan.io/address/0xf94473Bf6EF648638A7b1eEef354fE440721ef41",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://www.oklink.com/xlayer/address/0x076A35b18C1BD7191c73681Bd3E3F0Ed014C47b4#code",
+        "type": "smart_contract"
+      },
+      {
+        "target": "https://www.oklink.com/xlayer/address/0x112E1284E89E4cA678Bdb13Bc22e33eaB45e194c#code",
         "type": "smart_contract"
       }
     ],
@@ -22357,7 +22377,7 @@
         "type": "websites_and_applications"
       },
       {
-        "target": "https://itunes.apple.com/app/bank-bitcoin-wallet/id1447619907?ls=1\u0026mt=8",
+        "target": "https://itunes.apple.com/app/bank-bitcoin-wallet/id1447619907?ls=1&mt=8",
         "type": "websites_and_applications"
       }
     ],
@@ -22863,34 +22883,6 @@
     "last_synced": "2026-12-11"
   },
   {
-    "id": "im-xterio",
-    "platform": "immunefi",
-    "name": "Xterio",
-    "program_url": "https://immunefi.com/bug-bounty/xterio/information/",
-    "website": null,
-    "country_code": "GLOBAL",
-    "country_basis": "domain",
-    "offers_bounties": true,
-    "reward_min": null,
-    "reward_max": 80000,
-    "reward_currency": "USD",
-    "safe_harbor": "unknown",
-    "scope_in": [
-      {
-        "target": "https://app.xter.io/",
-        "type": "websites_and_applications"
-      },
-      {
-        "target": "https://bscscan.com/address/0x103071Da56e7cD95b415320760D6a0dDC4DA1ca5",
-        "type": "smart_contract"
-      }
-    ],
-    "scope_out": [],
-    "submission_state": "open",
-    "managed": true,
-    "last_synced": "2026-12-11"
-  },
-  {
     "id": "im-yearnfinance",
     "platform": "immunefi",
     "name": "Yearn Finance",
@@ -23245,7 +23237,7 @@
     "safe_harbor": "unknown",
     "scope_in": [
       {
-        "target": "https://play.google.com/store/apps/details?id=io.zerion.android\u0026hl=en_US\u0026gl=US",
+        "target": "https://play.google.com/store/apps/details?id=io.zerion.android&hl=en_US&gl=US",
         "type": "websites_and_applications"
       },
       {
