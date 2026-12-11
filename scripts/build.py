@@ -647,6 +647,8 @@ def main() -> None:
 
     build_directory(root, programs, countries, dnt)
     build_readmes(root, programs, countries, dnt)
+    from build_platforms import build_platforms
+    build_platforms(root)
 
     print(f"Built {len(countries)*2} country/global listings + do-not-test tables + READMEs for {len(programs)} programs.")
 

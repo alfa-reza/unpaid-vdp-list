@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "bb-airmeet",
+    "platform": "bugbase",
+    "name": "Airmeet",
+    "program_url": "https://bugbase.ai/programs/airmeet",
+    "website": "https://www.airmeet.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://www.airmeet.com/",
+        "type": "web"
+      },
+      {
+        "target": "eu.airmeet.com",
+        "type": "web"
+      },
+      {
+        "target": "us.airmeet.com",
+        "type": "web"
+      },
+      {
+        "target": "turn01.airmeet.com",
+        "type": "web"
+      },
+      {
+        "target": "airmeet.com",
+        "type": "web"
+      },
+      {
+        "target": "www.airmeet.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-axionray",
+    "platform": "bugbase",
+    "name": "Axion Ray VDP",
+    "program_url": "https://bugbase.ai/programs/axionray",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "axionray.com",
+        "type": "web"
+      },
+      {
+        "target": "www.axionray.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-boat-lifestyle",
+    "platform": "bugbase",
+    "name": "boAt Lifestyle",
+    "program_url": "https://bugbase.ai/programs/boat-lifestyle",
+    "website": "https://support.boat-lifestyle.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://support.boat-lifestyle.com/",
+        "type": "web"
+      },
+      {
+        "target": "https://wearable.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://auth.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://app.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "support.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "wearable.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "auth.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "app.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "boat-lifestyle.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [
+      {
+        "target": "https://dtc.boat-lifestyle.com/track",
+        "type": "web"
+      },
+      {
+        "target": "https://testauth.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://testserial.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://community.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "http://clevertap.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://serial.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "https://www.boat-lifestyle.com/",
+        "type": "web"
+      },
+      {
+        "target": "dtc.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "testauth.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "testserial.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "community.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "clevertap.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "serial.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "www.boat-lifestyle.com",
+        "type": "web"
+      },
+      {
+        "target": "gmail.com",
+        "type": "web"
+      },
+      {
+        "target": "40gmail.com",
+        "type": "web"
+      },
+      {
+        "target": "mr.jtx",
+        "type": "web"
+      },
+      {
+        "target": "t4.ftcdn.net",
+        "type": "web"
+      },
+      {
+        "target": "yaman.redteam",
+        "type": "web"
+      },
+      {
+        "target": "chirag.prajapati",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-bugbase",
+    "platform": "bugbase",
+    "name": "BugBase",
+    "program_url": "https://bugbase.ai/programs/bugbase",
+    "website": "https://bugbase.in",
+    "country_code": "IN",
+    "country_basis": "domain",
+    "offers_bounties": true,
+    "reward_min": 100,
+    "reward_max": 500,
+    "reward_currency": "USD",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://bugbase.in/contact-us",
+        "type": "web"
+      },
+      {
+        "target": "https://bugbase.in",
+        "type": "web"
+      },
+      {
+        "target": "www.creare.co.uk",
+        "type": "web"
+      },
+      {
+        "target": "bugbase.in",
+        "type": "web"
+      },
+      {
+        "target": "testing.bugbase.in",
+        "type": "web"
+      },
+      {
+        "target": "t4.ftcdn.net",
+        "type": "web"
+      },
+      {
+        "target": "2058340694.jfif",
+        "type": "web"
+      },
+      {
+        "target": "logo2.jpg.php",
+        "type": "web"
+      },
+      {
+        "target": "29.jfif",
+        "type": "web"
+      },
+      {
+        "target": "malacious-url.com",
+        "type": "web"
+      },
+      {
+        "target": "screenshot1.png.html",
+        "type": "web"
+      },
+      {
+        "target": "php.png.php",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-cloud-software-group",
+    "platform": "bugbase",
+    "name": "Cloud Software Group",
+    "program_url": "https://bugbase.ai/programs/cloud-software-group",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": 100,
+    "reward_max": 10000,
+    "reward_currency": "USD",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "cloud.com",
+        "type": "web"
+      },
+      {
+        "target": "citrixworkspacesapi.net",
+        "type": "web"
+      },
+      {
+        "target": "www.cloud.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-dekcoai",
+    "platform": "bugbase",
+    "name": "dekco.ai",
+    "program_url": "https://bugbase.ai/programs/dekcoai",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "dekco.ai",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-fourcore",
+    "platform": "bugbase",
+    "name": "FourCore VDP",
+    "program_url": "https://bugbase.ai/programs/fourcore",
+    "website": "https://fourcore.io",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://fourcore.io",
+        "type": "web"
+      },
+      {
+        "target": "fourcore.io",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-groww",
+    "platform": "bugbase",
+    "name": "Groww BugBounty",
+    "program_url": "https://bugbase.ai/programs/groww",
+    "website": "https://docs.google.com",
+    "country_code": "IN",
+    "country_basis": "domain",
+    "offers_bounties": true,
+    "reward_min": 250,
+    "reward_max": 3000,
+    "reward_currency": "USD",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "groww.in",
+        "type": "web"
+      }
+    ],
+    "scope_out": [
+      {
+        "target": "https://docs.google.com/forms/d/e/1FAIpQLSep68beRVK8Ao0dU6VMjqOPXoo5J-iEByrUvR7WjV4oQ7lAqg/viewform",
+        "type": "web"
+      },
+      {
+        "target": "https://groww.in",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/SherlockSecure",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/sachin-kalkumbe-462824201",
+        "type": "web"
+      },
+      {
+        "target": "https://linkedin.com/in/winoffrg",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/nikunj-chandak-486367203/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/mehboob-shaikh-7791a3169",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/pawan-rawat-00111819b",
+        "type": "web"
+      },
+      {
+        "target": "https://in.linkedin.com/in/shubhamna",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/suvendu-dash/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/bhargab-kaushik-980565162",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/sachinkumardhaka/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/mridulvohra",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/0xd3vil/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/love-yadav-5159611a3/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/manthan-mahale-991006200/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/fazalur-rahman-43637b1b3/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/ruturajsharbidre/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/niraj1mahajan/",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/nil0x42",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/meet-narkhede-1440a0221/",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/devendrahyalij",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/lohigowda_in",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/riphunte4",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/amanmahendra_",
+        "type": "web"
+      },
+      {
+        "target": "http://twitter.com/bugraeskici",
+        "type": "web"
+      },
+      {
+        "target": "https://www.facebook.com/g0nzxph",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/manavbankatwala",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/ishan--vyas/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/anto-denvo-209b96147",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/mohd-danish-abid-2083401b3",
+        "type": "web"
+      },
+      {
+        "target": "https://twitter.com/tinurock007",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/shreyansh-sancheti-2b012a169/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.twitter.com/naman_1910",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/rohit-sonii/",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/smit-patel-8b1614136",
+        "type": "web"
+      },
+      {
+        "target": "https://www.linkedin.com/in/jebarson-immanuel",
+        "type": "web"
+      },
+      {
+        "target": "growwerp.groww.in",
+        "type": "web"
+      },
+      {
+        "target": "tech.groww.in",
+        "type": "web"
+      },
+      {
+        "target": "digest.groww.in",
+        "type": "web"
+      },
+      {
+        "target": "smallcases.groww.in",
+        "type": "web"
+      },
+      {
+        "target": "smallcases-release.groww.in",
+        "type": "web"
+      },
+      {
+        "target": "mfastra.in",
+        "type": "web"
+      },
+      {
+        "target": "docs.google.com",
+        "type": "web"
+      },
+      {
+        "target": "growwmf.in",
+        "type": "web"
+      },
+      {
+        "target": "bvak.kot",
+        "type": "web"
+      },
+      {
+        "target": "jebars0n.ix",
+        "type": "web"
+      },
+      {
+        "target": "deepak.techie",
+        "type": "web"
+      },
+      {
+        "target": "yaman.redteam",
+        "type": "web"
+      },
+      {
+        "target": "www.linkedin.com",
+        "type": "web"
+      },
+      {
+        "target": "linkedin.com",
+        "type": "web"
+      },
+      {
+        "target": "in.linkedin.com",
+        "type": "web"
+      },
+      {
+        "target": "twitter.com",
+        "type": "web"
+      },
+      {
+        "target": "www.facebook.com",
+        "type": "web"
+      },
+      {
+        "target": "mohd.danish",
+        "type": "web"
+      },
+      {
+        "target": "www.twitter.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-happynumbers",
+    "platform": "bugbase",
+    "name": "Happy Numbers",
+    "program_url": "https://bugbase.ai/programs/happynumbers",
+    "website": "https://happynumbers.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://happynumbers.com",
+        "type": "web"
+      },
+      {
+        "target": "happynumbers.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-moreficent-bug-bounty",
+    "platform": "bugbase",
+    "name": "Moreficent Bug Bounty",
+    "program_url": "https://bugbase.ai/programs/moreficent_bug_bounty",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-needl-ai",
+    "platform": "bugbase",
+    "name": "Needl.Ai",
+    "program_url": "https://bugbase.ai/programs/needl.ai",
+    "website": "https://needl.ai",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://needl.ai",
+        "type": "web"
+      },
+      {
+        "target": "needl.ai",
+        "type": "web"
+      },
+      {
+        "target": "idatagenie.com",
+        "type": "web"
+      },
+      {
+        "target": "app.needl.ai",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-olx",
+    "platform": "bugbase",
+    "name": "OLX India",
+    "program_url": "https://bugbase.ai/programs/olx",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "domain",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "cashmycar.olx.in",
+        "type": "web"
+      },
+      {
+        "target": "olxautos.in",
+        "type": "web"
+      },
+      {
+        "target": "www.olx.in",
+        "type": "web"
+      },
+      {
+        "target": "php.png.php",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-razorpay-bugbounty",
+    "platform": "bugbase",
+    "name": "Razorpay BugBounty",
+    "program_url": "https://bugbase.ai/programs/razorpay-bugbounty",
+    "website": "https://razorpay.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": 200,
+    "reward_max": 3000,
+    "reward_currency": "USD",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "teambugbase.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [
+      {
+        "target": "https://razorpay.com/docs/payments/dashboard/my-account/manage-team/",
+        "type": "web"
+      },
+      {
+        "target": "https://razorpay.com/",
+        "type": "web"
+      },
+      {
+        "target": "dashboard.razorpay.com",
+        "type": "web"
+      },
+      {
+        "target": "razorpay.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-shelfmerch",
+    "platform": "bugbase",
+    "name": "Shelfmerch VDP",
+    "program_url": "https://bugbase.ai/programs/shelfmerch",
+    "website": null,
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "shelfmerch.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-silvertouch-vdp",
+    "platform": "bugbase",
+    "name": "SilverTouch-VDP",
+    "program_url": "https://bugbase.ai/programs/silvertouch-vdp",
+    "website": "https://hrms.silvertouch.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://hrms.silvertouch.com/",
+        "type": "web"
+      },
+      {
+        "target": "hrms.silvertouch.com",
+        "type": "web"
+      },
+      {
+        "target": "dot.net",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-socialveins-bug-bounty",
+    "platform": "bugbase",
+    "name": "Socialveins Bug Bounty",
+    "program_url": "https://bugbase.ai/programs/socialveins-bug-bounty",
+    "website": "https://app.socialveins.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://app.socialveins.com",
+        "type": "web"
+      },
+      {
+        "target": "https://api.sociaveins.com",
+        "type": "web"
+      },
+      {
+        "target": "app.socialveins.com",
+        "type": "web"
+      },
+      {
+        "target": "api.sociaveins.com",
+        "type": "web"
+      }
+    ],
+    "scope_out": [
+      {
+        "target": "socialveins.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-subspace",
+    "platform": "bugbase",
+    "name": "Subspace Money",
+    "program_url": "https://bugbase.ai/programs/subspace",
+    "website": "https://subspace.money",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://subspace.money",
+        "type": "web"
+      },
+      {
+        "target": "policy.thank",
+        "type": "web"
+      },
+      {
+        "target": "subspace.money",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-tatamotors",
+    "platform": "bugbase",
+    "name": "Tata Motors",
+    "program_url": "https://bugbase.ai/programs/tatamotors",
+    "website": "https://tatamotors.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://tatamotors.com",
+        "type": "web"
+      },
+      {
+        "target": "tatamotors.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-thinkfuturetechnologies",
+    "platform": "bugbase",
+    "name": "Think Future Technology VDP",
+    "program_url": "https://bugbase.ai/programs/thinkfuturetechnologies",
+    "website": "https://www.tftus.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://www.tftus.com/",
+        "type": "web"
+      },
+      {
+        "target": "tftus.com",
+        "type": "web"
+      },
+      {
+        "target": "www.tftus.com",
+        "type": "web"
+      },
+      {
+        "target": "t4.ftcdn.net",
+        "type": "web"
+      },
+      {
+        "target": "yunis.zeynalov",
+        "type": "web"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "bb-vibinex",
+    "platform": "bugbase",
+    "name": "Vibinex",
+    "program_url": "https://bugbase.ai/programs/vibinex",
+    "website": "https://vibinex.com",
+    "country_code": "IN",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [
+      {
+        "target": "https://vibinex.com/",
+        "type": "web"
+      },
+      {
+        "target": "vibinex.com",
+        "type": "web"
+      }
+    ],
+    "submission_state": "open",
+    "managed": false,
+    "last_synced": "2026-12-11"
+  }
+]

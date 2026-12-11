@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "gbf-abacus-abacus-research",
+    "platform": "gobugfree",
+    "name": "Abacus Research",
+    "program_url": "https://app.gobugfree.com/public/engagements/abacus/abacus-research",
+    "website": "https://downloads.abacus.ch",
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 5000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://downloads.abacus.ch/downloads/abaclient",
+        "type": "web"
+      },
+      {
+        "target": "https://bug-bounty1-1.shop.abanet.io/",
+        "type": "web"
+      },
+      {
+        "target": "Abacus",
+        "type": "other"
+      },
+      {
+        "target": "Abacus",
+        "type": "other"
+      },
+      {
+        "target": "https://bug-bounty1-1.shop.abanet.io/",
+        "type": "web"
+      },
+      {
+        "target": "https://bug-bounty1-1.shop.abanet.io:443",
+        "type": "web"
+      },
+      {
+        "target": "Mandant",
+        "type": "other"
+      },
+      {
+        "target": "are supported and may be entry points for injection",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "C",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Attack chains that rely on the fact that a user connects to attacker",
+        "type": "other"
+      },
+      {
+        "target": "Everything that is not mentioned under https",
+        "type": "other"
+      },
+      {
+        "target": "Source code is available at https",
+        "type": "other"
+      },
+      {
+        "target": "We dont need a full one",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-aequivalent-aequivalent-vdp-eqht2f0ueamoia",
+    "platform": "gobugfree",
+    "name": "Aequivalent (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-bcn-bcn-vdp",
+    "platform": "gobugfree",
+    "name": "Banque Cantonale Neuchâtel (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/bcn/bcn-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-bdo-bdo",
+    "platform": "gobugfree",
+    "name": "BDO Switzerland",
+    "program_url": "https://app.gobugfree.com/public/engagements/bdo/bdo",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 3000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-calenso-calenso-vdp",
+    "platform": "gobugfree",
+    "name": "Calenso (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/calenso/calenso-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-cyberunity-ag-cyberunity-vdp",
+    "platform": "gobugfree",
+    "name": "Cyberunity (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-fhnw-org-fhnw-vdp",
+    "platform": "gobugfree",
+    "name": "Fachhochschule Nordwestschweiz (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-fidentity-org-fidentity",
+    "platform": "gobugfree",
+    "name": "fidentity",
+    "program_url": "https://app.gobugfree.com/public/engagements/fidentity-org/fidentity",
+    "website": "https://demo.fidentity.ch",
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 2500,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https://demo.fidentity.ch/docs",
+        "type": "web"
+      },
+      {
+        "target": "Get Token with POST https",
+        "type": "other"
+      },
+      {
+        "target": "Create Process with POST https",
+        "type": "other"
+      },
+      {
+        "target": "API key",
+        "type": "other"
+      },
+      {
+        "target": "The API key is provided only so you can create processes and test the resulting end",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-fortit-org-fortcontrol-vdp",
+    "platform": "gobugfree",
+    "name": "fortControl (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-gobugfree-org-bbh",
+    "platform": "gobugfree",
+    "name": "GObugfree",
+    "program_url": "https://app.gobugfree.com/public/engagements/gobugfree-org/bbh",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 3000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Website",
+        "type": "other"
+      },
+      {
+        "target": "IAM",
+        "type": "other"
+      },
+      {
+        "target": "CMS",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-gobugfree-org-gobugfree-vdp",
+    "platform": "gobugfree",
+    "name": "GObugfree (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-health-info-net-health-info-net-vdp",
+    "platform": "gobugfree",
+    "name": "Health Info Net (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/health-info-net/health-info-net-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-hypotheke-hypotheke-ch-vdp",
+    "platform": "gobugfree",
+    "name": "Hypotheke.ch (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-llb-llb-vdp",
+    "platform": "gobugfree",
+    "name": "Liechtensteinische Landesbank AG - Vulnerability Disclosure Program",
+    "program_url": "https://app.gobugfree.com/public/engagements/llb/llb-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-llv-llv-pub",
+    "platform": "gobugfree",
+    "name": "Liechtenstein National Administration (LLV) - Public",
+    "program_url": "https://app.gobugfree.com/public/engagements/llv/llv-pub",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 10000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Recently disclosed 0",
+        "type": "other"
+      },
+      {
+        "target": "X",
+        "type": "other"
+      },
+      {
+        "target": "Server",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-llv-llv-vdp",
+    "platform": "gobugfree",
+    "name": "Liechtenstein National Administration (LLV) - VDP",
+    "program_url": "https://app.gobugfree.com/public/engagements/llv/llv-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Recently disclosed 0",
+        "type": "other"
+      },
+      {
+        "target": "X",
+        "type": "other"
+      },
+      {
+        "target": "Server",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-netplus-ch-sa-org-netplus",
+    "platform": "gobugfree",
+    "name": "netplus.ch SA",
+    "program_url": "https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 6000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Higher",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-placeb-ag-org-placeb-vdp",
+    "platform": "gobugfree",
+    "name": "placeB (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "open",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "open",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "vdp",
+        "type": "other"
+      },
+      {
+        "target": "User",
+        "type": "other"
+      },
+      {
+        "target": "Important",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-raiffeisen-org-raiffeisen-vdp",
+    "platform": "gobugfree",
+    "name": "Raiffeisen (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/raiffeisen-org/raiffeisen-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-raisenow-raise-now-vdp-agardpstze8uiq",
+    "platform": "gobugfree",
+    "name": "RaiseNow (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "https",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "to the User",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-rieter-rieter-vdp",
+    "platform": "gobugfree",
+    "name": "Rieter (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/rieter/rieter-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "graf",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-swissb-org-swissb",
+    "platform": "gobugfree",
+    "name": "Swiss Bankers",
+    "program_url": "https://app.gobugfree.com/public/engagements/swissb-org/swissb",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 7500,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-synedra-synedra-vdp",
+    "platform": "gobugfree",
+    "name": "synedra (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/synedra/synedra-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-threema-org-threema",
+    "platform": "gobugfree",
+    "name": "Threema",
+    "program_url": "https://app.gobugfree.com/public/engagements/threema-org/threema",
+    "website": "https://github.com",
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": true,
+    "reward_min": null,
+    "reward_max": 10000,
+    "reward_currency": "CHF",
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Billing",
+        "type": "other"
+      },
+      {
+        "target": "https://github.com/threema-ch/threema-desktop",
+        "type": "web"
+      },
+      {
+        "target": "g",
+        "type": "other"
+      },
+      {
+        "target": "mediator",
+        "type": "other"
+      },
+      {
+        "target": "Multi",
+        "type": "other"
+      },
+      {
+        "target": "rendezvous",
+        "type": "other"
+      },
+      {
+        "target": "Multi",
+        "type": "other"
+      },
+      {
+        "target": "safe",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Recently disclosed 0",
+        "type": "other"
+      },
+      {
+        "target": "Low",
+        "type": "other"
+      },
+      {
+        "target": "Medium",
+        "type": "other"
+      },
+      {
+        "target": "High",
+        "type": "other"
+      },
+      {
+        "target": "Critical",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-threema-org-threema-vdp-kmszpichxhd9",
+    "platform": "gobugfree",
+    "name": "Threema (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-thurgauer-kantonalbank-thurgauer-kantonalbank-vdp",
+    "platform": "gobugfree",
+    "name": "Thurgauer Kantonalbank VDP",
+    "program_url": "https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-univote-univote-vdp",
+    "platform": "gobugfree",
+    "name": "univote (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/univote/univote-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  },
+  {
+    "id": "gbf-ylah-ylah-vdp",
+    "platform": "gobugfree",
+    "name": "ylah (Vulnerability Disclosure Program)",
+    "program_url": "https://app.gobugfree.com/public/engagements/ylah/ylah-vdp",
+    "website": null,
+    "country_code": "CH",
+    "country_basis": "platform",
+    "offers_bounties": false,
+    "reward_min": null,
+    "reward_max": null,
+    "reward_currency": null,
+    "safe_harbor": "unknown",
+    "scope_in": [
+      {
+        "target": "If a vulnerability provides unintended access to data",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      },
+      {
+        "target": "Non",
+        "type": "other"
+      },
+      {
+        "target": "Self",
+        "type": "other"
+      },
+      {
+        "target": "Denial",
+        "type": "other"
+      }
+    ],
+    "scope_out": [],
+    "submission_state": "open",
+    "managed": true,
+    "last_synced": "2026-12-11"
+  }
+]
