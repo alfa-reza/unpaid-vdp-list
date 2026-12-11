@@ -411,43 +411,6 @@
     "program_type": "passive"
   },
   {
-    "id": "my-ocbc-bank-malaysia-vulnerability-disclosure-policy",
-    "name": "OCBC Bank (Malaysia) Vulnerability Disclosure Policy",
-    "category": "company",
-    "official_url": "https://www.ocbc.com.my/group/vdp",
-    "policy_url": "https://www.ocbc.com.my/group/vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
-    "domains": [
-      "ocbc.com.my"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
-    "recognition": [
-      "none"
-    ],
-    "restriction": null,
-    "notes": {
-      "en": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
-      "id": "Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan."
-    },
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
-    "source": "vdp-atlas",
-    "program_type": "active"
-  },
-  {
     "id": "my-pahang-csirt",
     "name": "CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)",
     "country_code": "MY",
@@ -596,6 +559,41 @@
     "notes": {
       "en": "Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.",
       "id": "CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "my-tvh-responsible-disclosure",
+    "name": "TVH Malaysia Responsible Disclosure",
+    "country_code": "MY",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "policy_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition.",
+      "id": "TVH Malaysia menerbitkan kebijakan responsible disclosure publik yang meminta peneliti mengirim temuan langsung melalui email, berjanji tidak menempuh tindakan hukum bila aturan dipatuhi, dan menawarkan pengakuan di Hall of Fame."
     }
   },
   {

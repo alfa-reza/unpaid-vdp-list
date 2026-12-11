@@ -340,88 +340,6 @@
     }
   },
   {
-    "id": "sg-nus-bug-bounty-challenge",
-    "name": "NUS Bug Bounty Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "policy_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nusit.nus.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "up to S$3,000 (2026 edition via YesWeHack)",
-      "id": "hingga S$3.000 (edisi 2026 via YesWeHack)"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Periodic staff and student bug bounty challenge managed via HackerOne.",
-      "id": "Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne."
-    }
-  },
-  {
-    "id": "sg-ocbc-vulnerability-disclosure-policy",
-    "name": "OCBC Vulnerability Disclosure Policy",
-    "category": "company",
-    "official_url": "https://www.ocbc.com/group/vdp.page",
-    "policy_url": "https://www.ocbc.com/group/vdp.page",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
-    "domains": [
-      "ocbc.com"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
-    "recognition": [
-      "none"
-    ],
-    "restriction": null,
-    "notes": {
-      "en": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
-      "id": "Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri."
-    },
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
-    "source": "vdp-atlas",
-    "program_type": "active"
-  },
-  {
     "id": "sg-payboy",
     "name": "Payboy",
     "country_code": "SG",
@@ -534,51 +452,6 @@
     }
   },
   {
-    "id": "sg-smu-interuni-hacking-challenge",
-    "name": "SMU InterUni Hacking Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "policy_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "computing.smu.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "challenge prizes (per edition)",
-      "id": "hadiah kompetisi per edisi"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Inter-university hacking challenge jointly organized with NUS via HackerOne.",
-      "id": "Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne."
-    }
-  },
-  {
     "id": "sg-trust-bank-vulnerability-disclosure-policy",
     "name": "Trust Bank Vulnerability Disclosure Policy",
     "category": "company",
@@ -605,43 +478,6 @@
     "notes": {
       "en": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
       "id": "VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan."
-    },
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
-    "source": "vdp-atlas",
-    "program_type": "passive"
-  },
-  {
-    "id": "sg-uob-vulnerability-disclosure-programme",
-    "name": "UOB Vulnerability Disclosure Programme",
-    "category": "company",
-    "official_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
-    "policy_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
-    "domains": [
-      "uob.com.sg"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
-    "recognition": [
-      "none"
-    ],
-    "restriction": null,
-    "notes": {
-      "en": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
-      "id": "VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri."
     },
     "featured_beginner": false,
     "country_code": "SG",
