@@ -8,7 +8,7 @@
     "required": ["id", "platform", "name", "program_url", "website", "country_code", "country_basis", "offers_bounties", "reward_min", "reward_max", "reward_currency", "safe_harbor", "scope_in", "scope_out", "submission_state", "managed", "last_synced"],
     "properties": {
       "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
-      "platform": {"type": "string", "enum": ["hackerone", "bugcrowd", "intigriti", "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub", "bugbase"]},
+      "platform": {"type": "string", "enum": ["hackerone", "bugcrowd", "intigriti", "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub", "bugbase", "redstorm"]},
       "name": {"type": "string", "minLength": 1},
       "program_url": {"type": "string", "pattern": "^https?://"},
       "website": {"type": ["string", "null"]},

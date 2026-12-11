@@ -18,6 +18,7 @@ PLATFORM_NAMES = {
     "gobugfree": "GoBugFree",
     "whitehub": "WhiteHub",
     "bugbase": "Bugbase",
+    "redstorm": "RedStorm",
 }
 
 
