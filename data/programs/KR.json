@@ -42,6 +42,51 @@
     }
   },
   {
+    "id": "kr-lg-uplus-bug-bounty",
+    "name": "LG U+ Bug Bounty",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://bugbounty.lguplus.com/",
+    "policy_url": "https://bugbounty.lguplus.com/",
+    "contact_url": "https://knvd.krcert.or.kr/dashboard",
+    "contact_email": "bugbounty@lguplus.co.kr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lguplus.com"
+    ],
+    "channels": [
+      "portal",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Monetary bounties are paid quarterly; amounts are set by LG U+'s internal evaluation criteria and are not published.",
+      "id": "Hadiah uang dibayarkan setiap kuartal; besaran ditetapkan menurut kriteria penilaian internal LG U+ dan tidak dipublikasikan."
+    },
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.",
+      "id": "Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation).",
+      "id": "Kebijakan bug bounty yang diterbitkan sendiri di domain resmi LG U+. Laporan diterima melalui portal kerentanan KISA (publik) atau HackerOne (undangan privat)."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "kr-naver-bug-bounty",
     "name": "NAVER Bug Bounty",
     "country_code": "KR",

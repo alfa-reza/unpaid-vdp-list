@@ -340,6 +340,43 @@
     }
   },
   {
+    "id": "sg-ocbc-vulnerability-disclosure-policy",
+    "name": "OCBC Vulnerability Disclosure Policy",
+    "category": "company",
+    "official_url": "https://www.ocbc.com/group/vdp.page",
+    "policy_url": "https://www.ocbc.com/group/vdp.page",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "ocbc.com"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
+      "id": "Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "active"
+  },
+  {
     "id": "sg-payboy",
     "name": "Payboy",
     "country_code": "SG",
@@ -478,6 +515,43 @@
     "notes": {
       "en": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
       "id": "VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
+    "id": "sg-uob-vulnerability-disclosure-programme",
+    "name": "UOB Vulnerability Disclosure Programme",
+    "category": "company",
+    "official_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "policy_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "uob.com.sg"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
+      "id": "VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri."
     },
     "featured_beginner": false,
     "country_code": "SG",

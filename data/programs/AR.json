@@ -638,6 +638,44 @@
     }
   },
   {
+    "id": "ar-renova",
+    "name": "RENOVA SA (Grupo Viterra)",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://renova.com.ar/",
+    "policy_url": "https://renova.com.ar/assets/files/document-es.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "renova.com.ar"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Nos comprometemos a no iniciar acciones legales si al momento de reportar las posibles vulnerabilidades se siguen estrictamente los lineamientos aquí expuestos, siempre en cumplimiento de la normativa aplicable.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.",
+      "id": "RENOVA SA menerbitkan dokumen pengungkapan bertanggung jawab miliknya sendiri dalam bentuk PDF dan mengarahkan pengiriman ke formulir yang dihosting Zerocopter. Kebijakan ini berjanji tidak menempuh jalur hukum bila panduannya dipatuhi, mengizinkan laporan anonim, dan menawarkan kredit publik sebagai kolaborator."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "ar-tech-del-fuego",
     "name": "Tech del Fuego",
     "country_code": "AR",
