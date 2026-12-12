@@ -2614,6 +2614,44 @@
     }
   },
   {
+    "id": "de-wago-vulnerability-disclosure",
+    "name": "WAGO",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.wago.com/",
+    "policy_url": "https://www.wago.com/global/automation-technology/psirt/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "psirt@wago.com",
+    "securitytxt_url": "https://www.wago.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wago.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make every effort in your research to comply with this Policy to the best of your knowledge and belief, we will consider your research authorized.",
+    "recognition": [
+      "thanks",
+      "cve"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Product vulnerability reports go to PSIRT by email; the policy covers WAGO products including hardware, software, and components with digital elements. Published 2025-06-11.",
+      "id": "Laporan kerentanan produk dikirim melalui email ke PSIRT; kebijakan mencakup produk WAGO termasuk perangkat keras, perangkat lunak, dan komponen digital. Diterbitkan 2025-06-11."
+    }
+  },
+  {
     "id": "de-web-de",
     "name": "WEB.DE",
     "country_code": "DE",

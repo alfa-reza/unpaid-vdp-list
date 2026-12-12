@@ -76,6 +76,43 @@
     }
   },
   {
+    "id": "ch-bell-food-group-vdp",
+    "name": "Bell Food Group Vulnerability Disclosure Policy",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bellfoodgroup.com/en/",
+    "policy_url": "https://www.bellfoodgroup.com/en/vdp",
+    "contact_url": null,
+    "contact_email": "vdp@bellfoodgroup.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.bellfoodgroup.com/well-known/keys/vdp-publickey-pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bellfoodgroup.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "All activities conducted in accordance with this policy are considered authorized conduct and Bell Food Group and its subsidiaries will not take legal action against you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The policy covers publicly accessible digital systems operated, managed, or maintained by Bell Food Group. Reports use the dedicated first-party email address and must be encrypted with the company PGP key.",
+      "id": "Kebijakan mencakup sistem digital yang dapat diakses publik dan dioperasikan, dikelola, atau dipelihara Bell Food Group. Laporan dikirim ke email khusus milik perusahaan dan harus dienkripsi dengan kunci PGP perusahaan."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
