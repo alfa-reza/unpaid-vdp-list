@@ -20952,6 +20952,44 @@
     }
   },
   {
+    "id": "global-synopsys-psirt-vdp",
+    "name": "Synopsys PSIRT Vulnerability Disclosure Policy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.synopsys.com/",
+    "policy_url": "https://www.synopsys.com/company/legal/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "psirt@synopsys.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synopsys.com",
+      "ansys.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider security research conducted in accordance with this policy to be authorized under applicable law, including the Computer Fraud and Abuse Act.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Synopsys PSIRT accepts reports for actively supported Synopsys and Ansys products by direct email. The policy says it does not operate a financial-reward bug bounty; valid reporters may request public acknowledgment. Version 2.0, last updated March 2026.",
+      "id": "PSIRT Synopsys menerima laporan untuk produk Synopsys dan Ansys yang masih didukung melalui email langsung. Kebijakan menyatakan tidak ada program bounty berhadiah uang; pelapor valid dapat meminta pengakuan publik. Versi 2.0, terakhir diperbarui Maret 2026."
+    }
+  },
+  {
     "id": "global-szns",
     "name": "szns",
     "country_code": "GLOBAL",
