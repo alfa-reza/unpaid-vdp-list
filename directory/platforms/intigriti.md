@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **148 public programs** synced from Intigriti (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
+> **143 public programs** synced from Intigriti (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | Safe harbor | In-scope | State |
 |---|---|---|---|---|---:|---|
@@ -21,7 +21,6 @@
 | [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) | DE | unknown | up to 2,500 EUR | unknown | 41 | open |
 | [Axel Springer SE Vulnerability Disclosure Program](https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | unknown | 1 | open |
 | [Bitvavo VDP](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail) | GLOBAL | unknown | VDP | unknown | 5 | open |
-| [BMC](https://www.intigriti.com/programs/randstad/bmc/detail) | NL | unknown | VDP | unknown | 1 | open |
 | [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) | DE | unknown | up to 6,000 EUR | unknown | 7 | open |
 | [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) | GLOBAL | unknown | up to 15,000 EUR | unknown | 4 | open |
 | [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail) | GLOBAL | unknown | VDP | unknown | 32 | open |
@@ -36,7 +35,6 @@
 | [Cross Border Fines](https://www.intigriti.com/programs/bpost/crossborderfines/detail) | BE | unknown | VDP | unknown | 1 | open |
 | [Cyber Security Coalition](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail) | BE | unknown | VDP | unknown | 4 | open |
 | [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | unknown | 6 | open |
-| [DataCamp](https://www.intigriti.com/programs/datacamp/datacamp/detail) | GLOBAL | unknown | up to 1,500 EUR | unknown | 15 | open |
 | [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) | BE | unknown | up to 2,200 EUR | unknown | 4 | open |
 | [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) | NL | unknown | up to 2,200 EUR | unknown | 4 | open |
 | [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) | BE | unknown | up to 15,000 EUR | unknown | 19 | open |
@@ -61,6 +59,7 @@
 | [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail) | GLOBAL | unknown | VDP | unknown | 32 | open |
 | [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) | GLOBAL | unknown | VDP | unknown | 2 | open |
 | [GULP](https://www.intigriti.com/programs/randstad/gulp/detail) | DE | unknown | VDP | unknown | 4 | open |
+| [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) | GLOBAL | unknown | up to 2,000 EUR | unknown | 25 | open |
 | [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) | BE | unknown | up to 2,200 EUR | unknown | 7 | open |
 | [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) | NL | unknown | up to 2,200 EUR | unknown | 6 | open |
 | [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail) | GLOBAL | unknown | VDP | unknown | 2 | open |
@@ -76,7 +75,6 @@
 | [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) | GLOBAL | unknown | up to 13,337 EUR | unknown | 5 | open |
 | [Ivo: AI VDP](https://www.intigriti.com/programs/ivoai/ivovulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | unknown | 4 | open |
 | [KiloCode Vulnerability Disclosure Program](https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | unknown | 6 | open |
-| [Kinepolis Group](https://www.intigriti.com/programs/kinepolis/website/detail) | GLOBAL | unknown | up to 5,000 EUR | unknown | 51 | open |
 | [Kiwa Vulnerability Disclosure Program](https://www.intigriti.com/programs/kiwa/kiwavdp/detail) | GLOBAL | unknown | VDP | unknown | 6 | open |
 | [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) | NL | unknown | up to 8,500 USD | unknown | 50 | open |
 | [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail) | BE | unknown | VDP | unknown | 3 | open |
@@ -107,14 +105,12 @@
 | [Proof.com VDP](https://www.intigriti.com/programs/proof/proofvdp/detail) | GLOBAL | unknown | VDP | unknown | 3 | open |
 | [QC VDP](https://www.intigriti.com/programs/quadcode/qcvdp/detail) | GLOBAL | unknown | VDP | unknown | 4 | open |
 | [Qualified Responsible Disclosure Program](https://www.intigriti.com/programs/qualified/qualifiedresponsibledisclosureprogram/detail) | GLOBAL | unknown | VDP | unknown | 3 | open |
-| [Randstad](https://www.intigriti.com/programs/randstad/randstad/detail) | GLOBAL | unknown | VDP | unknown | 4 | open |
 | [Red Bull](https://www.intigriti.com/programs/redbull/redbull/detail) | GLOBAL | unknown | VDP | unknown | 2 | open |
 | [Revolut VDP](https://www.intigriti.com/programs/revolut/revolutvdp/detail) | GLOBAL | unknown | VDP | unknown | 1 | open |
 | [RGF BE - VDP](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail) | BE | unknown | VDP | unknown | 7 | open |
 | [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) | GLOBAL | unknown | up to 2,000 EUR | unknown | 10 | open |
 | [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) | GLOBAL | unknown | up to 5,000 USD | unknown | 9 | open |
 | [Rivian Vulnerability Disclosure Program](https://www.intigriti.com/programs/rivian/rivianvdp/detail) | GLOBAL | unknown | VDP | unknown | 10 | open |
-| [Salto Home Solutions](https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail) | GLOBAL | unknown | up to 2,000 EUR | unknown | 6 | open |
 | [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail) | GLOBAL | unknown | VDP | unknown | 30 | open |
 | [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) | CH | unknown | up to 6,666 EUR | unknown | 13 | open |
 | [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail) | GLOBAL | unknown | VDP | unknown | 4 | open |
@@ -150,7 +146,6 @@
 | [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) | BE | unknown | up to 2,200 EUR | unknown | 5 | open |
 | [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail) | BE | unknown | VDP | unknown | 3 | open |
 | [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) | HK | unknown | up to 8,500 USD | unknown | 123 | open |
-| [WP Engine Bug Bounty](https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail) | GLOBAL | unknown | up to 2,500 EUR | unknown | 18 | open |
 | [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail) | GLOBAL | unknown | VDP | unknown | 15 | open |
 | [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail) | GLOBAL | unknown | VDP | unknown | 2 | open |
 | [Yacht](https://www.intigriti.com/programs/randstad/yacht/detail) | NL | unknown | VDP | unknown | 1 | open |

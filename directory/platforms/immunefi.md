@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **155 public programs** synced from Immunefi (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
+> **155 public programs** synced from Immunefi (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | Safe harbor | In-scope | State |
 |---|---|---|---|---|---:|---|
@@ -100,7 +100,7 @@
 | [Maple](https://immunefi.com/bug-bounty/maple/information/) | GLOBAL | unknown | up to 500,000 USD | unknown | 40 | open |
 | [Marinade](https://immunefi.com/bug-bounty/marinade/information/) | GLOBAL | unknown | up to 250,000 USD | unknown | 1 | open |
 | [mETH Protocol](https://immunefi.com/bug-bounty/mETH/information/) | GLOBAL | unknown | up to 500,000 USD | unknown | 10 | open |
-| [Metric](https://immunefi.com/bug-bounty/metric/information/) | GLOBAL | unknown | up to 500,000 USD | unknown | 4 | open |
+| [Metric](https://immunefi.com/bug-bounty/metric/information/) | GLOBAL | unknown | up to 500,000 USD | unknown | 5 | open |
 | [Money on Chain / RIF on Chain](https://immunefi.com/bug-bounty/moneyonchain/information/) | GLOBAL | unknown | up to 10,000 USD | unknown | 56 | open |
 | [Mt Pelerin](https://immunefi.com/bug-bounty/mtpelerin/information/) | GLOBAL | unknown | up to 3,500 USD | unknown | 33 | open |
 | [Nexus Mutual](https://immunefi.com/bug-bounty/nexusmutual/information/) | GLOBAL | unknown | up to 25,000 USD | unknown | 3 | open |

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **447 public programs** synced from HackerOne (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
+> **447 public programs** synced from HackerOne (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | Safe harbor | In-scope | State |
 |---|---|---|---|---|---:|---|
@@ -241,7 +241,7 @@
 | [Lyst](https://hackerone.com/lyst) | GLOBAL | unknown | up to 5,000 USD | unknown | 7 | open |
 | [M&T Bank Vulnerability Disclosure](https://hackerone.com/mtb) | GLOBAL | unknown | VDP | unknown | 11 | open |
 | [Magic Eden](https://hackerone.com/magic-eden) | GLOBAL | unknown | up to 10,000 USD | unknown | 2 | open |
-| [Marriott Bug Bounty Program](https://hackerone.com/marriott) | GLOBAL | unknown | up to 11,000 USD | unknown | 58 | open |
+| [Marriott Bug Bounty Program](https://hackerone.com/marriott) | GLOBAL | unknown | up to 11,000 USD | unknown | 59 | open |
 | [Mars](https://hackerone.com/mars) | GLOBAL | unknown | VDP | unknown | 113 | open |
 | [Matomo](https://hackerone.com/matomo) | GLOBAL | unknown | up to 13,000 USD | unknown | 11 | open |
 | [McGraw Hill](https://hackerone.com/mcgrawhill) | GLOBAL | unknown | VDP | unknown | 8 | open |
