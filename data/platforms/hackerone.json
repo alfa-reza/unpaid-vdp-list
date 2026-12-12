@@ -1,6 +1,6 @@
 {
   "platform": "hackerone",
-  "synced_at": "2026-12-11",
+  "synced_at": "2026-12-12",
   "programs": [
     {
       "id": "h1-1win-com",
@@ -4481,7 +4481,7 @@
       "reward_max": 11000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 58,
+      "scope_in_count": 59,
       "scope_out_count": 41,
       "submission_state": "open",
       "managed": true
@@ -5282,7 +5282,7 @@
       "scope_in_count": 10,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": true
+      "managed": false
     },
     {
       "id": "h1-omarchy",
